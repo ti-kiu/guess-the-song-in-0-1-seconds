@@ -14,7 +14,7 @@
     {
       "id": "how-it-works",
       "title": "How a run works",
-      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip.",
+      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip — a song intro quiz where the sliver is cut from anywhere in the track, not just the opening. The genre chips above the tool double as a genre filter: pick Rap or K-pop and the whole run draws only from that pool.",
       "steps": [
         {
           "title": "Press play",
@@ -26,7 +26,7 @@
         },
         {
           "title": "Unlock more audio",
-          "body": "Not sure yet? Drag the slider or press +1s. The clip grows up to 30 seconds."
+          "body": "Not sure yet? Drag the slider or press +1s to unlock the clip a second at a time — it grows up to 30 seconds."
         },
         {
           "title": "Finish the run",
@@ -37,7 +37,7 @@
     {
       "id": "scoring",
       "title": "Scoring",
-      "body": "Scoring is simple: the less you hear before a correct guess, the better the brag. Not sure what to listen for in a 0.1-second clip? The [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide walks through four cues and two drills.",
+      "body": "Scoring is simple: the less you hear before a correct guess, the better the brag. Not sure what to listen for in a 0.1-second clip? The [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide walks through four cues and two drills. And because every run draws from charting hits — the songs the [Billboard Hot 100](https://www.billboard.com/charts/hot-100/) tracks week to week — the game only asks you to guess the song in 0.1 seconds when the song is one people are actually streaming.",
       "items": [
         {
           "title": "Wrong guess",
@@ -56,7 +56,7 @@
     {
       "id": "play-now",
       "title": "Ready when you are",
-      "body": "No account, no waiting — ads keep the game free. Make it your daily run; your first one starts now."
+      "body": "No account, no waiting — ads keep the game free. Make it your daily run; your first one starts now. Every 10,000 starts the same way: guess the song in 0.1 seconds, on a song you have heard a hundred times without ever really listening."
     }
   ],
   "faq": [
@@ -66,11 +66,11 @@
     },
     {
       "question": "Is it really free?",
-      "answer": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription and nothing to buy."
+      "answer": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription, nothing to buy, and no ad-free tier: ads are how the game pays for itself."
     },
     {
       "question": "Can I play a rap-only run?",
-      "answer": "Not yet. Every run draws from charting hits, so rap, pop and K-pop all show up in the same pool. Dedicated rap and K-pop runs arrive after launch."
+      "answer": "Yes. The Hip-Hop and K-pop chips each start a dedicated run drawn only from that pool, and the mix run blends charting pop, rap and K-pop together. So if you searched guess the song kpop or guess the song rap, those chips at the top of the tool are the shortcut you were after."
     },
     {
       "question": "What happens to my scores?",

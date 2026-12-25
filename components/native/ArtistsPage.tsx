@@ -1,6 +1,7 @@
 import { loadPageContent } from "@/lib/content-loader";
 import { siteConfig } from "@/lib/site-config";
 import { renderInline } from "@/lib/md";
+import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import AdSlot from "@/components/site/AdSlot";
 import { Cards } from "@/components/Layout";
@@ -19,6 +20,8 @@ export default async function ArtistsPage() {
   const fromHere = sections.find((x) => x.id === "from-here");
   const faq = (content.faq ?? []) as FaqEntry[];
   const ctas = (content.ctas ?? []) as Cta[];
+  const schema = (content.schema ?? {}) as { dateModified?: string };
+  const s = uiStringsFor(siteConfig.language);
   // Read at build time from the same live iTunes charts the runs draw from,
   // with a fixed fallback so the grid is never empty.
   const artists = await artistDirectory(24);
@@ -42,6 +45,11 @@ export default async function ArtistsPage() {
                 </a>
               ))}
             </div>
+          ) : null}
+          {schema.dateModified ? (
+            <p className="doc-modified">
+              {s.lastUpdated} <time dateTime={schema.dateModified}>{schema.dateModified}</time>
+            </p>
           ) : null}
         </header>
         {howScoring ? (

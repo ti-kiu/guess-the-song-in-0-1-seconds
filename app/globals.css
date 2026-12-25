@@ -435,6 +435,7 @@ a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-d
 .pc-form > *, .pc-row > *, .player-card > * { min-width: 0; }
 .pc-row { grid-template-columns: minmax(0, 1fr); }
 .fig-face { fill: var(--record-face); }
+.sliver-art { width: 100%; height: auto; display: block; border-radius: var(--radius); }
 .fig-area { fill: var(--accent-soft); }
 .fig-line { stroke: var(--accent); stroke-width: 3; stroke-linejoin: round; }
 .fig-label { fill: var(--background); font: 600 11px var(--font-body); font-variant-numeric: tabular-nums; }

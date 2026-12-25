@@ -14,28 +14,36 @@
     {
       "id": "how-scoring-works",
       "title": "How an artist run scores",
-      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep."
+      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep. The song pools come from the same live charts the [Billboard Artist 100](https://www.billboard.com/charts/artist-100/) tracks, so a guess the song by artist run is always built from songs people are actually playing — never from a frozen list someone typed in once."
     },
     {
       "id": "run-shape",
       "title": "The shape of a run",
-      "body": "Five songs a run. If a clip has you stuck, drag the slider or press +1s to unlock a longer clip — at a cost to your score, never to your streak. A wrong guess never ends your run; you keep guessing until you land it."
+      "body": "Five songs a run. If a clip has you stuck, drag the slider or press +1s to unlock the clip one second at a time — at a cost to your score, never to your streak. A wrong guess never ends your run; you keep guessing until you land it. Because each artist's pool is only as deep as their catalog, a five-song run from one act plays differently from the mix: when you know the discography, you can guess the song by artist on reputation alone, and the 0.1-second clip becomes a confirmation rather than a question."
     },
     {
       "id": "artist-directory",
       "title": "Pick your artist",
-      "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog, so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
+      "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog — artists and their previews come from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) — so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
     },
     {
       "id": "from-here",
       "title": "From here",
-      "body": "Head back to the [main game](/) to play, or browse the genre runs from there. New to guessing from a sliver of audio? Start with the [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide. The game is free and supported by ads, so every artist run loads with no account and nothing to buy."
+      "body": "Head back to the [main game](/) to play, or browse the genre runs from there. New to guessing from a sliver of audio? Start with the [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide. The game is free and supported by ads, so every artist run loads with no account and nothing to buy. Score chasing on one artist is also the best ear training there is: five runs from the same catalog and you start hearing production choices you never consciously noticed before."
     }
   ],
   "faq": [
     {
       "question": "Why isn't a particular artist in the grid?",
       "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here."
+    },
+    {
+      "question": "How current is the artist grid?",
+      "answer": "It is rebuilt from the live charts, so a card can appear or drop as songs move up and down. The date under the intro is the page's last update; if an artist you want is missing, the mix run on the [main game](/) still draws their charting songs."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "dateModified": "2026-12-25"
+  }
 }

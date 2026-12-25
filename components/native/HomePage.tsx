@@ -75,6 +75,7 @@ export default async function HomePage() {
               </svg>
               <figcaption>Points kept by the seconds you unlock — the full 10,000 is only on the 0.1-second guess.</figcaption>
             </figure>
+            <img src="/images/blink-sliver.png" alt="" width={1600} height={120} className="sliver-art" />
             <h2 className="section-title">{scoring?.title}</h2>
             <p className="section-lead">{scoring?.body ? renderInline(scoring.body) : null}</p>
             <Cards>
