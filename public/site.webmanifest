@@ -1,0 +1,16 @@
+{
+  "name": "Guess the Song in 0 1 Seconds",
+  "short_name": "Guess the Song in 0 1 Se",
+  "description": "Name the song from 0.1 seconds of audio. A free, ad-free song guessing game that plays right in your browser - drag to unlock more and share your score.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f7f4ef",
+  "theme_color": "#f7f4ef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

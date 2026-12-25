@@ -1,0 +1,141 @@
+{
+  "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
+  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-free, no sign-up. Your first guess can land before the intro starts.",
+  "h1": "Guess the Song in 0.1 Seconds",
+  "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, ad-free, no sign-up needed.",
+  "ctas": [
+    {
+      "label": "Start a run",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Go Pro",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How a run works",
+      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip.",
+      "steps": [
+        {
+          "title": "Press play",
+          "body": "The clip opens at 0.1 seconds of a real charting hit, pulled from its official preview."
+        },
+        {
+          "title": "Type your guess",
+          "body": "Name the title or the artist. A correct guess moves you straight to the next song."
+        },
+        {
+          "title": "Unlock more audio",
+          "body": "Not sure yet? Drag the slider or press +1s. The clip grows up to 30 seconds."
+        },
+        {
+          "title": "Finish the run",
+          "body": "Five songs, from charting pop, rap and K-pop. Start another run whenever you like."
+        }
+      ]
+    },
+    {
+      "id": "scoring",
+      "title": "Scoring",
+      "body": "Scoring is simple: the less you hear before a correct guess, the better the brag.",
+      "items": [
+        {
+          "title": "Wrong guess",
+          "body": "A wrong guess never ends your run. Unlock a longer clip and try again on the same song."
+        },
+        {
+          "title": "Your record",
+          "body": "Your run history stays on this device for 7 days. Go Pro keeps it in the cloud across devices."
+        },
+        {
+          "title": "Beat your friends",
+          "body": "Finish a run, then compare scores in the group chat. Lower clip counts win the argument."
+        }
+      ]
+    },
+    {
+      "id": "play-now",
+      "title": "Ready when you are",
+      "body": "No account, no waiting, no ads. Make it your daily run — your first one starts now."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where does the music come from?",
+      "answer": "Every clip is the official 30-second preview of a real charting song, fetched from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) and played in your browser. Nothing you do here is uploaded anywhere."
+    },
+    {
+      "question": "Is it really free?",
+      "answer": "Yes. The full game is free, ad-free and needs no sign-up. [Go Pro](/pricing/) adds cloud run history and saved presets — the game itself stays free."
+    },
+    {
+      "question": "Can I play a rap-only run?",
+      "answer": "Not yet. Every run draws from charting hits, so rap, pop and K-pop all show up in the same pool. Dedicated rap and K-pop runs arrive after launch."
+    },
+    {
+      "question": "What happens to my scores?",
+      "answer": "Your run history is kept on this device for 7 days, then deleted. Paid plans can keep it in the cloud instead — details are on the [pricing page](/pricing/), and our [privacy policy](/privacy/) explains the whole picture."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Guess the Song in 0 1 Seconds",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        ],
+        "description": "A music quiz game: guess the song from 0.1 seconds of a charting hit, unlock up to 30 seconds if you need more. Free, ad-free, no sign-up."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where does the music come from?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every clip is the official 30-second preview of a real charting song, fetched from Apple's public iTunes Search API and played in your browser. Nothing you do here is uploaded anywhere."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The full game is free, ad-free and needs no sign-up. Go Pro adds cloud run history and saved presets — the game itself stays free."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I play a rap-only run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not yet. Every run draws from charting hits, so rap, pop and K-pop all show up in the same pool. Dedicated rap and K-pop runs arrive after launch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my scores?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your run history is kept on this device for 7 days, then deleted. Paid plans can keep it in the cloud instead."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

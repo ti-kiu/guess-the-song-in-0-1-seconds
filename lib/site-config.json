@@ -1,0 +1,948 @@
+{
+  "title": "Guess the Song in 0.1 Seconds",
+  "description": "Name the song from 0.1 seconds of audio. A free, ad-free song guessing game that plays right in your browser - drag to unlock more and share your score.",
+  "brandName": "Guess the Song in 0 1 Seconds",
+  "domain": "guess-the-song-in-0-1-seconds.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
+    "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-free, no sign-up. Your first guess can land before the intro starts.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Guess the Song",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "d13a14d07dcaef6805b99a819fdcc08ea84643cc259c98074968d37d68b04e30",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:1abc06452f9e142a5967e1ba42a5426e46c1ae63336c84e5f08941910f5ceb10",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Go Pro - Pricing | Guess the Song in 0 1 Seconds",
+    "description": "The game is free. Go Pro keeps your run history in the cloud and saves your genre filter as presets: $14.99 for your first year, or $29.99 once for Lifetime.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5e134778143b1515589af031882ddef66a80e9e2848dc7575368045c72510881",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:8fcc0550ed91223c58250c563b2334998b1799aeccbfdd5760bf78569302033c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact | Guess the Song in 0 1 Seconds",
+    "description": "Write to Guess the Song in 0 1 Seconds: a result that looks wrong, a billing question, a missing feature, or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "96c176586bf1150f50377a87de84a758599d3839831d31a3d62d8cdb9dea2bf3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:3cdab182ff7fbbf7271db7f42e2397f91120e6dbff73c63ff6464464e9e4f789",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | Guess the Song in 0 1 Seconds",
+    "description": "What Guess the Song in 0 1 Seconds stores, who processes it, and how to have it deleted.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "96781778cd3a920425b9dd3fad6426f202e4c8571480550c67d71560f231c793",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:bf981227a1a29cdeaf664c9c9dbf1fc18fb45a977a6744fc41ad2b1470336ef1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service | Guess the Song in 0 1 Seconds",
+    "description": "The rules for playing Guess the Song in 0 1 Seconds: fair use, warranties, liability and account closure.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a478b297d74bdec07a42dff41327d3ce280277f5d8d30b4ce3dde782f27294e9",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8878fc87d11593f57adba418eefe784db6309a2a5a313e122791f97a76e515d5",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies | Guess the Song in 0 1 Seconds",
+    "description": "This site sets no advertising or tracking cookies — only the ones sign-in and checkout need.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies | Guess the Song in 0 1 Seconds",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "3989b55afb767ed8e9ff4ea5eed000a8e1486cbf2b64e2c01601f319d122eb2b",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:10472056e1058687cd39c9a82f76fffda2984405eaf2bf98d262919cde2f5872",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refunds - Guess the Song in 0 1 Seconds",
+    "description": "How refunds work for Pro and Lifetime on the song guessing game. Ask within 14 days of a purchase and we refund it in full, through the contact form.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refunds - Guess the Song in 0 1 Seconds",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "702828782dd657b358bea0d95529833e13c352d65cf287b9156f6194f284c521",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4f2ef2be50a6ae2d55180d0ab7590858cad93c9b2f79d6c4108c67dc3d638cf1",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-25"
+  }
+],
+  "nav": [
+  {
+    "label": "Guess the Song",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f7f4ef",
+  "surface": "#ffffff",
+  "text": "#1e1b18",
+  "accent": "#d6336c",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one brand-coloured band stage per page for the page's primar",
+  "navigationModel": "slim ink header: brand mark left, three grouped links (game,",
+  "heroComposition": "one compact headline line in Unbounded inside the band, then",
+  "radiusFamily": "one 14px radius on cards, inputs and buttons; the play butto",
+  "buttonGeometry": "flat fills, no gradients or shadows; 48px minimum height; th",
+  "surfaceTreatment": "cards are their own lighter fill one tone step from the grou",
+  "backgroundTexture": "none on the page ground; the only texture is the dark record",
+  "dataDisplay": "scores and unlocked seconds as large inline figure+unit pair",
+  "iconLanguage": "solid 2px-stroke glyphs drawn in code, single colour, no fil",
+  "sectionSequence": [
+    "tool-band",
+    "how-a-run-works",
+    "scoring-and-bragging",
+    "closing-back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [
+    "the clip sliver grows along the card's waveform strip as sec",
+    "the score figure ticks up when a guess lands",
+    "the play control crossfades between its play and pause faces"
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 66,
+  "maxWidth": 1140,
+  "colors": {
+    "background": "#f7f4ef",
+    "surface": "#ffffff",
+    "text": "#1e1b18",
+    "accent": "#d6336c",
+    "secondary": "#0b7a5c",
+    "gradient": {
+      "angle": 150,
+      "from": "#f3dddf",
+      "to": "#edbac8"
+    },
+    "font": "'Atkinson Hyperlegible', 'Segoe UI', sans-serif",
+    "headingFont": "'Unbounded', 'Trebuchet MS', sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact Unbounded line, sentence case, no eyebrow and no",
+    "tool": "one white player card with a visible edge, every control of"
+  },
+  "aestheticDirection": "blink sliver",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.3
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Heard it in a blink.",
+    "lede": "Press play, name the song from 0.1 seconds of a real charting hit, and unlock more audio only when you need it."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "variant": "brand band: full-width accent-coloured band, slim ink header",
+        "span": 12,
+        "children": [
+          {
+            "type": "hero",
+            "label": "Guess the Song in 0.1 Seconds",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "capability": "guess-song-clip"
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-it-works",
+                "emphasis": "lead"
+              },
+              {
+                "type": "steps",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "sticky": true,
+            "children": [
+              {
+                "type": "media",
+                "variant": "the blink-sliver figure at the column's width",
+                "source": "scoring"
+              },
+              {
+                "type": "cards",
+                "source": "scoring"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "prose",
+            "source": "play-now",
+            "emphasis": "lead",
+            "span": 8
+          },
+          {
+            "type": "actions",
+            "source": "play-now",
+            "label": "Start a run",
+            "span": 4
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "variant": "brand band",
+          "span": 12,
+          "children": [
+            {
+              "type": "hero",
+              "label": "Guess the Song in 0.1 Seconds",
+              "emphasis": "lead"
+            },
+            {
+              "type": "tool",
+              "capability": "guess-song-clip"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-it-works",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "media",
+                  "variant": "the blink-sliver figure at the column's width",
+                  "source": "scoring"
+                },
+                {
+                  "type": "cards",
+                  "source": "scoring"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "prose",
+              "source": "play-now",
+              "emphasis": "lead",
+              "span": 8
+            },
+            {
+              "type": "actions",
+              "source": "play-now",
+              "label": "Start a run",
+              "span": 4
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Go Pro pricing",
+          "emphasis": "lead"
+        },
+        {
+          "type": "cards",
+          "variant": "three plan columns side by side, Pro highlighted with an acc",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "variant": "grouped comparison rows, recommended column tinted",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Contact",
+          "emphasis": "lead"
+        },
+        {
+          "type": "form",
+          "variant": "the site's working contact form (data-shipsite-contact) with",
+          "capability": "guess-song-clip",
+          "children": [
+            {
+              "type": "input",
+              "label": "Your email",
+              "name": "message-email",
+              "required": true,
+              "inputType": "email"
+            },
+            {
+              "type": "textarea",
+              "label": "Your message",
+              "name": "message-body",
+              "required": true
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "not-our-job",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Privacy Policy",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "data"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Terms of Service",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "use"
+        },
+        {
+          "type": "prose",
+          "source": "warranty"
+        },
+        {
+          "type": "prose",
+          "source": "liability"
+        },
+        {
+          "type": "prose",
+          "source": "termination"
+        },
+        {
+          "type": "prose",
+          "source": "non-affiliation"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Cookies",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "cookies-used"
+        },
+        {
+          "type": "prose",
+          "source": "withdrawal"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "Refund policy",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "variant": "section carrying its plans table as a real table",
+          "source": "what-you-bought"
+        },
+        {
+          "type": "steps",
+          "source": "how-refunds-work"
+        },
+        {
+          "type": "prose",
+          "source": "what-refunds-cover"
+        },
+        {
+          "type": "prose",
+          "source": "about-the-game"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "guess-song-clip",
+    "title": "Guess the Song in 0.1 Seconds",
+    "jtbd": "Play real charting-song clips in the visitor's browser: fetch each clip preview from the keyless iTunes Search API, play the first 0.1 seconds on press, and drag or press +1s to unlock the rest up to 30 seconds.",
+    "inputs": [
+      {
+        "id": "search-query",
+        "kind": "text",
+        "label": "Search songs",
+        "placeholder": "Song or artist",
+        "required": true
+      },
+      {
+        "id": "guess-text",
+        "kind": "text",
+        "label": "Your guess",
+        "placeholder": "Name the title or artist",
+        "required": true
+      },
+      {
+        "id": "unlock-seconds",
+        "kind": "number",
+        "label": "Unlocked seconds"
+      }
+    ],
+    "output": {
+      "label": "Run result"
+    },
+    "acceptance": [
+      {
+        "id": "correct-at-blink",
+        "given": {
+          "search-query": "The Weeknd Blinding Lights",
+          "guess-text": "Blinding Lights",
+          "unlock-seconds": "0.1"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Correct"
+          },
+          {
+            "kind": "contains",
+            "value": "10,000"
+          },
+          {
+            "kind": "contains",
+            "value": "Blinding Lights"
+          }
+        ]
+      },
+      {
+        "id": "score-drops-with-unlock",
+        "given": {
+          "search-query": "The Weeknd Blinding Lights",
+          "guess-text": "Blinding Lights",
+          "unlock-seconds": "2.1"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Correct"
+          },
+          {
+            "kind": "contains",
+            "value": "8,000"
+          }
+        ]
+      },
+      {
+        "id": "wrong-guess-costs-500",
+        "given": {
+          "search-query": "The Weeknd Blinding Lights",
+          "guess-text": "Hello",
+          "unlock-seconds": "0.1"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Not it"
+          },
+          {
+            "kind": "contains",
+            "value": "9,500"
+          },
+          {
+            "kind": "not-contains",
+            "value": "Correct"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Runs entirely in this browser; nothing the visitor types or plays is uploaded. The only network call is the keyless iTunes Search API preview request; run history stays on the device for 7 days."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Play real charting-song clips in the visitor's browser: fetch each clip preview from the keyless iTunes Search API, play the first 0.1 seconds on press, and drag or press +1s to unlock the rest up to 30 seconds."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "d2371090b73a6211bff5d489c2ccc41f38b2a2f24abf28629d387fd0e1fb68a0",
+  "assetPlan": [
+  {
+    "path": "/images/entities/plan-price.svg",
+    "subject": "Price",
+    "purpose": "",
+    "alt": "Price",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-price",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-renewal.svg",
+    "subject": "Renews",
+    "purpose": "",
+    "alt": "Renews",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-renewal",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-history.svg",
+    "subject": "Run history",
+    "purpose": "",
+    "alt": "Run history",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-history",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-presets.svg",
+    "subject": "Saved presets",
+    "purpose": "",
+    "alt": "Saved presets",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-presets",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pro-yearly.svg",
+    "subject": "Pro",
+    "purpose": "",
+    "alt": "Pro",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "pro-yearly",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/lifetime.svg",
+    "subject": "Lifetime",
+    "purpose": "",
+    "alt": "Lifetime",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "lifetime",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F7F4EF;--surface:#FFFFFF;--text:#1E1B18;--accent:#D6336C;--on-accent:#FFFFFF;--secondary:#0B7A5C;--line:#DDD6CC;--radius:14px;--font-display:'Unbounded','Trebuchet MS',sans-serif;--font-body:'Atkinson Hyperlegible','Segoe UI',sans-serif}html{background:var(--background);color:var(--text);font-family:var(--font-body)}h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-0.01em}.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius)}.ss-primary[aria-disabled=\"true\"]{opacity:.55;cursor:not-allowed}button.ss-secondary,input,select,textarea{background:var(--surface);color:var(--text);border:1.5px solid var(--text);border-radius:var(--radius);min-height:48px}button.ss-secondary:hover,input:hover,select:hover,textarea:hover{border-color:var(--accent)}input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent)}.ss-drop{border:1.5px dashed var(--text);border-radius:var(--radius);background:var(--surface)}.ss-drop:hover,.ss-drop.dragover{border-style:solid;border-color:var(--accent)}.ss-slider{appearance:none;height:8px;border-radius:4px;background:var(--text)}.ss-slider::-webkit-slider-thumb{appearance:none;width:28px;height:28px;border-radius:50%;background:var(--accent);border:2px solid var(--surface)}a,button{transition:background-color 160ms ease,color 160ms ease,transform 160ms ease}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "guess-song-clip"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Guess the Song",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Help",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Guess the Song in 0.1 Seconds is an independent site run by its owner. It is not affiliated with Apple, iTunes, Spotify or any artist named on the site; clips are official previews served by Apple's public iTunes Search API. The full game is free."
+}

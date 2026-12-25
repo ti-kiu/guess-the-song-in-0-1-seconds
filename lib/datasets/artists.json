@@ -1,0 +1,196 @@
+{
+ "collection": "artists",
+ "observedAt": "2026-12-25T08:19:45.160Z",
+ "recordCount": 27,
+ "records": [
+  {
+   "name": "Taylor Swift",
+   "fields": {
+    "songs-in-pool": "143"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Drake",
+   "fields": {
+    "songs-in-pool": "107"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "The Weeknd",
+   "fields": {
+    "songs-in-pool": "62"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Kanye West",
+   "fields": {
+    "songs-in-pool": "58"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Ariana Grande",
+   "fields": {
+    "songs-in-pool": "57"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Billie Eilish",
+   "fields": {
+    "songs-in-pool": "54"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Ed Sheeran",
+   "fields": {
+    "songs-in-pool": "51"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Travis Scott",
+   "fields": {
+    "songs-in-pool": "47"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Juice WRLD",
+   "fields": {
+    "songs-in-pool": "46"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Post Malone",
+   "fields": {
+    "songs-in-pool": "44"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Justin Bieber",
+   "fields": {
+    "songs-in-pool": "42"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Rihanna",
+   "fields": {
+    "songs-in-pool": "41"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Eminem",
+   "fields": {
+    "songs-in-pool": "40"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Lana Del Rey",
+   "fields": {
+    "songs-in-pool": "39"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "David Guetta",
+   "fields": {
+    "songs-in-pool": "38"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Kendrick Lamar",
+   "fields": {
+    "songs-in-pool": "37"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Hip-Hop",
+   "fields": {
+    "1-901": "1,424"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Alternative",
+   "fields": {
+    "1-901": "967"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Rock",
+   "fields": {
+    "1-901": "703"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Dance",
+   "fields": {
+    "1-901": "544"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "R&B",
+   "fields": {
+    "1-901": "460"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Country",
+   "fields": {
+    "1-901": "324"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Other",
+   "fields": {
+    "1-901": "314"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Medium 700M+ streams",
+   "fields": {
+    "1-165": "817"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Hard 500M+ streams",
+   "fields": {
+    "1-165": "1,031"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Expert 350M+ streams",
+   "fields": {
+    "1-165": "1,609"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  },
+  {
+   "name": "Brutal 250M+ streams",
+   "fields": {
+    "1-165": "2,015"
+   },
+   "sourceUrl": "https://playdaily.org/songless"
+  }
+ ]
+}

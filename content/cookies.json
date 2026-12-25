@@ -1,0 +1,39 @@
+{
+  "title": "Cookies | Guess the Song in 0 1 Seconds",
+  "description": "This site sets no advertising or tracking cookies — only the ones sign-in and checkout need.",
+  "h1": "Cookies",
+  "heroText": "No ad networks, no trackers, no consent banner you have to fight through. Here is the whole list.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-used",
+      "title": "Cookies this site uses",
+      "body": "",
+      "items": [
+        {
+          "title": "Sign-in cookies",
+          "body": "Set only when you sign in, to keep you signed in. Without signing in, none are set."
+        },
+        {
+          "title": "Checkout cookies",
+          "body": "Set only on the Stripe-hosted checkout, so the payment completes securely."
+        }
+      ]
+    },
+    {
+      "id": "withdrawal",
+      "title": "Changing your mind",
+      "body": "There is nothing to consent to here, so there is no banner. If you want these cookies gone, clear this site's cookies in your browser settings — the [privacy policy](/privacy/) covers everything else we store."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Cookies",
+        "url": "https://site.example/cookies/"
+      }
+    ]
+  }
+}

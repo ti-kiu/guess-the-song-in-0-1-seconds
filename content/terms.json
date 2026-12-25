@@ -1,0 +1,44 @@
+{
+  "title": "Terms of Service | Guess the Song in 0 1 Seconds",
+  "description": "The rules for playing Guess the Song in 0 1 Seconds: fair use, warranties, liability and account closure.",
+  "h1": "Terms of Service",
+  "heroText": "Short terms for a simple game: play fairly, pay for what you buy, and know the game comes as it is.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "use",
+      "title": "Fair use",
+      "body": "Play the game, share your scores, enjoy it. Don't scrape the site, resell access, or try to break sign-in or checkout."
+    },
+    {
+      "id": "warranty",
+      "title": "The game comes as it is",
+      "body": "We work to keep every run playable, but we don't guarantee the game is uninterrupted or error-free, and we make no promise about results or scores."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "To the fullest extent the law allows, this site is not liable for indirect or consequential loss from using the game or the plans."
+    },
+    {
+      "id": "termination",
+      "title": "Ending an account",
+      "body": "We can close an account that breaks these terms. Paid plans are refunded for the unused period if we close an account without cause. You can end your account anytime."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Independence",
+      "body": "This is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to Apple, iTunes, Spotify or any other company, artist or game named on the site. Song clips are official previews served by Apple's public iTunes Search API."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Terms of Service",
+        "url": "https://site.example/terms/"
+      }
+    ]
+  }
+}

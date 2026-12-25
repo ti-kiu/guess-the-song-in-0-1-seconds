@@ -1,0 +1,53 @@
+{
+  "title": "Contact | Guess the Song in 0 1 Seconds",
+  "description": "Write to Guess the Song in 0 1 Seconds: a result that looks wrong, a billing question, a missing feature, or a privacy request.",
+  "h1": "Contact",
+  "heroText": "This site is run by its owner alone, and every message is read. The form below goes straight to the site's own mailbox — tell us what you need and what you were doing when it happened.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write",
+      "body": "So we can act on your message, include what matters to it.",
+      "items": [
+        {
+          "title": "A run that looks wrong",
+          "body": "Name the song you were on, what the game showed, and what you expected."
+        },
+        {
+          "title": "A billing question",
+          "body": "Use the email you paid with and say which plan it was — Pro or Lifetime."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Tell us the email on the account and what you want deleted. We confirm once it is done."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Say what you wanted the game to do. Requests shape what we build next."
+        }
+      ]
+    },
+    {
+      "id": "not-our-job",
+      "title": "What we cannot help with",
+      "body": "We can't identify a song you heard somewhere else — the game only runs charting hits — and we can't grant rights to use the music clips anywhere but this game. Billing plans are described on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Contact",
+        "url": "https://site.example/contact/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "title": "Refunds - Guess the Song in 0 1 Seconds",
+  "description": "How refunds work for Pro and Lifetime on the song guessing game. Ask within 14 days of a purchase and we refund it in full, through the contact form.",
+  "h1": "Refund policy",
+  "heroText": "We want every purchase here to be worth it. If a Pro plan or a Lifetime pass is not what you expected, ask within 14 days of buying and we refund it in full. Write us through the form on the [contact page](/contact/) and include the email you paid with and the date of the purchase.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-bought",
+      "title": "What you may have bought",
+      "body": "The site sells one paid yearly plan and one one-time pass, so a refund always matches one of these two charges:",
+      "table": {
+        "caption": "Plans and their prices",
+        "columns": [
+          "Plan",
+          "What it is",
+          "Price"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pro",
+              "Yearly plan for the song guessing game: ad-free play, a bigger game screen and faster loading",
+              "$19.99 a year, or $14.99 for your first year as a new customer"
+            ],
+            "recordKey": "pro-yearly",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://playdaily.org/plans"
+          },
+          {
+            "cells": [
+              "Lifetime",
+              "A one-time pass with no subscription: the same ad-free play and larger screen, kept forever",
+              "$29.99 once"
+            ],
+            "recordKey": "lifetime",
+            "observedAt": "2026-12-25",
+            "sourceUrl": "https://playdaily.org/plans"
+          }
+        ],
+        "lastCheckedAt": "2026-12-25"
+      }
+    },
+    {
+      "id": "how-refunds-work",
+      "title": "How to get your money back",
+      "body": "Send one message and we handle the rest. Every message is read by the owner alone.",
+      "steps": [
+        {
+          "title": "Write to us",
+          "body": "Use the form on the [contact page](/contact/). Include the email address on the purchase, what you bought and the date."
+        },
+        {
+          "title": "We check the charge",
+          "body": "We match your message to the payment and confirm the amount. This usually takes a day or two."
+        },
+        {
+          "title": "You get the refund",
+          "body": "We refund the full amount to the card or account you paid from. Your bank may take a few more days to show it."
+        }
+      ]
+    },
+    {
+      "id": "what-refunds-cover",
+      "title": "What a refund covers",
+      "body": "A full refund within 14 days of purchase covers any of the paid plans on this music quiz game, including a Pro renewal you did not mean to keep. A charge older than 14 days is looked at case by case; we can still refund a double payment or a technical error at any time.",
+      "items": [
+        {
+          "title": "Pro, first year",
+          "body": "If $14.99 for your first year disappointed you, ask within 14 days and the full amount comes back."
+        },
+        {
+          "title": "Pro, renewal",
+          "body": "A yearly renewal you did not want is refunded in full when you ask within 14 days of the charge."
+        },
+        {
+          "title": "Lifetime",
+          "body": "The $29.99 one-time pass is refunded in full within 14 days of purchase, and the pass ends with the refund."
+        },
+        {
+          "title": "Cancellation",
+          "body": "You can cancel Pro at any time and keep playing until the paid period ends; cancelling alone is not a refund, but a refund within 14 days of a charge includes it."
+        }
+      ]
+    },
+    {
+      "id": "about-the-game",
+      "title": "What you are paying for",
+      "body": "The purchase removes ads from the song intro quiz and opens a bigger game screen. The game itself stays free: press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock the clip when you need more audio. Wrong guesses cost points but never end a run. You can guess the song kpop hits, rap tracks or older chart songs, narrow the track pool with the genre and artist filter, and share your score after each run. If the free game already gives you what you wanted, you do not need a paid plan, and we will tell you the same on the [pricing page](/pricing/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How long does a refund take to arrive?",
+      "answer": "We confirm most refunds within a day or two of your message. After that, your bank or card issuer usually needs a few more days to post the money back to your account. If nothing has arrived after ten days, write again on the contact page and we will check with the payment provider."
+    },
+    {
+      "question": "Can I get a refund after the 14 days?",
+      "answer": "Yes, in some cases. A double charge, a charge you did not make, or a technical error on our side is refunded at any time, not only within 14 days. A change of mind after 14 days is looked at case by case; we would rather keep a player than keep a payment that felt unfair."
+    },
+    {
+      "question": "Does a refund delete my score history?",
+      "answer": "No. The free song guessing game keeps working as before, with the same track pool. What ends is the paid part: the ad-free play and the bigger game screen go back to what a free player sees. Your score history from your runs stays on your device."
+    },
+    {
+      "question": "Who handles my refund request?",
+      "answer": "This site is run by its owner alone, and every message is read. The same person who answers your message checks the payment and starts the refund. No call center, no ticket queue."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Guess the Song in 0 1 Seconds"
+    }
+  }
+}

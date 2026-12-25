@@ -1,0 +1,47 @@
+{
+  "title": "Privacy Policy | Guess the Song in 0 1 Seconds",
+  "description": "What Guess the Song in 0 1 Seconds stores, who processes it, and how to have it deleted.",
+  "h1": "Privacy Policy",
+  "heroText": "This site takes no advertising and tracks nobody. Here is everything it can hold about you.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "data",
+      "title": "What we hold",
+      "body": "",
+      "items": [
+        {
+          "title": "What the game handles",
+          "body": "Your guesses and scores are processed in your own browser. Nothing is sent to us unless you buy a plan."
+        },
+        {
+          "title": "Account email",
+          "body": "Signed-in players give us an email so we can run sign-in, purchases and receipts. We delete it when you ask or when the account closes."
+        },
+        {
+          "title": "Payment details",
+          "body": "Card details never reach this site. The hosted checkout provider holds them; we see only the payment record."
+        },
+        {
+          "title": "Paid-plan history",
+          "body": "A paid plan keeps your run history in our database so it follows you across devices. Ask and we delete it."
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Your rights",
+      "body": "Write through the [contact form](/contact/) to see, correct or delete anything we hold. We answer every request. How this site's own cookies work is on the [cookies page](/cookies/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Privacy Policy",
+        "url": "https://site.example/privacy/"
+      }
+    ]
+  }
+}

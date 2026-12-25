@@ -1,0 +1,11 @@
+{
+  "available": [
+    "/images/entities/plan-price.svg",
+    "/images/entities/plan-renewal.svg",
+    "/images/entities/plan-history.svg",
+    "/images/entities/plan-presets.svg",
+    "/images/entities/pro-yearly.svg",
+    "/images/entities/lifetime.svg"
+  ],
+  "missing": []
+}
