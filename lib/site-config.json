@@ -1,6 +1,6 @@
 {
   "title": "Guess the Song in 0.1 Seconds",
-  "description": "Name the song from 0.1 seconds of audio. A free, ad-free song guessing game that plays right in your browser - drag to unlock more and share your score.",
+  "description": "Name the song from 0.1 seconds of audio. A free, ad-supported song guessing game that plays right in your browser - drag to unlock more and share your score.",
   "brandName": "Guess the Song in 0 1 Seconds",
   "domain": "guess-the-song-in-0-1-seconds.shipsite-preview.dev",
   "language": "en",
@@ -10,7 +10,7 @@
       "path": "/",
       "contentKey": "home",
       "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
-      "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-free, no sign-up. Your first guess can land before the intro starts.",
+      "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-supported, no sign-up.",
       "index": true,
       "canonical": "/",
       "navLabel": "Guess the Song",
@@ -923,6 +923,7 @@
   ],
   "footerNote": "Guess the Song in 0.1 Seconds is an independent site run by its owner. It is not affiliated with Apple, iTunes, Spotify or any artist named on the site; clips are official previews served by Apple's public iTunes Search API. The full game is free.",
   "contactEmail": "hello@tenthsong.com",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -930,6 +931,5 @@
       "google_sign_in",
       "payment_platform"
     ]
-  },
-  "attribution": false
+  }
 }

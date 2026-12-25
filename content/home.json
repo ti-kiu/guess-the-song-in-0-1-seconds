@@ -1,6 +1,6 @@
 {
   "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
-  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, supported by ads, no sign-up. Your first guess can land before the intro starts.",
+  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-supported, no sign-up.",
   "h1": "Guess the Song in 0.1 Seconds",
   "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, supported by ads, no sign-up needed.",
   "ctas": [
@@ -79,6 +79,7 @@
   ],
   "schema": {
     "@context": "https://schema.org",
+    "dateModified": "2026-12-25",
     "@graph": [
       {
         "@type": "WebApplication",

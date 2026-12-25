@@ -9,6 +9,7 @@ import {
   type PoolId, type PoolEntry, type Track,
 } from "@/lib/guess-song";
 import type { UiStrings } from "@/lib/ui-strings";
+import { track as trackEvent } from "@/lib/shipsite-events";
 
 type Mode = "practice" | "run" | "summary";
 type Phase = "idle" | "working" | "success" | "error";
@@ -445,6 +446,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       a.click();
       a.remove();
       window.setTimeout(() => URL.revokeObjectURL(url), 5000);
+      trackEvent("export", { format: "png" });
     }, "image/png");
   }, [artistPool, pool, poolLabel, runScore, s]);
 

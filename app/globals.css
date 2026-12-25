@@ -150,6 +150,7 @@ a { color: inherit; }
 .band-tool { background: var(--accent); color: var(--on-accent); padding: var(--ss-section) 0; }
 .band-title { color: var(--on-accent); font-size: clamp(24px, 3vw, 38px); margin: 0 0 var(--ss-group); }
 .band-lede { color: #ffffff; max-width: 66ch; margin: var(--ss-group) auto 0; font-size: var(--text-0); }
+.band-updated { max-width: 66ch; margin: var(--ss-related) auto 0; text-align: center; font-size: var(--text-small); color: rgba(247, 244, 239, 0.92); }
 .band-entries { margin-top: var(--ss-related); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .band-entries-label { font-weight: 700; color: #ffffff; }
 .fig-axis { fill: var(--text); font: 700 11px var(--font-ui); }
@@ -309,6 +310,11 @@ a { color: inherit; }
 .sample-note { color: #ffffff; font-size: var(--text-small); margin: var(--ss-related) auto 0; max-width: 66ch; }
 
 /* Sections below the band */
+/* A bare container sitting directly on main's feature line already sits inside
+ * the gutters: give it the grid area's full width instead of shrinking it again
+ * (frame.css does the same for .ss-lines > .ss-container), so every section of
+ * the page shares one left edge. */
+main > .ss-container { inline-size: auto; }
 .split-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--ss-section); align-items: start; }
 .steps { list-style: none; counter-reset: step; padding: 0; margin: var(--ss-group) 0 0; display: grid; gap: var(--ss-related); }
 .steps > li { counter-increment: step; display: grid; grid-template-columns: 2ch minmax(0, 1fr); gap: 12px; }

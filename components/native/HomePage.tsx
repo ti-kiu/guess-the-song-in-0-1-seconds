@@ -27,6 +27,7 @@ function staircasePath(): string {
 export default async function HomePage() {
   const content = await loadPageContent("home");
   const s = uiStringsFor(siteConfig.language);
+  const schema = (content.schema ?? {}) as { dateModified?: string };
   const [howItWorks, scoring, playNow] = content.sections ?? [];
   const steps = (howItWorks?.steps ?? []).map((st) => ({ title: st.title, body: st.body }));
   const cards = (scoring?.items ?? []).map((it) => ({ title: it.title, body: it.body }));
@@ -42,6 +43,11 @@ export default async function HomePage() {
             <h1 id="home-title" className="band-title">{content.h1}</h1>
             <GuessSongTool strings={s} />
             <p className="band-lede">{renderInline(content.heroText)}</p>
+            {schema.dateModified ? (
+              <p className="band-updated">
+                {s.lastUpdated} <time dateTime={schema.dateModified}>{schema.dateModified}</time>
+              </p>
+            ) : null}
           </div>
         </section>
 
