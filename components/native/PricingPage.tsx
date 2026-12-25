@@ -24,16 +24,16 @@ const LIFETIME_CELLS: Record<string, string> = {
 };
 
 /** Splits a plan body into its leading price figure and the sentence that
- * follows it, so the card can set the intro figure large. */
+ * follows it, so the card can set the intro figure large. No struck "was"
+ * price is rendered: no plan carries a former price (16 CFR 233.1). */
 function splitPrice(body: string) {
   const m = body.match(/^\$[\d.]+/);
   const rest = m ? body.slice(m[0].length).trimStart() : body;
-  const renewal = m ? ((rest.match(/\$[\d.]+/) ?? [])[0] ?? "") : "";
-  return { big: m ? m[0] : "", rest, renewal };
+  return { big: m ? m[0] : "", rest };
 }
 
 function PlanCard({ plan, strings, featured }: { plan: PlanItem; strings: UiStrings; featured: boolean }) {
-  const { big, rest, renewal } = splitPrice(plan.body);
+  const { big, rest } = splitPrice(plan.body);
   const isFree = plan.title === "Free";
   return (
     <div className={featured ? "plan-card featured" : "plan-card"}>
@@ -41,12 +41,7 @@ function PlanCard({ plan, strings, featured }: { plan: PlanItem; strings: UiStri
         {plan.title}
         {featured ? <span className="plan-badge">{strings.recommended}</span> : null}
       </h3>
-      {big ? (
-        <p className="plan-price">
-          {big}
-          {renewal ? <s className="price-was">{renewal}</s> : null}
-        </p>
-      ) : null}
+      {big ? <p className="plan-price">{big}</p> : null}
       <p className="plan-body">{renderInline(rest)}</p>
       {/* Free-first launch: the paid plans show nothing to buy today
          (owner-accounts.md); the checkout links come with the change that
