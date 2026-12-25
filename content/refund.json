@@ -1,11 +1,11 @@
 {
   "title": "Refunds - Guess the Song in 0 1 Seconds",
-  "description": "How refunds work for Pro and Lifetime on the song guessing game. Ask inside the refund window and we refund it in full, through the contact form.",
+  "description": "The song guessing game is free and supported by ads, so there is nothing to buy. If a charge ever points at this site, ask on the contact page and we refund it in full.",
   "h1": "Refund policy",
-  "heroText": "We want every purchase here to be worth it. If a Pro plan or a Lifetime pass is not what you expected, ask within 14 days of buying and we refund it in full. Write us through the form on the [contact page](/contact/) and include the email you paid with and the date of the purchase.",
+  "heroText": "This game is free and supported by ads — there is no plan, no subscription and nothing to buy. If a charge still points at this site, write through the form on the [contact page](/contact/) and include what the charge says and the date, and we refund it in full.",
   "ctas": [
     {
-      "label": "Request a refund",
+      "label": "Ask about a charge",
       "href": "/contact/",
       "primary": true
     }
@@ -13,39 +13,22 @@
   "sections": [
     {
       "id": "what-you-bought",
-      "title": "What you may have bought",
-      "body": "The site sells one paid yearly plan and one one-time pass, so a refund always matches one of these two charges:",
-      "table": {
-        "caption": "Plans and their prices",
-        "columns": [
-          "Plan",
-          "What it is",
-          "Price"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Pro",
-              "Yearly plan for the song guessing game: ad-free play, a bigger game screen and faster loading",
-              "$19.99 a year, or $14.99 for your first year as a new customer"
-            ],
-            "recordKey": "pro-yearly",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://playdaily.org/plans"
-          },
-          {
-            "cells": [
-              "Lifetime",
-              "A one-time pass with no subscription: the same ad-free play and larger screen, kept forever",
-              "$29.99 once"
-            ],
-            "recordKey": "lifetime",
-            "observedAt": "2026-12-25",
-            "sourceUrl": "https://playdaily.org/plans"
-          }
-        ],
-        "lastCheckedAt": "2026-12-25"
-      }
+      "title": "What a charge could be",
+      "body": "The game needs no account and takes no payment, so the only charge that could ever point at this site is one you did not make. That is still our problem, not yours:",
+      "items": [
+        {
+          "title": "A charge you did not make",
+          "body": "Write to us with what the charge says and the date. We confirm it and refund the full amount."
+        },
+        {
+          "title": "A double payment",
+          "body": "If a technical error ever charged you twice, the extra payment comes back in full."
+        },
+        {
+          "title": "A payment platform error",
+          "body": "If a provider charges in our name by mistake, we start the refund on our side the same day we see it."
+        }
+      ]
     },
     {
       "id": "how-refunds-work",
@@ -54,7 +37,7 @@
       "steps": [
         {
           "title": "Write to us",
-          "body": "Use the form on the [contact page](/contact/). Include the email address on the purchase, what you bought and the date."
+          "body": "Use the form on the [contact page](/contact/). Include what the charge says, the amount and the date."
         },
         {
           "title": "We check the charge",
@@ -69,38 +52,47 @@
     {
       "id": "what-refunds-cover",
       "title": "What a refund covers",
-      "body": "A full refund inside the window described above covers any of the paid plans on this music quiz game, including a Pro renewal you did not mean to keep. A charge from later on is looked at case by case; we can still refund a double payment or a technical error at any time.",
+      "body": "Any charge that points at this site is refunded in full: a payment you did not want is refunded inside the window described above, and a double payment or a technical error is refunded at any time.",
       "items": [
         {
-          "title": "Pro, first year",
-          "body": "If $14.99 for your first year disappointed you, ask inside the refund window and the full amount comes back."
+          "title": "Nothing to pay here",
+          "body": "The game is free and supported by ads: no plan, no subscription, no one-time pass. If a page or a message ever asks you to pay for this game, that page is not ours — tell us on the contact page."
         },
         {
-          "title": "Pro, renewal",
-          "body": "A yearly renewal you did not want is refunded in full when you ask inside the refund window."
+          "title": "A refund asked in time",
+          "body": "Ask within 14 days of a charge that points at this site and the full amount comes back, whatever the reason."
         },
         {
-          "title": "Lifetime",
-          "body": "The $29.99 one-time pass is refunded in full inside the refund window, and the pass ends with the refund."
-        },
-        {
-          "title": "Cancellation",
-          "body": "You can cancel Pro at any time and keep playing until the paid period ends; cancelling alone is not a refund, but a refund asked inside the window includes it."
+          "title": "After the window",
+          "body": "A double charge, a charge you did not make or a technical error on our side is refunded at any time, not only inside the window."
         }
       ]
     },
     {
       "id": "about-the-game",
-      "title": "What you are paying for",
-      "body": "The purchase removes ads from the song intro quiz and opens a bigger game screen. What that buys, piece by piece:",
+      "title": "What the game costs",
+      "body": "Nothing. The whole game is free, and ads keep it that way. What every run gives you, piece by piece:",
       "items": [
-        { "title": "Ad-free", "body": "Paid play removes the ads from the song intro quiz." },
-        { "title": "A bigger game screen", "body": "The game opens on a larger screen for the same quiz." },
-        { "title": "The free game stays", "body": "Press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock more audio when you need it." },
-        { "title": "Wrong guesses are safe", "body": "A wrong guess costs points but never ends a run." },
-        { "title": "Your track pool", "body": "Guess kpop hits, rap tracks or older chart songs, and narrow the pool with the genre and artist filter." },
-        { "title": "Share your score", "body": "Share your score after each run." },
-        { "title": "Maybe no plan at all", "body": "If the free game already gives you what you wanted, you do not need to pay — we say the same on the [pricing page](/pricing/)." }
+        {
+          "title": "The first guess is 0.1 seconds",
+          "body": "Press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock more audio when you need it."
+        },
+        {
+          "title": "Wrong guesses are safe",
+          "body": "A wrong guess costs points but never ends a run."
+        },
+        {
+          "title": "Your track pool",
+          "body": "Guess kpop hits, rap tracks or older chart songs, and narrow the pool with the genre and artist filter."
+        },
+        {
+          "title": "Share your score",
+          "body": "Share your score after each run."
+        },
+        {
+          "title": "Your history stays yours",
+          "body": "Your run history is kept on this device for 7 days, then deleted — no account, nothing to pay."
+        }
       ]
     }
   ],
@@ -115,11 +107,11 @@
     },
     {
       "question": "Does a refund delete my score history?",
-      "answer": "No. The free song guessing game keeps working as before, with the same track pool. What ends is the paid part: the ad-free play and the bigger game screen go back to what a free player sees. Your score history from your runs stays on your device."
+      "answer": "No. The free song guessing game keeps working exactly as before, with the same track pool. Your score history from your runs stays on your device."
     },
     {
       "question": "Who handles my refund request?",
-      "answer": "This site is run by its owner alone, and every message is read. The same person who answers your message checks the payment and starts the refund. No call center, no ticket queue."
+      "answer": "This site is run by its owner alone, and every message is read. The same person who answers your message checks the charge and starts the refund. No call center, no ticket queue."
     }
   ],
   "schema": {

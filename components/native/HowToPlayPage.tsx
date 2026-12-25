@@ -98,9 +98,6 @@ export default async function HowToPlayPage() {
           <a className="btn btn-secondary" href="/artists/">
             Guess the song by artist
           </a>
-          <a className="btn btn-secondary" href="/pricing/">
-            Pricing
-          </a>
         </nav>
       </main>
       <SiteFooter config={siteConfig} />

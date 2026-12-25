@@ -45,35 +45,6 @@
       "lastModified": "2026-12-25"
     },
     {
-      "path": "/pricing/",
-      "contentKey": "pricing",
-      "title": "Go Pro - Pricing | Guess the Song in 0 1 Seconds",
-      "description": "The game is free. Go Pro keeps your run history in the cloud and saves your genre filter as presets: $14.99 for your first year, or $29.99 once for Lifetime.",
-      "index": true,
-      "canonical": "/pricing/",
-      "navLabel": "Pricing",
-      "role": "pricing",
-      "routeArchetype": "pricing",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/pricing/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "5e134778143b1515589af031882ddef66a80e9e2848dc7575368045c72510881",
-      "requiredStates": [
-        "plans_ready",
-        "checkout_unavailable_or_removed"
-      ],
-      "requiredActions": [
-        "inspect_plan_limits",
-        "select_plan_or_contact"
-      ],
-      "copyContractRef": "copy:8fcc0550ed91223c58250c563b2334998b1799aeccbfdd5760bf78569302033c",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-25"
-    },
-    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact | Guess the Song in 0 1 Seconds",
@@ -161,7 +132,7 @@
       "path": "/cookies/",
       "contentKey": "cookies",
       "title": "Cookies | Guess the Song in 0 1 Seconds",
-      "description": "This site sets no advertising or tracking cookies — only the ones sign-in and checkout need.",
+      "description": "This site sets no advertising or tracking cookies — only the strictly necessary ones the game itself needs.",
       "index": false,
       "canonical": "/cookies/",
       "navLabel": "Cookies | Guess the Song in 0 1 Seconds",
@@ -246,10 +217,6 @@
     {
       "label": "How to play",
       "href": "/how-to-play/"
-    },
-    {
-      "label": "Pricing",
-      "href": "/pricing/"
     }
   ],
   "navGroups": [],
@@ -489,39 +456,6 @@
                 "span": 4
               }
             ]
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/pricing/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "label": "Go Pro pricing",
-            "emphasis": "lead"
-          },
-          {
-            "type": "cards",
-            "variant": "three plan columns side by side, Pro highlighted with an acc",
-            "source": "plans"
-          },
-          {
-            "type": "table",
-            "variant": "grouped comparison rows, recommended column tinted",
-            "source": "comparison",
-            "mobilePresentation": "cards"
-          },
-          {
-            "type": "faq",
-            "source": "faq"
           },
           {
             "type": "footer"
@@ -953,10 +887,6 @@
         {
           "label": "How to play",
           "href": "/how-to-play/"
-        },
-        {
-          "label": "Pricing",
-          "href": "/pricing/"
         }
       ]
     },

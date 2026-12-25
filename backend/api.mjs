@@ -574,12 +574,14 @@ export async function handleApiRequest(request, env) {
       case "/api/presets": return await handlePresets(request, env, null);
       case "/api/me/entitlements": return await handleEntitlements(request, env);
       case "/api/auth/me": return await handleAuthMe(request, env);
-      case "/api/pay/plan": return await handlePayPlan(request, env);
       case "/api/pay/status": return await handlePayStatus(request, env);
-      case "/api/pay/checkout": return await handleCheckout(request, env);
-      case "/api/pay/return": return await handlePayReturn(request, env);
-      case "/api/pay/portal": return await handlePayPortal(request, env);
-      case "/api/pay/webhook": return await handleWebhook(request, env);
+      // The site is ad-monetized and sells nothing (owner, orq_rwxo2xnvzu): the sell-side
+      // payment endpoints stay unrouted, so no Stripe wiring is reachable from anywhere.
+      case "/api/pay/plan": return json({ error: "payments_not_offered" }, 404);
+      case "/api/pay/checkout": return json({ error: "payments_not_offered" }, 404);
+      case "/api/pay/return": return json({ error: "payments_not_offered" }, 404);
+      case "/api/pay/portal": return json({ error: "payments_not_offered" }, 404);
+      case "/api/pay/webhook": return json({ error: "payments_not_offered" }, 404);
       case "/api/_site/events":
         return await handleSiteEvents(request, env);
       case "/api/_site/contact": return await handleContact(request, env);

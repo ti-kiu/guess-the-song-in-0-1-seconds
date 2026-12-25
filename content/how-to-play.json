@@ -76,13 +76,13 @@
     {
       "id": "take-it-live",
       "title": "Take the drills into a real game",
-      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free, no sign-up, no ads, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1."
+      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free and supported by ads, no sign-up, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1."
     }
   ],
   "faq": [
     {
       "question": "Do I need an account to play a run?",
-      "answer": "No. The game on the [home page](/) is free, needs no sign-up, and carries no ads — you can start a run the moment the page loads. If you want your scores kept across devices, that is what the plans on [pricing](/pricing/) are for."
+      "answer": "No. The game on the [home page](/) is free, needs no sign-up, and is supported by ads — you can start a run the moment the page loads. There is no subscription and nothing to buy."
     },
     {
       "question": "What if a clip fails to load mid-run?",

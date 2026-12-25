@@ -1,18 +1,13 @@
 {
   "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
-  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-free, no sign-up. Your first guess can land before the intro starts.",
+  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, supported by ads, no sign-up. Your first guess can land before the intro starts.",
   "h1": "Guess the Song in 0.1 Seconds",
-  "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, ad-free, no sign-up needed.",
+  "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, supported by ads, no sign-up needed.",
   "ctas": [
     {
       "label": "Start a run",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "See Go Pro",
-      "href": "/pricing/",
-      "primary": false
     }
   ],
   "sections": [
@@ -50,7 +45,7 @@
         },
         {
           "title": "Your record",
-          "body": "Your run history stays on this device for 7 days. Go Pro keeps it in the cloud across devices."
+          "body": "Your run history stays on this device for 7 days — no account needed."
         },
         {
           "title": "Beat your friends",
@@ -61,7 +56,7 @@
     {
       "id": "play-now",
       "title": "Ready when you are",
-      "body": "No account, no waiting, no ads. Make it your daily run — your first one starts now."
+      "body": "No account, no waiting — ads keep the game free. Make it your daily run; your first one starts now."
     }
   ],
   "faq": [
@@ -71,7 +66,7 @@
     },
     {
       "question": "Is it really free?",
-      "answer": "Yes. The full game is free, ad-free and needs no sign-up. [Go Pro](/pricing/) adds cloud run history and saved presets — the game itself stays free."
+      "answer": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription and nothing to buy."
     },
     {
       "question": "Can I play a rap-only run?",
@@ -79,7 +74,7 @@
     },
     {
       "question": "What happens to my scores?",
-      "answer": "Your run history is kept on this device for 7 days, then deleted. Paid plans can keep it in the cloud instead — details are on the [pricing page](/pricing/), and our [privacy policy](/privacy/) explains the whole picture."
+      "answer": "Your run history is kept on this device for 7 days, then deleted. Our [privacy policy](/privacy/) explains the whole picture."
     }
   ],
   "schema": {
@@ -97,7 +92,7 @@
             "priceCurrency": "USD"
           }
         ],
-        "description": "A music quiz game: guess the song from 0.1 seconds of a charting hit, unlock up to 30 seconds if you need more. Free, ad-free, no sign-up."
+        "description": "A music quiz game: guess the song from 0.1 seconds of a charting hit, unlock up to 30 seconds if you need more. Free, supported by ads, no sign-up."
       },
       {
         "@type": "FAQPage",
@@ -115,7 +110,7 @@
             "name": "Is it really free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The full game is free, ad-free and needs no sign-up. Go Pro adds cloud run history and saved presets — the game itself stays free."
+              "text": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription and nothing to buy."
             }
           },
           {
@@ -131,7 +126,7 @@
             "name": "What happens to my scores?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your run history is kept on this device for 7 days, then deleted. Paid plans can keep it in the cloud instead."
+              "text": "Your run history is kept on this device for 7 days, then deleted."
             }
           }
         ]
