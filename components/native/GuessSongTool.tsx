@@ -156,7 +156,14 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   const handlePlay = useCallback(() => {
     ensureAudio();
     const el = audioRef.current;
-    if (el && !el.paused) { el.pause(); setPlaying(false); return; }
+    if (playing) {
+      // The clip auto-pauses at the unlock threshold, so the element's paused
+      // flag is an unreliable toggle signal: follow the React state instead.
+      el?.pause();
+      setPlaying(false);
+      lastActionRef.current = null;
+      return;
+    }
     lastActionRef.current = { kind: "play" };
     if (mode !== "practice") {
       if (track) startPlayback(track);
@@ -177,7 +184,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       })
       .catch(fail)
       .finally(() => setClipLoading(false));
-  }, [ensureAudio, fail, mode, query, resolvedFrom, startPlayback, track]);
+  }, [ensureAudio, fail, mode, playing, query, resolvedFrom, startPlayback, track]);
 
   const checkGuess = useCallback(async () => {
     if (busyRef.current) return;
@@ -512,6 +519,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               onClick={handlePlay}
               disabled={clipLoading}
               aria-label={playing ? s.pauseLabel : s.playLabel}
+              aria-pressed={playing}
             >
               <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
                 <g className={"play-face" + (playing ? " is-off" : "")}>
