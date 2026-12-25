@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   MIN_UNLOCK, MAX_UNLOCK, RUN_LENGTH,
   judgeGuess, songPoints, formatPoints, searchTrack, drawRun,
+  drawArtistRun,
   isGuessSongError,
   type PoolId, type PoolEntry, type Track,
 } from "@/lib/guess-song";
@@ -41,6 +42,7 @@ type LastAction =
   | { kind: "play" }
   | { kind: "check" }
   | { kind: "run"; pool: PoolId }
+  | { kind: "artist"; artist: string }
   | { kind: "next" }
   | null;
 
@@ -52,6 +54,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   const [resolvedFrom, setResolvedFrom] = useState("");
   const [mode, setMode] = useState<Mode>("practice");
   const [pool, setPool] = useState<PoolId | null>(null);
+  const [artistPool, setArtistPool] = useState<string | null>(null);
   const [songs, setSongs] = useState<PoolEntry[]>([]);
   const [songIndex, setSongIndex] = useState(0);
   const [runScore, setRunScore] = useState(0);
@@ -315,10 +318,59 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     setPhase("success");
   }, [s, songIndex, stopPlayback, track]);
 
+  const startArtistRun = useCallback(
+    async (name: string) => {
+      if (busyRef.current) return;
+      busyRef.current = true;
+      lastActionRef.current = { kind: "artist", artist: name };
+      setError(null);
+      setResult(null);
+      setResultKind(null);
+      setCopied(false);
+      stopPlayback();
+      setPool(null);
+      setArtistPool(name);
+      setMode("run");
+      setRunScore(0);
+      setWrongs(0);
+      setUnlock(SAMPLE.unlock);
+      setGuess("");
+      setRevealed(false);
+      setPhase("working");
+      try {
+        const list = await drawArtistRun(name, RUN_LENGTH);
+        setSongs(list);
+        const t = await searchTrack(list[0].query);
+        setTrack(t);
+        setResolvedFrom(t.title + " " + t.artist);
+        setSongIndex(0);
+        setPhase("idle");
+      } catch (e) {
+        setMode("practice");
+        setArtistPool(null);
+        fail(e);
+      } finally {
+        busyRef.current = false;
+      }
+    },
+    [drawArtistRun, fail, searchTrack, stopPlayback],
+  );
+
+  // A run started from the artists directory lands on the tool with
+  // ?artist=<name>; the run starts as soon as the visitor arrives.
+  const artistBootRef = useRef(false);
+  useEffect(() => {
+    if (artistBootRef.current) return;
+    artistBootRef.current = true;
+    const name = new URLSearchParams(window.location.search).get("artist");
+    if (name && name.trim()) void startArtistRun(name.trim());
+  }, [startArtistRun]);
+
   const endRun = useCallback(() => {
     stopPlayback();
     setMode("practice");
     setPool(null);
+    setArtistPool(null);
     setSongs([]);
     setSongIndex(0);
     setRunScore(0);
@@ -335,14 +387,14 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   }, [stopPlayback]);
 
   const copyScore = useCallback(async () => {
-    const text = `I scored ${formatPoints(runScore)} on Guess the Song in 0.1 Seconds — ${pool ? poolLabel(pool) : s.poolMix} run. Beat that: ${window.location.origin}/`;
+    const text = `I scored ${formatPoints(runScore)} on Guess the Song in 0.1 Seconds — ${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run. Beat that: ${window.location.origin}/`;
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
     } catch {
       setCopied(false);
     }
-  }, [pool, poolLabel, runScore, s]);
+  }, [artistPool, pool, poolLabel, runScore, s]);
 
   const saveCard = useCallback(() => {
     const canvas = document.createElement("canvas");
@@ -368,7 +420,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     ctx.fillStyle = muted;
     ctx.font = "400 22px 'Atkinson Hyperlegible', system-ui, sans-serif";
     ctx.fillText(
-      `${pool ? poolLabel(pool) : s.poolMix} run · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}`,
+      `${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}`,
       32,
       252,
     );
@@ -386,7 +438,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       a.remove();
       window.setTimeout(() => URL.revokeObjectURL(url), 5000);
     }, "image/png");
-  }, [pool, poolLabel, runScore, s]);
+  }, [artistPool, pool, poolLabel, runScore, s]);
 
   const retry = useCallback(() => {
     const a = lastActionRef.current;
@@ -394,8 +446,9 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     if (a.kind === "play") handlePlay();
     else if (a.kind === "check") void checkGuess();
     else if (a.kind === "run") void startRun(a.pool);
+    else if (a.kind === "artist") void startArtistRun(a.artist);
     else if (a.kind === "next") void advance();
-  }, [advance, checkGuess, handlePlay, startRun]);
+  }, [advance, checkGuess, handlePlay, startArtistRun, startRun]);
 
   const bars = useMemo(() => waveBars(track ? track.title + track.artist : SAMPLE.query), [track]);
   const litBars = Math.max(1, Math.ceil((unlock / MAX_UNLOCK) * BARS));
@@ -415,7 +468,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       >
         {mode === "run" && (
           <div className="run-status">
-            <span className="run-status-song">{fill(s.songKOf5, { k: String(songIndex + 1), pool: pool ? poolLabel(pool) : s.poolMix })}</span>
+            <span className="run-status-song">{fill(s.songKOf5, { k: String(songIndex + 1), pool: artistPool ?? (pool ? poolLabel(pool) : s.poolMix) })}</span>
             <span className="run-status-score">{fill(s.runScoreLabel, { points: formatPoints(runScore) })}</span>
             <button type="button" className="text-link" onClick={endRun}>{s.endRun}</button>
           </div>
@@ -560,7 +613,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               <div className="run-summary-actions">
                 <button type="button" className="btn btn-secondary" onClick={() => void copyScore()}>{copied ? s.copied : s.copyScore}</button>
                 <button type="button" className="btn btn-secondary" onClick={saveCard}>{s.saveCard}</button>
-                <button type="button" className="btn btn-primary" onClick={() => pool && void startRun(pool)}>{s.anotherRun}</button>
+                <button type="button" className="btn btn-primary" onClick={() => (artistPool ? void startArtistRun(artistPool) : pool && void startRun(pool))}>{s.anotherRun}</button>
                 <button type="button" className="text-link" onClick={endRun}>{s.backToPractice}</button>
               </div>
             </div>

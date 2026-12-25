@@ -314,6 +314,10 @@ a { color: inherit; }
 .mini-cards { list-style: none; padding: 0; margin: var(--ss-group) 0 0; display: grid; gap: var(--ss-related); }
 .mini-card { background: var(--surface); border-radius: var(--radius); padding: 16px 18px; }
 .mini-card .step-title { font-weight: 700; display: block; margin-bottom: 4px; }
+/* The same card as a control: the whole card opens the artist run. */
+a.mini-card.artist-card { display: block; color: inherit; text-decoration: none; min-block-size: 44px; }
+a.mini-card.artist-card:hover .step-title,
+a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-decoration: underline; text-underline-position: under; }
 .score-figure-box { background: var(--surface); border-radius: var(--radius); padding: 16px 18px; }
 .score-figure-box svg { display: block; width: 100%; height: auto; }
 .score-figure-box figcaption { color: var(--text-muted); font-size: var(--text-small); margin-top: 8px; }

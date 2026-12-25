@@ -1,0 +1,111 @@
+import { loadPageContent } from "@/lib/content-loader";
+import { siteConfig } from "@/lib/site-config";
+import { renderInline } from "@/lib/md";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import AdSlot from "@/components/site/AdSlot";
+import { Cards } from "@/components/Layout";
+import { artistDirectory } from "@/lib/guess-song";
+
+type Section = { id: string; title: string; body?: string };
+type FaqEntry = { question: string; answer: string };
+type Cta = { label: string; href: string; primary?: boolean };
+
+export default async function ArtistsPage() {
+  const content = await loadPageContent("artists");
+  const sections = (content.sections ?? []) as unknown as Section[];
+  const howScoring = sections.find((x) => x.id === "how-scoring-works");
+  const runShape = sections.find((x) => x.id === "run-shape");
+  const directory = sections.find((x) => x.id === "artist-directory");
+  const fromHere = sections.find((x) => x.id === "from-here");
+  const faq = (content.faq ?? []) as FaqEntry[];
+  const ctas = (content.ctas ?? []) as Cta[];
+  // Read at build time from the same live iTunes charts the runs draw from,
+  // with a fixed fallback so the grid is never empty.
+  const artists = await artistDirectory(24);
+
+  return (
+    <>
+      <SiteHeader config={siteConfig} />
+      <main id="main" className="page-shell wrap">
+        <header>
+          <h1>{content.h1}</h1>
+          <p className="lead">{renderInline(content.heroText)}</p>
+          {ctas.length ? (
+            <div className="closing-actions doc-ctas">
+              {ctas.map((cta) => (
+                <a
+                  key={cta.href}
+                  className={cta.primary ? "btn btn-primary" : "btn btn-secondary"}
+                  href={cta.href}
+                >
+                  {cta.label}
+                </a>
+              ))}
+            </div>
+          ) : null}
+        </header>
+        {howScoring ? (
+          <section id={howScoring.id} aria-labelledby={`${howScoring.id}-t`}>
+            <h2 id={`${howScoring.id}-t`} className="section-h2">
+              {howScoring.title}
+            </h2>
+            <p className="lead">{renderInline(howScoring.body ?? "")}</p>
+          </section>
+        ) : null}
+        {runShape ? (
+          <section id={runShape.id} aria-labelledby={`${runShape.id}-t`}>
+            <h2 id={`${runShape.id}-t`} className="section-h2">
+              {runShape.title}
+            </h2>
+            <p className="lead">{renderInline(runShape.body ?? "")}</p>
+          </section>
+        ) : null}
+        {directory ? (
+          <section id={directory.id} aria-labelledby={`${directory.id}-t`}>
+            <h2 id={`${directory.id}-t`} className="section-h2">
+              {directory.title}
+            </h2>
+            <p className="lead">{renderInline(directory.body ?? "")}</p>
+            <Cards>
+              {artists.map((name) => (
+                <a
+                  key={name}
+                  className="mini-card artist-card"
+                  href={`/?artist=${encodeURIComponent(name)}`}
+                >
+                  <span className="step-title">{name}</span>
+                </a>
+              ))}
+            </Cards>
+          </section>
+        ) : null}
+        {fromHere ? (
+          <section id={fromHere.id} aria-labelledby={`${fromHere.id}-t`}>
+            <h2 id={`${fromHere.id}-t`} className="section-h2">
+              {fromHere.title}
+            </h2>
+            <p className="lead">{renderInline(fromHere.body ?? "")}</p>
+          </section>
+        ) : null}
+        {faq.length ? (
+          <section id="faq" aria-labelledby="faq-t">
+            <h2 id="faq-t" className="section-h2">
+              Questions
+            </h2>
+            <div className="ss-faq">
+              {faq.map((entry) => (
+                <details key={entry.question} className="ss-faq-item">
+                  <summary>{entry.question}</summary>
+                  <p>{renderInline(entry.answer)}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        ) : null}
+        {/* Monetization is AdSense (owner decision): the slot stays empty until the owner's NEXT_PUBLIC_ADSENSE_CLIENT is connected. */}
+        <AdSlot label="Advertisement" />
+      </main>
+      <SiteFooter config={siteConfig} />
+    </>
+  );
+}

@@ -210,9 +210,24 @@
       "copyContractRef": "copy:4f2ef2be50a6ae2d55180d0ab7590858cad93c9b2f79d6c4108c67dc3d638cf1",
       "verdict": "not_applicable",
       "lastModified": "2026-12-25"
+    },
+    {
+      "path": "/artists/",
+      "contentKey": "artists",
+      "role": "directory",
+      "title": "Guess the Song by Artist - Artist Runs",
+      "description": "Pick an artist and start a 0.1-second guessing run drawn only from their catalog. Five songs a run, 10,000-point scoring, wrong guesses never end the run.",
+      "index": true,
+      "navLabel": "Artists",
+      "lastModified": "2026-12-25",
+      "canonical": "/artists/"
     }
   ],
   "nav": [
+    {
+      "label": "Artists",
+      "href": "/artists/"
+    },
     {
       "label": "Guess the Song",
       "href": "/"

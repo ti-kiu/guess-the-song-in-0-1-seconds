@@ -174,3 +174,81 @@ export async function drawRun(pool: PoolId, count = RUN_LENGTH, signal?: AbortSi
   }
   return pool2.slice(0, count);
 }
+
+/** Match a chart/search artist against a directory name: normalized equality or containment. */
+export function sameArtist(a: string, b: string): boolean {
+  const na = normalizeGuess(a);
+  const nb = normalizeGuess(b);
+  if (!na || !nb) return false;
+  return na === nb || na.includes(nb) || nb.includes(na);
+}
+
+/** Draw a run's songs from one artist's catalog: their own tracks resolved through
+ * iTunes Search (keyless, official previews only), deduplicated and shuffled. */
+export async function drawArtistRun(artist: string, count = RUN_LENGTH, signal?: AbortSignal): Promise<PoolEntry[]> {
+  const url = `https://itunes.apple.com/search?term=${encodeURIComponent(artist)}&entity=song&limit=200`;
+  let data: { results?: ITunesResult[] };
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) throw new Error(`status ${res.status}`);
+    data = (await res.json()) as { results?: ITunesResult[] };
+  } catch {
+    throw { code: "search_fail", message: "the artist search did not answer" } as GuessSongError;
+  }
+  const seen = new Set<string>();
+  const pool2: PoolEntry[] = [];
+  for (const r of data.results ?? []) {
+    if (!r.previewUrl || !r.trackName || !r.artistName) continue;
+    if (!sameArtist(r.artistName, artist)) continue;
+    const key = `${normalizeTitle(r.trackName)}|${normalizeGuess(r.artistName)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pool2.push({ title: r.trackName, artist: r.artistName, query: `${r.trackName} ${r.artistName}` });
+  }
+  if (pool2.length < count) {
+    throw { code: "search_fail", message: "not enough tracks for that artist" } as GuessSongError;
+  }
+  // Fisher–Yates, then take the first `count`.
+  for (let i = pool2.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool2[i], pool2[j]] = [pool2[j], pool2[i]];
+  }
+  return pool2.slice(0, count);
+}
+
+/** The artist directory: the most-charted artists across the site's pools,
+ * read at build time from the same live iTunes charts the runs draw from.
+ * Falls back to a fixed list of artists a chart run always carries when the
+ * feeds do not answer, so the grid is never empty. */
+const DIRECTORY_FALLBACK = [
+  "Taylor Swift", "The Weeknd", "Drake", "Billie Eilish", "Sabrina Carpenter", "SZA",
+  "Dua Lipa", "Olivia Rodrigo", "Kendrick Lamar", "Bad Bunny", "Post Malone", "Ariana Grande",
+  "Doja Cat", "Ed Sheeran", "Bruno Mars", "Lady Gaga", "Miley Cyrus", "Justin Bieber",
+  "Eminem", "BTS", "Stray Kids", "NewJeans", "ROSÉ", "Jennie",
+];
+
+export async function artistDirectory(count = 24, signal?: AbortSignal): Promise<string[]> {
+  const tally = new Map<string, number>();
+  const feeds = await Promise.allSettled(
+    Object.values(POOL_RSS).map(async (url) => {
+      const res = await fetch(url, { signal });
+      if (!res.ok) throw new Error(`status ${res.status}`);
+      return (await res.json()) as { feed?: { entry?: RSSEntry | RSSEntry[] } };
+    }),
+  );
+  for (const feed of feeds) {
+    if (feed.status !== "fulfilled") continue;
+    const entries = feed.value.feed?.entry;
+    const list = Array.isArray(entries) ? entries : entries ? [entries] : [];
+    for (const entry of list) {
+      const artist = entry["im:artist"]?.label ?? "";
+      if (!artist) continue;
+      tally.set(artist, (tally.get(artist) ?? 0) + 1);
+    }
+  }
+  if (tally.size === 0) return DIRECTORY_FALLBACK.slice(0, count);
+  return [...tally.entries()]
+    .sort((a, b) => (b[1] - a[1]) || a[0].localeCompare(b[0]))
+    .slice(0, count)
+    .map(([artist]) => artist);
+}

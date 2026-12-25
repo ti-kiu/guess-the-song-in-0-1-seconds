@@ -1,0 +1,41 @@
+{
+  "title": "Guess the Song by Artist - Artist Runs | Guess the Song in 0 1 Seconds",
+  "description": "Pick an artist and start a 0.1-second guessing run drawn only from their catalog. Five songs a run, 10,000-point scoring, wrong guesses never end the run.",
+  "h1": "Guess the Song by Artist",
+  "heroText": "Pick an artist from the grid below and you get a dedicated 0.1-second run drawn only from their catalog. Same engine, same scoring as the main game — just their songs.",
+  "ctas": [
+    {
+      "label": "Play the main game",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-scoring-works",
+      "title": "How an artist run scores",
+      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep."
+    },
+    {
+      "id": "run-shape",
+      "title": "The shape of a run",
+      "body": "Five songs a run. If a clip has you stuck, drag the slider or press +1s to unlock a longer clip — at a cost to your score, never to your streak. A wrong guess never ends your run; you keep guessing until you land it."
+    },
+    {
+      "id": "artist-directory",
+      "title": "Pick your artist",
+      "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog, so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
+    },
+    {
+      "id": "from-here",
+      "title": "From here",
+      "body": "Head back to the [main game](/) to play, or browse the genre runs from there. If you find yourself returning to the same artists, Go Pro saves your filter as a preset that loads with one tap — the plans are on [pricing](/pricing/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why isn't a particular artist in the grid?",
+      "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here."
+    }
+  ]
+}
