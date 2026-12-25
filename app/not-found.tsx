@@ -2,6 +2,7 @@ import { siteConfig } from "@/lib/site-config";
 import { recipeStyles } from "@/components/native/recipe-styles";
 import { staticAssetHref } from "@/lib/static-assets";
 import { Brand, Footer, Header, Section } from "@/components/Layout";
+import AnalyticsLoader from "@/components/AnalyticsLoader";
 import "./frame.css";
 import "./globals.css";
 
@@ -107,6 +108,7 @@ export default function NotFound() {
             </div>
           ))}
         </Footer>
+        <AnalyticsLoader tags={siteConfig.analyticsTags} />
       </body>
     </html>
   );
