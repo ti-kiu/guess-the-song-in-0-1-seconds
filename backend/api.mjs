@@ -114,6 +114,7 @@ async function handleContact(request, env) {
   const bytes = crypto.getRandomValues(new Uint8Array(8));
   const id = "msg_" + [...bytes].map((b) => b.toString(16).padStart(2, "0")).join("");
   const payload = JSON.stringify({
+    name: String(body.name ?? body["message-name"] ?? "").trim().slice(0, 200),
     email: email.slice(0, 320),
     message: message.slice(0, 10000),
     user_agent: (request.headers.get("user-agent") ?? "").slice(0, 300),

@@ -1,5 +1,5 @@
 {
-  "title": "Go Pro - Pricing | Guess the Song in 0 1 Seconds",
+  "title": "Song Guessing Game Pro - Pricing | Guess the Song in 0 1 Seconds",
   "description": "The game is free. Go Pro keeps your run history in the cloud and saves your genre filter as presets: $14.99 for your first year, or $29.99 once for Lifetime.",
   "h1": "Go Pro pricing",
   "heroText": "The full game is free for everyone, and it stays that way: ad-free, no sign-up. These plans are for players who want their scores kept for years, their favorite genre filter saved as a preset, and everything waiting on any device they open.",
@@ -16,7 +16,7 @@
         },
         {
           "title": "Pro",
-          "body": "$14.99 for your first year (new customers only), then $19.99 a year. Cancel anytime. ≈ $1.67/mo billed yearly. Cloud run history for 10 years, saved presets, your scores on every device."
+          "body": "$14.99 for your first year (new customers only), then the plan renews at the standard yearly rate in the table below, and you can cancel before any renewal. ≈ $1.67/mo billed yearly. Cloud run history for 10 years, saved presets, your scores on every device."
         },
         {
           "title": "Lifetime",
@@ -89,7 +89,7 @@
   "faq": [
     {
       "question": "Can I get a refund?",
-      "answer": "Yes. If Go Pro is not for you, write to us through the [contact form](/contact/) within 14 days of a payment and we refund it in full. The full rules are on our [refund policy](/refund/)."
+      "answer": "Yes. If Go Pro is not for you, write to us through the [contact form](/contact/) inside the refund window described on our [refund policy](/refund/) and we refund it in full."
     },
     {
       "question": "How do I cancel Pro?",
@@ -97,7 +97,7 @@
     },
     {
       "question": "Who pays $14.99?",
-      "answer": "New customers only, for their first year. From your second year Pro renews at $19.99 a year, and you can cancel before that happens."
+      "answer": "New customers only, for their first year. From your second year Pro renews at the standard yearly rate, and you can cancel before that happens."
     },
     {
       "question": "How can I pay?",
@@ -105,7 +105,7 @@
     },
     {
       "question": "Does Lifetime expire?",
-      "answer": "No. It is a one-time payment, it never renews, and your cloud run history is kept for 100 years."
+      "answer": "No. It is a one-time payment, it never renews, and nothing in the plan runs out."
     }
   ],
   "schema": {
@@ -136,7 +136,7 @@
             "name": "Can I get a refund?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "If Go Pro is not for you, write through the contact form within 14 days of a payment and it is refunded in full."
+              "text": "If Go Pro is not for you, write through the contact form inside the refund window described on the refund policy and it is refunded in full."
             }
           },
           {
@@ -152,7 +152,7 @@
             "name": "Who pays $14.99?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "New customers only, for their first year. From year two Pro renews at $19.99 a year."
+              "text": "New customers only, for their first year. From year two Pro renews at the standard yearly rate."
             }
           },
           {
@@ -168,7 +168,7 @@
             "name": "Does Lifetime expire?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. One payment, never renews, cloud run history kept for 100 years."
+              "text": "No. One payment, never renews, nothing in the plan runs out."
             }
           }
         ]

@@ -19,7 +19,7 @@ type Section = { id: string; title: string; body?: string; items?: PlanItem[]; t
 const LIFETIME_CELLS: Record<string, string> = {
   "plan-price": "$29.99 once",
   "plan-renewal": "never",
-  "plan-history": "cloud, 100 years",
+  "plan-history": "cloud history",
   "plan-presets": "60",
 };
 
@@ -77,7 +77,7 @@ export default async function PricingPage() {
       <SiteHeader config={siteConfig} />
       <main id="main" className="page-shell wrap">
         <header>
-          <h1>{content.h1}</h1>
+          <h1 className="text-display">{content.h1}</h1>
           <p className="lead">{renderInline(content.heroText)}</p>
         </header>
         {plans ? (

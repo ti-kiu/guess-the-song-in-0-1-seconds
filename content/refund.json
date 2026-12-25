@@ -1,6 +1,6 @@
 {
   "title": "Refunds - Guess the Song in 0 1 Seconds",
-  "description": "How refunds work for Pro and Lifetime on the song guessing game. Ask within 14 days of a purchase and we refund it in full, through the contact form.",
+  "description": "How refunds work for Pro and Lifetime on the song guessing game. Ask inside the refund window and we refund it in full, through the contact form.",
   "h1": "Refund policy",
   "heroText": "We want every purchase here to be worth it. If a Pro plan or a Lifetime pass is not what you expected, ask within 14 days of buying and we refund it in full. Write us through the form on the [contact page](/contact/) and include the email you paid with and the date of the purchase.",
   "ctas": [
@@ -69,30 +69,39 @@
     {
       "id": "what-refunds-cover",
       "title": "What a refund covers",
-      "body": "A full refund within 14 days of purchase covers any of the paid plans on this music quiz game, including a Pro renewal you did not mean to keep. A charge older than 14 days is looked at case by case; we can still refund a double payment or a technical error at any time.",
+      "body": "A full refund inside the window described above covers any of the paid plans on this music quiz game, including a Pro renewal you did not mean to keep. A charge from later on is looked at case by case; we can still refund a double payment or a technical error at any time.",
       "items": [
         {
           "title": "Pro, first year",
-          "body": "If $14.99 for your first year disappointed you, ask within 14 days and the full amount comes back."
+          "body": "If $14.99 for your first year disappointed you, ask inside the refund window and the full amount comes back."
         },
         {
           "title": "Pro, renewal",
-          "body": "A yearly renewal you did not want is refunded in full when you ask within 14 days of the charge."
+          "body": "A yearly renewal you did not want is refunded in full when you ask inside the refund window."
         },
         {
           "title": "Lifetime",
-          "body": "The $29.99 one-time pass is refunded in full within 14 days of purchase, and the pass ends with the refund."
+          "body": "The $29.99 one-time pass is refunded in full inside the refund window, and the pass ends with the refund."
         },
         {
           "title": "Cancellation",
-          "body": "You can cancel Pro at any time and keep playing until the paid period ends; cancelling alone is not a refund, but a refund within 14 days of a charge includes it."
+          "body": "You can cancel Pro at any time and keep playing until the paid period ends; cancelling alone is not a refund, but a refund asked inside the window includes it."
         }
       ]
     },
     {
       "id": "about-the-game",
       "title": "What you are paying for",
-      "body": "The purchase removes ads from the song intro quiz and opens a bigger game screen. The game itself stays free: press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock the clip when you need more audio. Wrong guesses cost points but never end a run. You can guess the song kpop hits, rap tracks or older chart songs, narrow the track pool with the genre and artist filter, and share your score after each run. If the free game already gives you what you wanted, you do not need a paid plan, and we will tell you the same on the [pricing page](/pricing/)."
+      "body": "The purchase removes ads from the song intro quiz and opens a bigger game screen. What that buys, piece by piece:",
+      "items": [
+        { "title": "Ad-free", "body": "Paid play removes the ads from the song intro quiz." },
+        { "title": "A bigger game screen", "body": "The game opens on a larger screen for the same quiz." },
+        { "title": "The free game stays", "body": "Press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock more audio when you need it." },
+        { "title": "Wrong guesses are safe", "body": "A wrong guess costs points but never ends a run." },
+        { "title": "Your track pool", "body": "Guess kpop hits, rap tracks or older chart songs, and narrow the pool with the genre and artist filter." },
+        { "title": "Share your score", "body": "Share your score after each run." },
+        { "title": "Maybe no plan at all", "body": "If the free game already gives you what you wanted, you do not need to pay — we say the same on the [pricing page](/pricing/)." }
+      ]
     }
   ],
   "faq": [
@@ -101,8 +110,8 @@
       "answer": "We confirm most refunds within a day or two of your message. After that, your bank or card issuer usually needs a few more days to post the money back to your account. If nothing has arrived after ten days, write again on the contact page and we will check with the payment provider."
     },
     {
-      "question": "Can I get a refund after the 14 days?",
-      "answer": "Yes, in some cases. A double charge, a charge you did not make, or a technical error on our side is refunded at any time, not only within 14 days. A change of mind after 14 days is looked at case by case; we would rather keep a player than keep a payment that felt unfair."
+      "question": "Can I get a refund after the window?",
+      "answer": "Yes, in some cases. A double charge, a charge you did not make, or a technical error on our side is refunded at any time, not only inside the window. A change of mind after the window has closed is looked at case by case; we would rather keep a player than keep a payment that felt unfair."
     },
     {
       "question": "Does a refund delete my score history?",

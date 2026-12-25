@@ -276,11 +276,11 @@ a { color: inherit; }
 .chip[aria-pressed="true"] { background: var(--surface); color: var(--text); border-color: var(--surface); }
 
 /* Waveform strip: the record face with the blink sliver of unlocked audio */
-.wave-strip { background: var(--record-face); border-radius: 12px; padding: 8px 10px; min-width: 0; }
+.wave-strip { background: var(--accent-soft); border-radius: 12px; padding: 8px 10px; min-width: 0; }
 .wave-svg { display: block; width: 100%; height: 56px; }
 .wave-svg rect.bar { fill: var(--record-groove); }
-.wave-svg rect.bar.lit { fill: var(--sliver); }
-.wave-svg .playhead { fill: #ffffff; transition: transform 0.18s linear; }
+.wave-svg rect.bar.lit { fill: var(--accent); }
+.wave-svg .playhead { fill: var(--accent-ink); transition: transform 0.18s linear; }
 
 /* Verdicts and figures */
 .result-region { display: grid; gap: var(--ss-related); }
@@ -338,13 +338,14 @@ a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-d
 /* Prose pages (pricing, legal, contact) */
 .page-shell { padding: var(--ss-section) 0; display: grid; gap: var(--ss-section); }
 .page-shell h1 { font-size: clamp(26px, 3vw, 40px); margin: 0 0 var(--ss-group); }
+.page-shell h1.text-display { font-size: var(--text-display); line-height: 1.08; }
 .lead { font-size: var(--text-1); color: var(--text-muted); max-width: 66ch; }
 .ss-scroll table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .ss-scroll th, .ss-scroll td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); }
 .ss-scroll th { font-weight: 700; font-size: var(--text-small); color: var(--text-muted); }
 
 /* Plan cards (pricing) */
-.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--ss-group); align-items: stretch; }
+.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(430px, 1fr)); gap: var(--ss-group); align-items: stretch; }
 .plan-card { background: var(--surface); border-radius: var(--radius); padding: 22px; display: grid; gap: 12px; align-content: start; }
 .plan-card.featured { box-shadow: 0 0 0 2.5px var(--accent) inset; }
 .plan-price { font-family: var(--font-display); font-weight: 700; font-size: var(--text-4); }
