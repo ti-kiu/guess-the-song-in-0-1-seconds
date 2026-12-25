@@ -67,6 +67,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   const [playing, setPlaying] = useState(false);
   const [playPos, setPlayPos] = useState(0);
   const [copied, setCopied] = useState(false);
+  const [clipLoading, setClipLoading] = useState(false);
   const [guessError, setGuessError] = useState<string | null>(null);
   const [deviceBest, setDeviceBest] = useState<number | null>(null);
 
@@ -132,8 +133,6 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       });
       audioRef.current = a;
     }
-    const p = audioRef.current.play();
-    p?.catch(() => { /* unlock attempt; the real play reports errors */ });
   }, []);
 
   const startPlayback = useCallback(
@@ -167,6 +166,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     if (track && resolvedFrom === q) { startPlayback(track); return; }
     setError(null);
     setPhase("working");
+    setClipLoading(true);
     searchTrack(q)
       .then((t) => {
         setTrack(t);
@@ -174,7 +174,8 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         setPhase("idle");
         startPlayback(t);
       })
-      .catch(fail);
+      .catch(fail)
+      .finally(() => setClipLoading(false));
   }, [ensureAudio, fail, mode, query, resolvedFrom, startPlayback, track]);
 
   const checkGuess = useCallback(async () => {
@@ -248,6 +249,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setRevealed(false);
       setSongIndex(index);
       stopPlayback();
+      setClipLoading(true);
       try {
         const t = await searchTrack(entry.query);
         setTrack(t);
@@ -255,6 +257,8 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         setPhase("idle");
       } catch (e) {
         fail(e);
+      } finally {
+        setClipLoading(false);
       }
     },
     [fail, stopPlayback],
@@ -278,6 +282,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setGuess("");
       setRevealed(false);
       setPhase("working");
+      setClipLoading(true);
       try {
         const list = await drawRun(p, RUN_LENGTH);
         setSongs(list);
@@ -291,6 +296,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         fail(e);
       } finally {
         busyRef.current = false;
+        setClipLoading(false);
       }
     },
     [fail, stopPlayback],
@@ -337,6 +343,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setGuess("");
       setRevealed(false);
       setPhase("working");
+      setClipLoading(true);
       try {
         const list = await drawArtistRun(name, RUN_LENGTH);
         setSongs(list);
@@ -351,6 +358,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         fail(e);
       } finally {
         busyRef.current = false;
+        setClipLoading(false);
       }
     },
     [drawArtistRun, fail, searchTrack, stopPlayback],
@@ -500,6 +508,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               type="button"
               className={"play-record" + (playing ? " is-playing" : "")}
               onClick={handlePlay}
+              disabled={clipLoading}
               aria-label={playing ? s.pauseLabel : s.playLabel}
             >
               <svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" focusable="false">
@@ -548,6 +557,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               <p className="pc-store-note">{s.storeNote}</p>
             </div>
           </div>
+          {clipLoading && <p className="pc-play-wait" role="status">{s.playWait}</p>}
 
           <div className="pc-field">
             <label className="field-label" htmlFor="gs-unlock">{s.unlockLabel}</label>

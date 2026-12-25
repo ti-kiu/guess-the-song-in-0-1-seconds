@@ -211,6 +211,9 @@ a { color: inherit; }
 .play-record .face-pause { opacity: 0; }
 .play-record.is-playing .face-play { opacity: 0; }
 .play-record.is-playing .face-pause { opacity: 1; }
+.play-record:disabled { cursor: progress; border-color: var(--record-groove); }
+.play-record:disabled svg { opacity: 0.55; }
+.pc-play-wait { margin: 6px 0 0; color: var(--text-muted); font-size: var(--text-small); }
 
 /* Fields — white, 1.5px ink edge, 48px, 14px family */
 .field {

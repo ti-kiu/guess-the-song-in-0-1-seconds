@@ -95,7 +95,7 @@ export default async function HowToPlayPage() {
           </section>
         ) : null}
         <nav className="closing-actions doc-ctas" aria-label="Related pages">
-          <a className="btn btn-secondary" href="/artists/">
+          <a className="text-link" href="/artists/">
             Guess the song by artist
           </a>
         </nav>

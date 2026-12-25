@@ -16,6 +16,7 @@ export type UiStrings = {
   playLabel: string;
   pauseLabel: string;
   replayLabel: string;
+  playWait: string;
   checkReady: string;
   checkNoGuess: string;
   checkWorking: string;
@@ -104,6 +105,7 @@ const en: UiStrings = {
   playLabel: "Play the clip",
   pauseLabel: "Pause",
   replayLabel: "Play the clip again",
+  playWait: "Finding the clip — one moment",
   checkReady: "Lock in guess",
   checkNoGuess: "Type a guess first",
   checkWorking: "Listening…",

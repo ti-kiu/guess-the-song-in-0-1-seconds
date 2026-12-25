@@ -5,7 +5,7 @@
   "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, supported by ads, no sign-up needed.",
   "ctas": [
     {
-      "label": "Start a run",
+      "label": "Lock in your first guess",
       "href": "/",
       "primary": true
     }

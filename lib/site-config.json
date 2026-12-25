@@ -369,7 +369,7 @@
             {
               "type": "actions",
               "source": "play-now",
-              "label": "Start a run",
+              "label": "Lock in your first guess",
               "span": 4
             }
           ]
@@ -452,7 +452,7 @@
               {
                 "type": "actions",
                 "source": "play-now",
-                "label": "Start a run",
+                "label": "Lock in your first guess",
                 "span": 4
               }
             ]
