@@ -1,0 +1,169 @@
+// The guess-song-clip engine, split out of the component so the site's own
+// measurement scripts can recompute answers independently: normalization and
+// judging, the scoring rule, the iTunes Search resolution and the chart pools.
+// No React, no site-config import.
+
+export const MIN_UNLOCK = 0.1;
+export const MAX_UNLOCK = 30;
+export const RUN_LENGTH = 5;
+export const BASE_POINTS = 10000;
+export const UNLOCK_COST = 1000;
+export const WRONG_COST = 500;
+
+export type Track = {
+  title: string;
+  artist: string;
+  previewUrl: string;
+  artworkUrl: string;
+  storeUrl: string;
+  genre: string;
+};
+
+export type GuessSongError = { code: "search_fail" | "no_preview"; message: string };
+
+export type PoolId = "mix" | "rap" | "kpop";
+
+export type PoolEntry = { title: string; artist: string; query: string };
+
+export const POOL_RSS: Record<PoolId, string> = {
+  mix: "https://itunes.apple.com/us/rss/topsongs/limit=200/json",
+  rap: "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json",
+  kpop: "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=51/json",
+};
+
+export const POOL_LABEL: Record<PoolId, string> = { mix: "Chart mix", rap: "Rap", kpop: "K-pop" };
+
+/** Lowercase, strip diacritics, punctuation to spaces, drop a leading "the ". */
+export function normalizeGuess(raw: string): string {
+  const stripped = raw
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return stripped.replace(/^the\s+/, "");
+}
+
+/** The comparable form of a track title: no parentheticals, no "feat.", normalized. */
+export function normalizeTitle(raw: string): string {
+  const base = raw
+    .replace(/\s*[(\[{].*?[)\]}]/g, " ")
+    .replace(/\s*feat\.?\s+.*$/i, " ")
+    .replace(/\s*-\s*(remix|radio edit|single version|live).*$/i, " ");
+  return normalizeGuess(base);
+}
+
+/** Token-set + substring judging: title or artist, whole or partial, spaces optional. */
+export function judgeGuess(guess: string, track: { title: string; artist: string }): boolean {
+  const g = normalizeGuess(guess);
+  if (!g) return false;
+  const t = normalizeTitle(track.title);
+  const a = normalizeGuess(track.artist);
+  const squash = (s: string) => s.replace(/\s+/g, "");
+  const tokenSet = (s: string) => new Set(s.split(" ").filter(Boolean));
+  const sameSet = (x: string, y: string) => {
+    const sx = tokenSet(x);
+    const sy = tokenSet(y);
+    if (sx.size !== sy.size || sx.size === 0) return false;
+    for (const tok of sx) if (!sy.has(tok)) return false;
+    return true;
+  };
+  const part = (hay: string, needle: string) =>
+    needle.length >= 3 && (hay === needle || hay.includes(needle) || needle.includes(hay) || sameSet(hay, needle) || squash(hay) === squash(needle));
+  return part(t, g) || part(a, g);
+}
+
+/** 10,000 − 1,000 × whole seconds unlocked − 500 × wrong guesses, never below 0. */
+export function songPoints(unlockSeconds: number, wrongGuesses: number): number {
+  const unlock = Number.isFinite(unlockSeconds) ? Math.min(Math.max(unlockSeconds, MIN_UNLOCK), MAX_UNLOCK) : MIN_UNLOCK;
+  const whole = Math.floor(unlock);
+  return Math.max(0, BASE_POINTS - UNLOCK_COST * whole - WRONG_COST * Math.max(0, wrongGuesses));
+}
+
+/** English grouping: 10000 → "10,000". */
+export function formatPoints(n: number): string {
+  return Math.round(n).toLocaleString("en-US");
+}
+
+export function isGuessSongError(e: unknown): e is GuessSongError {
+  return typeof e === "object" && e !== null && typeof (e as GuessSongError).code === "string" && typeof (e as GuessSongError).message === "string";
+}
+
+type ITunesResult = {
+  trackName?: string;
+  artistName?: string;
+  previewUrl?: string;
+  artworkUrl100?: string;
+  trackViewUrl?: string;
+  primaryGenreName?: string;
+};
+
+/** Resolve a search phrase to one real track with an official preview (keyless iTunes Search API). */
+export async function searchTrack(query: string, signal?: AbortSignal): Promise<Track> {
+  const q = query.trim();
+  if (!q) {
+    throw { code: "no_preview", message: "empty query" } as GuessSongError;
+  }
+  const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&entity=song&limit=8`;
+  let data: { results?: ITunesResult[] };
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) throw new Error(`status ${res.status}`);
+    data = (await res.json()) as { results?: ITunesResult[] };
+  } catch {
+    throw { code: "search_fail", message: "iTunes Search did not answer" } as GuessSongError;
+  }
+  const hit = (data.results ?? []).find((r) => r.previewUrl && r.trackName && r.artistName);
+  if (!hit || !hit.previewUrl || !hit.trackName || !hit.artistName) {
+    throw { code: "no_preview", message: "no official preview for that search" } as GuessSongError;
+  }
+  return {
+    title: hit.trackName,
+    artist: hit.artistName,
+    previewUrl: hit.previewUrl,
+    artworkUrl: (hit.artworkUrl100 ?? "").replace(/\/\d+x\d+bb\.(jpg|png)$/, "/300x300bb.$1"),
+    storeUrl: hit.trackViewUrl ?? "https://music.apple.com/",
+    genre: hit.primaryGenreName ?? "",
+  };
+}
+
+type RSSEntry = {
+  "im:name"?: { label?: string };
+  "im:artist"?: { label?: string };
+};
+
+/** Draw a run's songs from a genre's real chart (keyless iTunes RSS feed). */
+export async function drawRun(pool: PoolId, count = RUN_LENGTH, signal?: AbortSignal): Promise<PoolEntry[]> {
+  const url = POOL_RSS[pool];
+  let data: { feed?: { entry?: RSSEntry | RSSEntry[] } };
+  try {
+    const res = await fetch(url, { signal });
+    if (!res.ok) throw new Error(`status ${res.status}`);
+    data = (await res.json()) as { feed?: { entry?: RSSEntry | RSSEntry[] } };
+  } catch {
+    throw { code: "search_fail", message: "the chart feed did not answer" } as GuessSongError;
+  }
+  const entries = data.feed?.entry;
+  const list = Array.isArray(entries) ? entries : entries ? [entries] : [];
+  const seen = new Set<string>();
+  const pool2: PoolEntry[] = [];
+  for (const entry of list) {
+    const title = entry["im:name"]?.label ?? "";
+    const artist = entry["im:artist"]?.label ?? "";
+    if (!title || !artist) continue;
+    const key = `${normalizeTitle(title)}|${normalizeGuess(artist)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pool2.push({ title, artist, query: `${title} ${artist}` });
+  }
+  if (pool2.length < count) {
+    throw { code: "search_fail", message: "chart came back too small" } as GuessSongError;
+  }
+  // Fisher–Yates, then take the first `count`.
+  for (let i = pool2.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool2[i], pool2[j]] = [pool2[j], pool2[i]];
+  }
+  return pool2.slice(0, count);
+}

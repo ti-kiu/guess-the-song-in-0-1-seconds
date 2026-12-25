@@ -19,6 +19,8 @@
 // and audio worklets). A missing manifest or an unmapped route fails open: no
 // script-src is sent for that response, with a console note so the gap is
 // observable.
+import { handleApiRequest } from "./backend/api.mjs";
+
 const cspManifestCache = new WeakMap();
 
 // The site's analytics report through its own Content-Security-Policy. A
@@ -202,6 +204,27 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // The site's own /api routes answer before the asset layer: a POST or a
+    // JSON GET must never fall through to static serving's 404 page.
+    if (new URL(request.url).pathname.startsWith("/api/")) {
+      let apiResponse;
+      try {
+        apiResponse = await handleApiRequest(request, env);
+      } catch (error) {
+        console.error(`api-unhandled:${error?.message ?? error}`);
+        apiResponse = new Response(JSON.stringify({ error: "internal_error" }), { status: 500, headers: { "content-type": "application/json; charset=utf-8" } });
+      }
+      const apiHeaders = new Headers(apiResponse.headers);
+      apiHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
+      apiHeaders.set("X-Content-Type-Options", "nosniff");
+      apiHeaders.set("Referrer-Policy", referrerPolicyFor(request.url));
+      apiHeaders.set("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
+      const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+      if (preview) apiHeaders.set("Content-Security-Policy", "frame-ancestors https://shipsite.ai https://www.shipsite.ai");
+      else apiHeaders.set("X-Frame-Options", "DENY");
+      if (!apiHeaders.has("Content-Type")) apiHeaders.set("Content-Type", "application/json; charset=utf-8");
+      return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

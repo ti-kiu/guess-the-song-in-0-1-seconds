@@ -1,39 +1,25 @@
 {
-  "title": "Cookies | Guess the Song in 0 1 Seconds",
-  "description": "This site sets no advertising or tracking cookies — only the ones sign-in and checkout need.",
-  "h1": "Cookies",
-  "heroText": "No ad networks, no trackers, no consent banner you have to fight through. Here is the whole list.",
+  "title": "Cookie Policy — Guess the Song in 0 1 Seconds",
+  "description": "Cookie Policy for Guess the Song in 0 1 Seconds: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Guess the Song in 0 1 Seconds. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "Cookies this site uses",
-      "body": "",
-      "items": [
-        {
-          "title": "Sign-in cookies",
-          "body": "Set only when you sign in, to keep you signed in. Without signing in, none are set."
-        },
-        {
-          "title": "Checkout cookies",
-          "body": "Set only on the Stripe-hosted checkout, so the payment completes securely."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "withdrawal",
-      "title": "Changing your mind",
-      "body": "There is nothing to consent to here, so there is no banner. If you want these cookies gone, clear this site's cookies in your browser settings — the [privacy policy](/privacy/) covers everything else we store."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "name": "Cookies",
-        "url": "https://site.example/cookies/"
-      }
-    ]
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-25"
   }
 }
