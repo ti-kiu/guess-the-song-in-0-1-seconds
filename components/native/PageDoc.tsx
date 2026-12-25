@@ -90,7 +90,7 @@ export default async function PageDoc({ contentKey, activePath }: { contentKey: 
 
   return (
     <>
-      <SiteHeader activePath={activePath} />
+      <SiteHeader config={siteConfig} />
       <main id="main" className="page-shell doc-main wrap">
         <header className="doc-head">
           <h1 className="doc-title">{content.h1}</h1>
@@ -101,6 +101,7 @@ export default async function PageDoc({ contentKey, activePath }: { contentKey: 
             </p>
           ) : null}
         </header>
+        <article className="doc-article">
         {sections.map((sec) => (
           <section key={sec.id} id={sec.id} className="doc-section" aria-labelledby={`${sec.id}-t`}>
             <h2 id={`${sec.id}-t`} className="doc-h2">
@@ -156,8 +157,9 @@ export default async function PageDoc({ contentKey, activePath }: { contentKey: 
             ))}
           </div>
         ) : null}
+        </article>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

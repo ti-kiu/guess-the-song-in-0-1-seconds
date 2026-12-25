@@ -35,7 +35,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <SiteHeader activePath="/" />
+      <SiteHeader config={siteConfig} />
       <main id="main">
         <section className="band-tool" id="tool" aria-labelledby="home-title">
           <div className="ss-container band-inner">
@@ -63,9 +63,9 @@ export default async function HomePage() {
                 <path d={staircasePath()} fill="none" className="fig-line" />
                 <text x="8" y="17" className="fig-label">10,000</text>
                 <text x="8" y={H - 8} className="fig-label">0</text>
-                <text x="4" y="140" className="fig-label">0.1s</text>
-                <text x={W / 2 - 12} y="140" className="fig-label">15s</text>
-                <text x={W - 28} y="140" className="fig-label">30s</text>
+                <text x="4" y="140" className="fig-axis">0.1s</text>
+                <text x={W / 2 - 12} y="140" className="fig-axis">15s</text>
+                <text x={W - 28} y="140" className="fig-axis">30s</text>
               </svg>
               <figcaption>Points kept by the seconds you unlock — the full 10,000 is only on the 0.1-second guess.</figcaption>
             </figure>
@@ -109,7 +109,7 @@ export default async function HomePage() {
           }
         />
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

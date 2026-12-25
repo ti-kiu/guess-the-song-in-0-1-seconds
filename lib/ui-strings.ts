@@ -39,6 +39,8 @@ export type UiStrings = {
   poolMix: string;
   poolRap: string;
   poolKpop: string;
+  guessEmpty: string;
+  saveCard: string;
   startingRun: string;
   songKOf5: string; // "Song {k} of 5 · {pool}"
   endRun: string;
@@ -71,6 +73,7 @@ export type UiStrings = {
   // Chrome
   skip: string;
   menuOpen: string;
+  headerCta: string;
   menuClose: string;
 
   // Contact form
@@ -122,6 +125,8 @@ const en: UiStrings = {
   poolMix: "Chart mix",
   poolRap: "Rap",
   poolKpop: "K-pop",
+  guessEmpty: "Type your guess first",
+  saveCard: "Save score card",
   startingRun: "Drawing 5 songs…",
   songKOf5: "Song {k} of 5 · {pool}",
   endRun: "End run",
@@ -148,6 +153,7 @@ const en: UiStrings = {
 
   skip: "Skip to content",
   menuOpen: "Menu",
+  headerCta: "Play free",
   menuClose: "Close",
 
   messageLabel: "Your message",

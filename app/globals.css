@@ -152,11 +152,28 @@ a { color: inherit; }
 .band-lede { color: #ffffff; max-width: 66ch; margin: var(--ss-group) auto 0; font-size: var(--text-0); }
 .band-entries { margin-top: var(--ss-related); display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
 .band-entries-label { font-weight: 700; color: #ffffff; }
+.fig-axis { fill: var(--text); font: 700 11px var(--font-ui); }
+.band-more { margin-top: var(--ss-related); font-size: var(--text-small); color: rgba(247, 244, 239, 0.92); text-align: center; }
+.band-more a { color: #ffffff; text-decoration: underline; text-underline-offset: 2px; }
+.band-more a:hover { text-decoration-thickness: 2px; }
+.field-error { color: #a4262c; font-size: 0.875rem; margin: 6px 0 0; font-weight: 700; }
+/* Song editions — long-tail pages that open the game with a pool preset. */
+.edition-lede { font-size: 1.125rem; line-height: 1.6; max-width: 62ch; }
+.edition-facts { background: var(--surface); border-radius: var(--radius); padding: 22px 24px; max-width: 720px; }
+.edition-facts ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.edition-cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 26px 0 8px; }
+.edition-cta-note { color: var(--text-muted); font-size: var(--text-small); }
+.edition-steps { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 0; padding: 0 0 0 20px; }
+.editions-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin: 0; padding: 0; list-style: none; }
+.edition-card { background: var(--surface); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 8px; align-content: start; }
+.edition-card a { font-weight: 700; }
+.edition-card p { margin: 0; color: var(--text-muted); font-size: var(--text-small); }
+.edition-related { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 10px 22px; }
+.ad-slot { margin: 28px 0 8px; }
 
 .player-card {
   background: var(--surface); color: var(--text);
   border-radius: var(--radius);
-  box-shadow: 0 24px 48px rgba(90, 8, 42, 0.35);
   padding: clamp(18px, 3vw, 28px);
   max-width: 680px; margin-inline: auto;
   display: grid; gap: var(--ss-related);
@@ -210,7 +227,7 @@ a { color: inherit; }
 
 /* Unlock slider: ink track, magenta thumb, value readout beside it */
 .unlock-group { display: grid; gap: 8px; }
-.unlock-row { display: flex; align-items: center; gap: 12px; }
+.unlock-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .unlock-slider { appearance: none; -webkit-appearance: none; flex: 1; min-width: 0; height: 32px; background: transparent; cursor: pointer; }
 .unlock-slider::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--record-face); }
 .unlock-slider::-webkit-slider-thumb {
@@ -333,7 +350,7 @@ a { color: inherit; }
 .plan-features li::before { content: "✓"; color: var(--secondary); font-weight: 700; }
 
 /* Contact form */
-.contact-form { display: grid; gap: var(--ss-related); max-width: 560px; }
+.contact-form { display: grid; gap: var(--ss-related); max-width: 560px; background: var(--surface); border-radius: var(--radius); padding: 22px 24px; }
 .contact-form textarea.field { min-height: 140px; padding: 12px 14px; resize: vertical; }
 .status-line { font-weight: 700; min-height: 1.2em; margin: 0; }
 .status-ok { color: var(--secondary-ink); }
@@ -380,7 +397,7 @@ a { color: inherit; }
 /* ——— Pricing ——— */
 .section-h2 { margin: 0 0 var(--ss-group); }
 .plan-name-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.plan-name { margin: 0; }
+.plan-name { margin: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
 .plan-badge { background: var(--accent-soft); color: var(--accent-ink); border-radius: 999px; padding: 5px 12px; font-size: var(--text-small); font-weight: 700; white-space: nowrap; }
 .plan-price { margin: 0; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .price-was { color: var(--text-muted); font-size: 0.55em; }

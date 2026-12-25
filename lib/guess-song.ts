@@ -21,7 +21,10 @@ export type Track = {
 
 export type GuessSongError = { code: "search_fail" | "no_preview"; message: string };
 
-export type PoolId = "mix" | "rap" | "kpop";
+export type PoolId =
+  | "mix"
+  | "rap"
+  | "kpop";
 
 export type PoolEntry = { title: string; artist: string; query: string };
 
@@ -31,7 +34,11 @@ export const POOL_RSS: Record<PoolId, string> = {
   kpop: "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=51/json",
 };
 
-export const POOL_LABEL: Record<PoolId, string> = { mix: "Chart mix", rap: "Rap", kpop: "K-pop" };
+export const POOL_LABEL: Record<PoolId, string> = {
+  mix: "Chart mix",
+  rap: "Hip-Hop",
+  kpop: "K-pop",
+};
 
 /** Lowercase, strip diacritics, punctuation to spaces, drop a leading "the ". */
 export function normalizeGuess(raw: string): string {

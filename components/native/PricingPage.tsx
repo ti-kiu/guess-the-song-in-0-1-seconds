@@ -37,10 +37,10 @@ function PlanCard({ plan, strings, featured }: { plan: PlanItem; strings: UiStri
   const isFree = plan.title === "Free";
   return (
     <div className={featured ? "plan-card featured" : "plan-card"}>
-      <div className="plan-name-row">
-        <h3 className="plan-name">{plan.title}</h3>
+      <h3 className="plan-name">
+        {plan.title}
         {featured ? <span className="plan-badge">{strings.recommended}</span> : null}
-      </div>
+      </h3>
       {big ? (
         <p className="plan-price">
           {big}
@@ -74,7 +74,7 @@ export default async function PricingPage() {
 
   return (
     <>
-      <SiteHeader activePath="/pricing/" />
+      <SiteHeader config={siteConfig} />
       <main id="main" className="page-shell wrap">
         <header>
           <h1>{content.h1}</h1>
@@ -132,8 +132,8 @@ export default async function PricingPage() {
           </section>
         ) : null}
         {faqSection ? (
-          <section id="billing-faq" aria-labelledby="billing-faq-t">
-            <h2 id="billing-faq-t" className="section-h2">
+          <section id="faq" aria-labelledby="faq-t">
+            <h2 id="faq-t" className="section-h2">
               {faqSection.title}
             </h2>
             {faqSection.body ? <p className="lead">{renderInline(faqSection.body)}</p> : null}
@@ -148,7 +148,7 @@ export default async function PricingPage() {
           </section>
         ) : null}
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

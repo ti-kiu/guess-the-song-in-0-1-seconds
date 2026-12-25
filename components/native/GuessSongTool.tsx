@@ -64,6 +64,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   const [playing, setPlaying] = useState(false);
   const [playPos, setPlayPos] = useState(0);
   const [copied, setCopied] = useState(false);
+  const [guessError, setGuessError] = useState<string | null>(null);
   const [deviceBest, setDeviceBest] = useState<number | null>(null);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -175,7 +176,11 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
 
   const checkGuess = useCallback(async () => {
     if (busyRef.current) return;
-    if (!guess.trim()) { guessInputRef.current?.focus(); return; }
+    if (!guess.trim()) {
+      setGuessError(s.guessEmpty);
+      guessInputRef.current?.focus();
+      return;
+    }
     busyRef.current = true;
     lastActionRef.current = { kind: "check" };
     setError(null);
@@ -339,6 +344,50 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     }
   }, [pool, poolLabel, runScore, s]);
 
+  const saveCard = useCallback(() => {
+    const canvas = document.createElement("canvas");
+    canvas.width = 640;
+    canvas.height = 360;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+    const styles = getComputedStyle(document.documentElement);
+    const ink = styles.getPropertyValue("--text").trim() || "#1e1b18";
+    const muted = styles.getPropertyValue("--text-muted").trim() || "#5d564d";
+    const bg = styles.getPropertyValue("--background").trim() || "#f7f4ef";
+    const accent = styles.getPropertyValue("--accent").trim() || "#d6336c";
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = accent;
+    ctx.fillRect(0, 0, canvas.width, 84);
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "700 30px 'Atkinson Hyperlegible', system-ui, sans-serif";
+    ctx.fillText("Guess the Song in 0.1 Seconds", 32, 54);
+    ctx.fillStyle = ink;
+    ctx.font = "700 72px 'Atkinson Hyperlegible', system-ui, sans-serif";
+    ctx.fillText(formatPoints(runScore), 32, 208);
+    ctx.fillStyle = muted;
+    ctx.font = "400 22px 'Atkinson Hyperlegible', system-ui, sans-serif";
+    ctx.fillText(
+      `${pool ? poolLabel(pool) : s.poolMix} run · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}`,
+      32,
+      252,
+    );
+    ctx.fillStyle = accent;
+    ctx.font = "400 20px 'Atkinson Hyperlegible', system-ui, sans-serif";
+    ctx.fillText(`Beat my score at ${window.location.origin}`, 32, 322);
+    canvas.toBlob((blob) => {
+      if (!blob) return;
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "guess-the-song-score.png";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      window.setTimeout(() => URL.revokeObjectURL(url), 5000);
+    }, "image/png");
+  }, [pool, poolLabel, runScore, s]);
+
   const retry = useCallback(() => {
     const a = lastActionRef.current;
     if (!a) return;
@@ -478,19 +527,22 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               data-tool-input="guess-text"
               value={guess}
               placeholder={s.guessPlaceholder}
-              onChange={(e) => setGuess(e.target.value)}
+              onChange={(e) => { setGuess(e.target.value); if (guessError) setGuessError(null); }}
+              onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); void checkGuess(); } }}
             />
+            {guessError ? <p className="field-error" role="alert">{guessError}</p> : null}
           </div>
 
           <div className="capability-actions">
             <button
-              type="submit"
-              className="btn btn-primary primary btn-block"
+              type="button"
+              className="btn btn-primary btn-block primary"
+              data-primary
               data-jtbd-action
-              aria-disabled={!guess.trim() ? true : undefined}
+              onClick={() => void checkGuess()}
               aria-busy={phase === "working" ? true : undefined}
             >
-              {phase === "working" ? s.checkWorking : !guess.trim() ? s.checkNoGuess : s.checkReady}
+              {phase === "working" ? s.checkWorking : s.checkReady}
             </button>
             {mode === "run" && (
               <button type="button" className="text-link" onClick={skipSong}>{s.skipSong}</button>
@@ -507,6 +559,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
               <p className="score-line score-line-muted">{s.runSavedLine}</p>
               <div className="run-summary-actions">
                 <button type="button" className="btn btn-secondary" onClick={() => void copyScore()}>{copied ? s.copied : s.copyScore}</button>
+                <button type="button" className="btn btn-secondary" onClick={saveCard}>{s.saveCard}</button>
                 <button type="button" className="btn btn-primary" onClick={() => pool && void startRun(pool)}>{s.anotherRun}</button>
                 <button type="button" className="text-link" onClick={endRun}>{s.backToPractice}</button>
               </div>

@@ -22,7 +22,7 @@ export default async function ContactPage() {
 
   return (
     <>
-      <SiteHeader activePath="/contact/" />
+      <SiteHeader config={siteConfig} />
       <main id="main" className="page-shell wrap">
         <header>
           <h1>{content.h1}</h1>
@@ -30,7 +30,7 @@ export default async function ContactPage() {
         </header>
         <div className="split-row contact-row">
           <ContactForm strings={s} />
-          <div className="contact-side">
+          <aside className="contact-side" id="what-to-write">
             <h2 className="doc-h2">{whatToWrite?.title}</h2>
             {whatToWrite?.body ? <p className="doc-body">{renderInline(whatToWrite.body)}</p> : null}
             <ul className="mini-cards">
@@ -41,7 +41,7 @@ export default async function ContactPage() {
                 </li>
               ))}
             </ul>
-          </div>
+          </aside>
         </div>
         {notOurJob ? (
           <section id="not-our-job" className="prose" aria-labelledby="noj-t">
@@ -60,7 +60,7 @@ export default async function ContactPage() {
           <GuessSongTool strings={s} />
         </div>
       </section>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

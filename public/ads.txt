@@ -1,0 +1,5 @@
+# ads.txt — the authorised digital sellers file for this site.
+# No advertising network is connected yet, so this file carries no records.
+# When the owner connects AdSense (NEXT_PUBLIC_ADSENSE_CLIENT), replace this
+# file's contents with the line Google AdSense gives:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

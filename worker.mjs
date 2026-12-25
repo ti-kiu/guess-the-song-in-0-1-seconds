@@ -225,6 +225,11 @@ export default {
       if (!apiHeaders.has("Content-Type")) apiHeaders.set("Content-Type", "application/json; charset=utf-8");
       return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
     }
+    // The owner's connected ad network's ads.txt (ADS_TXT) is served exactly
+    // as given; until it is connected the static file answers.
+    if (new URL(request.url).pathname === "/ads.txt" && env.ADS_TXT) {
+      return new Response(env.ADS_TXT, { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" } });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
