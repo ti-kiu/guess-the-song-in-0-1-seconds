@@ -922,6 +922,7 @@
     }
   ],
   "footerNote": "Guess the Song in 0.1 Seconds is an independent site run by its owner. It is not affiliated with Apple, iTunes, Spotify or any artist named on the site; clips are official previews served by Apple's public iTunes Search API. The full game is free.",
+  "contactEmail": "hello@tenthsong.com",
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -929,5 +930,6 @@
       "google_sign_in",
       "payment_platform"
     ]
-  }
+  },
+  "attribution": false
 }
