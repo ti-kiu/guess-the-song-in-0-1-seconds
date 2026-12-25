@@ -1,12 +1,11 @@
 "use client";
-// The site's own chrome: skip link, the ink header with the brand, the nav row
-// and the account area, then the footer with the config's link groups. It is a
+// The site's own chrome: skip link, the ink header with the brand and the nav
+// row, then the footer with the config's link groups. It is a
 // client component so the nav can mark the current page (aria-current) from
 // usePathname; the site config comes in as a prop from each server page — a
 // client component never imports lib/site-config itself.
 import { usePathname } from "next/navigation";
 import { Header, Footer, Brand } from "@/components/Layout";
-import { AccountArea } from "@/components/AccountArea";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -16,11 +15,21 @@ const norm = (href: string) => (href.length > 1 ? href.replace(/\/+$/, "") : hre
 /**
  * The site's own header: skip link, the brand (its mark as an img when the
  * config carries a logo), the nav row with aria-current on the current page
- * and the account area at the right end.
+ * and the current page marked in the nav.
  */
-export function SiteHeader({ config, className }: { config: SiteConfig; className?: string }) {
+export function SiteHeader({
+  config,
+  className,
+  currentPath,
+}: {
+  config: SiteConfig;
+  className?: string;
+  /** Optional: the current page's path, so server pages can mark the nav
+   * item without waiting for usePathname on the client. */
+  currentPath?: string;
+}) {
   const s = uiStringsFor(config.language);
-  const current = norm(usePathname() ?? "/");
+  const current = norm(currentPath ?? usePathname() ?? "/");
   const links = config.nav.map((item) => (
     <a
       key={item.href}
@@ -43,7 +52,6 @@ export function SiteHeader({ config, className }: { config: SiteConfig; classNam
           />
         }
         links={links}
-        actions={<AccountArea />}
         menuLabel={s.menuOpen}
       />
     </>

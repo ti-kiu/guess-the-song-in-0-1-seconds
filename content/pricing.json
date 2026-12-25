@@ -3,24 +3,7 @@
   "description": "The game is free. Go Pro keeps your run history in the cloud and saves your genre filter as presets: $14.99 for your first year, or $29.99 once for Lifetime.",
   "h1": "Go Pro pricing",
   "heroText": "The full game is free for everyone, and it stays that way: ad-free, no sign-up. These plans are for players who want their scores kept for years, their favorite genre filter saved as a preset, and everything waiting on any device they open.",
-  "ctas": [
-    {
-      "label": "Go Pro - $14.99 first year",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy Lifetime - $29.99 once",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "lifetime",
-      "provider": "stripe"
-    }
-  ],
+  "ctas": [],
   "sections": [
     {
       "id": "plans",
