@@ -221,6 +221,17 @@
       "navLabel": "Artists",
       "lastModified": "2026-12-25",
       "canonical": "/artists/"
+    },
+    {
+      "path": "/how-to-play/",
+      "contentKey": "how-to-play",
+      "role": "guide",
+      "title": "How to Guess a Song in 0.1 Seconds: Cues and Drills",
+      "description": "What 0.1 seconds of audio actually carries, four cues to listen for, a worked example on a real chart hit, and drills that end in a live 0.1-second run.",
+      "index": true,
+      "navLabel": "How to play",
+      "lastModified": "2026-12-25",
+      "canonical": "/how-to-play/"
     }
   ],
   "nav": [
@@ -231,6 +242,10 @@
     {
       "label": "Guess the Song",
       "href": "/"
+    },
+    {
+      "label": "How to play",
+      "href": "/how-to-play/"
     },
     {
       "label": "Pricing",
@@ -934,6 +949,10 @@
         {
           "label": "Guess the Song",
           "href": "/"
+        },
+        {
+          "label": "How to play",
+          "href": "/how-to-play/"
         },
         {
           "label": "Pricing",

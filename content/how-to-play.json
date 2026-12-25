@@ -1,0 +1,92 @@
+{
+  "title": "How to Guess a Song in 0.1 Seconds: Cues and Drills",
+  "description": "What 0.1 seconds of audio actually carries, four cues to listen for, a worked example on a real chart hit, and drills that end in a live 0.1-second run.",
+  "h1": "How to Guess a Song in 0.1 Seconds",
+  "heroText": "In a tenth of a second you cannot hear a melody — but you can hear enough to guess a song from a short clip: a drum attack, a bass note, a voice's texture, a production style. This guide shows what the ear actually receives at 0.1 seconds, the four cues that carry the answer, a worked example on a chart hit, and two drills that end with a live run of the real game.",
+  "ctas": [
+    {
+      "label": "Play a live 0.1-second run",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-you-hear",
+      "title": "What 0.1 seconds of audio actually carries",
+      "body": "Set expectations honestly before you train, because most people who wonder how to guess songs quickly are listening for the wrong thing. A tenth of a second is roughly the length of a single drum hit, plus a thin sliver of whatever is playing underneath it. There is no melody yet. There is no lyric. You cannot hum what you just heard.\n\nWhat you do get is three things. First, the transient: how the sound begins — the sharp crack of a snare, the rounded thump of a kick, the soft breath before a vocal. Attacks are the most distinctive feature of any recording at this length, because every instrument starts a note differently. Second, a fragment of pitch contour: a rising or falling shape, a held tone, a low pulse. Not enough to name the melody, but enough to tell a bass note from a lead line. Third, timbre: the texture of the sound itself — bright and glassy, warm and analog, clipped and digital, breathy or belted.\n\nNo single one of those three names a song. Together, on a track you know well, they often do — and that is what the rest of this page trains."
+    },
+    {
+      "id": "four-cues",
+      "title": "Four cues to train",
+      "body": "These are the four things experienced players hear inside a sub-second clip. Each takes deliberate listening to isolate, but every one of them is audible at 0.1 seconds on a track you already know.",
+      "items": [
+        {
+          "title": "Drum attack",
+          "body": "Listen to how the clip starts, not what plays after. A trap hi-hat rolls with a crisp, ticking attack; an 808 kick lands with a long, saturated boom; a live drum kit carries the airy slap of a room around it. If the clip opens mid-hit, that hit's shape — sharp, round, smeared — is your fastest clue to genre and era. To notice it, play a clip once and ask only one question: did the sound start hard, soft, or already ringing?"
+        },
+        {
+          "title": "Bass note",
+          "body": "The lowest thing in the clip usually survives the slice, because bass lines move slowly and a tenth of a second rarely crosses a note change. Ask two questions: how low is it, and is it a sustained synth pad, a plucked bass guitar, or a sub-bass you feel more than hear? A held minor chord under a smooth bass points to one era; a wobbling sub points to another."
+        },
+        {
+          "title": "Vocal timbre",
+          "body": "If a voice appears inside the clip, you usually get one consonant and a vowel — but a single vowel sung by a voice you know is often enough. Texture carries identity: breathy and close, nasal and bright, autotuned and glassy, a rap flow riding the beat. Do not try to catch a word at 0.1 seconds; catch the throat, not the lyric."
+        },
+        {
+          "title": "Production fingerprint",
+          "body": "Every era and scene mixes differently, and mixing is audible even in a slice: how compressed everything is, how much reverb hangs in the air, whether the top end is crisp or rolled off, how wide the stereo image feels. This is the cue that separates two songs with similar drums and bass. Think of it as the recording's accent rather than its content."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: naming Blinding Lights at 0.1 seconds",
+      "body": "Here is how the four cues stack into a confident guess, walking through the opening of The Weeknd's \"Blinding Lights\" in the order the ear meets them. The clip starts mid-song, so this is what actually plays in the tenth of a second.\n\nStep 1 — drum attack. There is no crashing hit at the top of the clip. Instead a steady, even pulse sits underneath everything: a clean mechanical tick, not a live kit, not a trap roll. That alone narrows the field to a produced pop or synth record rather than a rap or rock opening.\n\nStep 2 — bass note. Under the tick sits a persistent, urgent synth bassline — mid-low, driving, playing a quick repeating figure rather than a held note. It feels like an 80s bass synth, and it is already moving fast, which tells you the song is propulsive rather than laid back.\n\nStep 3 — vocal timbre. In many slices of this song a voice slips in: bright, slightly processed, close to the mic, with the glassy sheen of modern pop production. Even a single vowel carries that sheen, and the sheen is recognizable if you have heard the song a handful of times.\n\nStep 4 — production fingerprint. The two cues together — that particular synth-bass figure under that particular vocal sheen, wrapped in a deliberately retro-80s mix — do not describe many chart hits precisely. On a track this saturated, the fingerprint alone often closes the case before the clip ends.\n\nThe takeaway is the order: attack first, lowest note second, voice third, mix fourth. Practice hearing them in that sequence instead of waiting for a word or a melody that never arrives."
+    },
+    {
+      "id": "drill-instrument",
+      "title": "Drill 1: name the instrument before the song",
+      "body": "Before you guess songs, train your ear to isolate one cue at a time. Pick any track you know well and can replay.\n\nRound one, listen only to attack. Replay the first moment several times and name the very first instrument you hear — kick, snare, hat, synth, breath — and its shape: sharp, round, smeared. Do not let yourself think about the song yet.\n\nRound two, listen only to the lowest layer. Same replays, same rule: name what is playing underneath — sub-bass, bass guitar, synth pad — and whether it sustains or moves.\n\nRound three, listen only to texture. Describe the sound the way you would describe a fabric: warm, glassy, gritty, close, distant.\n\nTen minutes of this on three or four familiar tracks does more for a 0.1-second guess than a hundred full-song listens, because it teaches your ear what a slice actually contains — and that these name that tune tips work on any track, not just the ones in the game."
+    },
+    {
+      "id": "drill-game",
+      "title": "Drill 2: guess at 0.1 seconds, confirm at +1 second",
+      "body": "This drill mirrors exactly how the game scores, so everything you practice here transfers straight into a live run. The game starts every clip at 0.1 seconds. If you cannot guess yet, you drag to unlock a longer piece, and the longer the clip you need, the fewer points the guess is worth — a confident call at 0.1 seconds is worth the most. A run is five songs, checked instantly as you go.\n\nSo run the drill the same way. Play the 0.1-second clip, and before unlocking anything, commit out loud to a guess and to the cue that convinced you: \"synth bass plus glassy vocal — Blinding Lights.\" Then unlock and confirm. If you were right, note which cue carried it. If you were wrong, note which cue misled you — usually a production style shared across a whole era or scene, which is exactly the ambiguity the fourth cue resolves.\n\nKeep the loop short: guess, unlock, confirm, next. The point is not to be right every time; it is to build the habit of committing at 0.1 seconds instead of waiting for the longer clip your points depend on skipping."
+    },
+    {
+      "id": "three-mistakes",
+      "title": "Three mistakes that cost you the guess",
+      "body": "When a player unlocks a longer clip without needing to, the cause is almost always one of three fixable habits.",
+      "items": [
+        {
+          "title": "Waiting for a word",
+          "body": "At 0.1 seconds a lyric is not coming, and chasing one stalls your decision. Train yourself to hear texture and attack instead — the cues above exist because the word never arrives."
+        },
+        {
+          "title": "Guessing from era alone",
+          "body": "\"That sounds 80s\" is not a song. It is a useful first filter, but always follow it with a second question: which part of the slice is unique to this track, not just to its decade?"
+        },
+        {
+          "title": "Unlocking out of politeness",
+          "body": "Players often unlock not because they lack the answer but because they lack confidence in it. If the fingerprint matches, commit. The unlock is there for when you genuinely cannot hear enough — spending it on certainty you already have only costs you points."
+        }
+      ]
+    },
+    {
+      "id": "take-it-live",
+      "title": "Take the drills into a real game",
+      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free, no sign-up, no ads, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to play a run?",
+      "answer": "No. The game on the [home page](/) is free, needs no sign-up, and carries no ads — you can start a run the moment the page loads. If you want your scores kept across devices, that is what the plans on [pricing](/pricing/) are for."
+    },
+    {
+      "question": "What if a clip fails to load mid-run?",
+      "answer": "The game tells you honestly when a clip cannot be fetched instead of pretending it played. Skip past it and carry on with the run; your other guesses are unaffected."
+    }
+  ]
+}
