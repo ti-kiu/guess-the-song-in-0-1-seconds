@@ -18,6 +18,11 @@ export default async function ArtistsPage() {
   const runShape = sections.find((x) => x.id === "run-shape");
   const directory = sections.find((x) => x.id === "artist-directory");
   const fromHere = sections.find((x) => x.id === "from-here");
+  // Sections the page gives a dedicated slot to render in place; any other
+  // section in the content file renders here, after the artist grid and
+  // before the closing "From here" section.
+  const placedIds = ["how-scoring-works", "run-shape", "artist-directory", "from-here"];
+  const extraSections = sections.filter((x) => !placedIds.includes(x.id));
   const faq = (content.faq ?? []) as FaqEntry[];
   const ctas = (content.ctas ?? []) as Cta[];
   const schema = (content.schema ?? {}) as { dateModified?: string };
@@ -87,6 +92,14 @@ export default async function ArtistsPage() {
             </Cards>
           </section>
         ) : null}
+        {extraSections.map((extra) => (
+          <section key={extra.id} id={extra.id} aria-labelledby={`${extra.id}-t`}>
+            <h2 id={`${extra.id}-t`} className="section-h2">{extra.title}</h2>
+            {(extra.body ?? "").split(/\n\n+/).map((para, i) => (
+              <p key={i} className={i === 0 ? "lead" : "doc-body"}>{renderInline(para)}</p>
+            ))}
+          </section>
+        ))}
         {fromHere ? (
           <section id={fromHere.id} aria-labelledby={`${fromHere.id}-t`}>
             <h2 id={`${fromHere.id}-t`} className="section-h2">

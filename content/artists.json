@@ -27,6 +27,16 @@
       "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog — artists and their previews come from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) — so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
     },
     {
+      "id": "guess-song-game",
+      "title": "One artist at a time: the guess the song game, narrowed",
+      "body": "If you have ever played a guess the song game — party rounds built on song intros, a radio host naming a track from its first notes — an artist run is that same contest with the pool narrowed to one catalog. The rules you know carry over untouched: hear a sliver, name the track, unlock more audio only when you must. What changes is the shape of the knowledge being tested. A general guess the song game rewards whoever has heard the widest spread of chart music; a run pinned to one act rewards whoever knows that act's discography deepest, because every clip in the run is theirs and every wrong guess tells you something about where you were listening."
+    },
+    {
+      "id": "by-artist",
+      "title": "Guess the song by the artist you follow",
+      "body": "The grid makes this concrete. Tap a card and you can guess the song by BTS or guess the song by Taylor Swift with a dedicated run — every clip drawn only from that artist's songs, nothing from the wider mix. The same goes for whichever card matches what you actually listen to: pick the act you know best and the run becomes a fair test of your ear, because a fan can guess the song by an artist they follow on production quirks alone — the vocal stack, the drum mix, the way an intro is built — long before the melody gives it away."
+    },
+    {
       "id": "from-here",
       "title": "From here",
       "body": "Head back to the [main game](/) to play, or browse the genre runs from there. New to guessing from a sliver of audio? Start with the [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide. The game is free and supported by ads, so every artist run loads with no account and nothing to buy. Score chasing on one artist is also the best ear training there is: five runs from the same catalog and you start hearing production choices you never consciously noticed before."
@@ -38,12 +48,20 @@
       "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here."
     },
     {
+      "question": "Can I play a run from just one artist, like BTS or Taylor Swift?",
+      "answer": "Yes — that is exactly what the grid is for. Tap a card and every clip in your run comes from that artist's catalog, so you can guess the song by BTS, guess the song by Taylor Swift, or whichever act's card you picked, without anything from the wider mix sneaking in."
+    },
+    {
+      "question": "Is an artist run a different game from the main one?",
+      "answer": "No. It is the same guess the song game with the song pool narrowed: same engine, same scoring, same unlock-a-second mechanic. Only the source of the clips changes."
+    },
+    {
       "question": "How current is the artist grid?",
       "answer": "It is rebuilt from the live charts, so a card can appear or drop as songs move up and down. The date under the intro is the page's last update; if an artist you want is missing, the mix run on the [main game](/) still draws their charting songs."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "dateModified": "2026-12-25"
+    "dateModified": "2026-12-26"
   }
 }

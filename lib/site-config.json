@@ -190,7 +190,7 @@
       "description": "Pick an artist and start a 0.1-second guessing run drawn only from their catalog. Five songs a run, 10,000-point scoring, wrong guesses never end the run.",
       "index": true,
       "navLabel": "Artists",
-      "lastModified": "2026-12-25",
+      "lastModified": "2026-12-26",
       "canonical": "/artists/"
     },
     {

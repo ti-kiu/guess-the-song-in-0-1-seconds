@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2026-12-26 · Backlink/outreach work for tenthsong.com is delegated to the owner's Grok bot: on-site pages never gain external links for SEO (only pre-existing reference links stay). — why: Owner, 2026-12-26: "你推给grok bot发外链" — link building is off-site work; repairs must not add outbound links to pages. (from run_fe2efcd3-d9b)
 - 2026-12-25 · tenthsong.com zone exists in owner's Cloudflare (id 97b1e4a832530fbf3c5414b67d4c0208, pending, Free plan). Owner must set nameservers at Dynadot: noor.ns.cloudflare.com, otto.ns.cloudflare.com. No DNS/Workers route/custo — why: Created 2026-12-25 because no tenthsong.com zone existed; avoids duplicate zone creation and premature domain binding by later runs. (from run_6e8dc719-b07)
 - 2026-12-25 · 域名核查更新（2026-12-25）：TenthSong.com 与 SongTick.com 在 whois.com 查询均显示已被他人注册（跳转 Sedo 出价页），与当日早些时候「可注册」的结论相反；PulseGuess.com 尚未核。最终站名与域名以注册商下单页实时查询为准，关键词继续放 Title 和 H1。 — why: 避免后续运行沿用已失效的「.com 可注册」结论；品牌域是站名的决策前提。 (from dijiang:turn_17870f449408451b9c33)
 
