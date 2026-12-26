@@ -458,3 +458,27 @@ a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-d
 .ss-header .ss-brand { min-height: 44px; display: inline-flex; align-items: center; }
 details.ss-faq-item { border-block-end: 0; background: var(--surface); border-radius: var(--radius); padding: 4px 18px; }
 
+
+/* ——— Reading measure (site-wide) ——— */
+/* One width for paragraphs, one for headings, everywhere: body copy sits at
+   45-75 characters a line, leads stay under 90, and heading/paragraph right
+   edges no longer jump from block to block. */
+:root {
+  --reading: 35rem;
+  --headline: 640px;
+}
+main :is(h1, h2, h3) { max-inline-size: min(100%, var(--headline)); }
+:is(.prose, .band-lede, .band-hint, .doc-hint, .band-updated, .sample-note,
+    .section-lead, .doc-body, .ss-flow > p, .ss-faq .ss-faq-item p) {
+  max-inline-size: var(--reading);
+}
+/* Body copy sits at 560px: this face's ch is very wide (12px at 18px, so 60ch
+   resolved to 720px and lines ran to 93 characters). Leads share the same
+   measure, so paragraph right edges hold one line across the page. */
+.lead { max-inline-size: min(100%, var(--reading)); }
+/* Table label columns keep their words on one line: a length minimum, because
+   Chrome ignores intrinsic values (max-content) in min-inline-size on table
+   cells and still squeezes the label ("K-pop run" wraps) once the table is
+   capped at its container; 9rem also covers the longest label, "Artist run
+   (search)", and wider tables scroll in .ss-scroll. */
+.ss-scroll th[scope="row"] { min-inline-size: 9rem; }

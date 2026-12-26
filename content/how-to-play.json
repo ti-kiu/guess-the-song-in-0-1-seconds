@@ -3,6 +3,10 @@
   "description": "What 0.1 seconds of audio actually carries, four cues to listen for, a worked example on a real chart hit, and drills that end in a live 0.1-second run.",
   "h1": "How to Guess a Song in 0.1 Seconds",
   "heroText": "In a tenth of a second you cannot hear a melody — but you can hear enough to guess a song from a short clip: a drum attack, a bass note, a voice's texture, a production style. This guide shows what the ear actually receives at 0.1 seconds, the four cues that carry the answer, a worked example on a chart hit, and two drills that end with a live run of the real game.",
+  "schema": {
+    "@context": "https://schema.org",
+    "dateModified": "2026-12-26"
+  },
   "ctas": [
     {
       "label": "Play a live 0.1-second run",
@@ -76,7 +80,7 @@
     {
       "id": "take-it-live",
       "title": "Take the drills into a real game",
-      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free and supported by ads, no sign-up, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1."
+      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free and supported by ads, no sign-up, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1. Treat five cold clips answered right on the first, unaided call as the finish line: that is how to guess a song in 0.1 seconds with a habit instead of luck."
     }
   ],
   "faq": [

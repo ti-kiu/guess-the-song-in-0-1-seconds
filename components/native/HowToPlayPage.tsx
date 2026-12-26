@@ -1,5 +1,6 @@
 import { loadPageContent } from "@/lib/content-loader";
 import { siteConfig } from "@/lib/site-config";
+import { uiStringsFor } from "@/lib/ui-strings";
 import { renderInline } from "@/lib/md";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { Cards } from "@/components/Layout";
@@ -31,6 +32,8 @@ function ItemCards({ items }: { items: Item[] }) {
 
 export default async function HowToPlayPage() {
   const content = await loadPageContent("how-to-play");
+  const s = uiStringsFor(siteConfig.language);
+  const schema = (content.schema ?? {}) as { dateModified?: string };
   const sections = (content.sections ?? []) as unknown as Section[];
   const faq = (content.faq ?? []) as FaqEntry[];
   const ctas = (content.ctas ?? []) as Cta[];
@@ -57,6 +60,11 @@ export default async function HowToPlayPage() {
                 </a>
               ))}
             </div>
+          ) : null}
+          {schema.dateModified ? (
+            <p className="doc-modified">
+              {s.lastUpdated} <time dateTime={schema.dateModified}>{schema.dateModified}</time>
+            </p>
           ) : null}
         </header>
         {sections.map((section) => {
