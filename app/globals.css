@@ -315,7 +315,18 @@ a { color: inherit; }
  * (frame.css does the same for .ss-lines > .ss-container), so every section of
  * the page shares one left edge. */
 main > .ss-container { inline-size: auto; }
+/* The contact page's form and its help aside are one two-column composition. */
 .split-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--ss-section); align-items: start; }
+/* Home content sections: one full-width centred measure (owner, 2026-12-25: 「一边好多空白」 —
+   the old 7fr/5fr split left the short steps column mostly empty beside the long scoring
+   column). Steps, chart and cards share one measured centred column, so no side shows a
+   large blank area. */
+main > .ss-container.home-flow {
+  inline-size: min(100%, var(--ss-measure));
+  margin-inline: auto;
+  display: grid;
+  gap: var(--ss-section);
+}
 .steps { list-style: none; counter-reset: step; padding: 0; margin: var(--ss-group) 0 0; display: grid; gap: var(--ss-related); }
 .steps > li { counter-increment: step; display: grid; grid-template-columns: 2ch minmax(0, 1fr); gap: 12px; }
 .steps > li::before { content: counter(step); font-family: var(--font-display); font-weight: 700; color: var(--accent); }

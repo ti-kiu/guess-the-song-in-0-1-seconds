@@ -51,13 +51,13 @@ export default async function HomePage() {
           </div>
         </section>
 
-        <div className="ss-container split-row" id="how-it-works">
-          <div className="split-a">
-            <h2 className="section-title">{howItWorks?.title}</h2>
+        <div className="ss-container home-flow" id="how-it-works">
+          <section aria-labelledby="how-t">
+            <h2 id="how-t" className="section-title">{howItWorks?.title}</h2>
             <p className="section-lead">{howItWorks?.body ? renderInline(howItWorks.body) : null}</p>
             <Points items={steps} ordered />
-          </div>
-          <div className="split-b" id="scoring">
+          </section>
+          <section id="scoring" aria-labelledby="scoring-t">
             <figure
               className="sliver-figure"
               role="img"
@@ -76,7 +76,7 @@ export default async function HomePage() {
               <figcaption>Points kept by the seconds you unlock — the full 10,000 is only on the 0.1-second guess.</figcaption>
             </figure>
             <img src="/images/blink-sliver.png" alt="" width={1600} height={120} className="sliver-art" />
-            <h2 className="section-title">{scoring?.title}</h2>
+            <h2 id="scoring-t" className="section-title">{scoring?.title}</h2>
             <p className="section-lead">{scoring?.body ? renderInline(scoring.body) : null}</p>
             <Cards>
               {cards.map((c) => (
@@ -86,7 +86,7 @@ export default async function HomePage() {
                 </div>
               ))}
             </Cards>
-          </div>
+          </section>
         </div>
 
         <Section id="faq" title="FAQ">
