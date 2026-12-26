@@ -166,11 +166,15 @@ export function publicHostRedirect(request, env) {
   if (site.protocol !== "https:" || site.port || site.pathname !== "/" || url.port || url.protocol !== "https:" ||
       !site.hostname.includes(".") || /(?:^|\.)(?:workers\.dev|pages\.dev|localhost)$/.test(site.hostname)) return null;
   const twin = site.hostname.startsWith("www.") ? site.hostname.slice(4) : "www." + site.hostname;
-  if (url.hostname !== twin || !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(url.pathname) ||
+  // The production Worker's own workers.dev address moves to the owner's
+  // domain with a permanent 301; the twin host keeps its 308. Path guards
+  // (sensitive routes, oauth-looking queries) apply to both.
+  const isWorkersDev = url.hostname === "workers.dev" || url.hostname.endsWith(".workers.dev");
+  if ((url.hostname !== twin && !isWorkersDev) || !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(url.pathname) ||
       /\/(?:api|auth|oauth|callback|login|logout|sign-?in|sign-?up|account|billing|checkout|pay|payment|webhook|admin)(?:\/|$)/i.test(url.pathname) ||
       /(?:^|[?&])(?:code|token|state|session_id)=/i.test(url.search)) return null;
   url.hostname = site.hostname;
-  return url.href;
+  return { href: url.href, status: isWorkersDev ? 301 : 308 };
 }
 
 // Keep only public content-addressed styles at the edge. Never substitute a
@@ -203,7 +207,7 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
-    if (canonical) return Response.redirect(canonical, 308);
+    if (canonical) return Response.redirect(canonical.href, canonical.status);
     // The site's own /api routes answer before the asset layer: a POST or a
     // JSON GET must never fall through to static serving's 404 page.
     if (new URL(request.url).pathname.startsWith("/api/")) {

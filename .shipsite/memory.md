@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-26 · 收信邮箱建为 support@tenthsong.com（hi@ 只是举例，不是指定地址） — owner's words: "用这个邮箱做收信：support@tenthsong.com" — examples, not rules: hi@tenthsong.com — why: 在 Cloudflare Email Routing 创建收信地址时使用该地址 (from dijiang:turn_b76d122ba5444451af5c)
 
 ## Never do
 _(none yet)_
