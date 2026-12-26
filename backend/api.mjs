@@ -5,6 +5,7 @@
 // lib/shipsite-relay.mjs owns /api/pay/relay. Everything below is this site's,
 // against the tables in migrations/.
 import { handleShipsiteAuth } from "../lib/shipsite-auth.mjs";
+import { handleGoogleAuth } from "./google-auth.mjs";
 import { handleShipsiteRelay } from "../lib/shipsite-relay.mjs";
 
 const PRO_PLANS = new Set(["pro_yearly", "lifetime"]);
@@ -539,6 +540,17 @@ export async function handleApiRequest(request, env) {
   if (path.length > 1 && path.endsWith("/")) path = path.slice(0, -1);
   try {
     if (path === "/api/auth/config" || path.startsWith("/api/auth/")) {
+      // The owner's own Google client, when bound, serves the routes directly
+      // (backend/google-auth.mjs); it returns null for every route while the
+      // client is absent, so the bridge below still answers as before.
+      const google = await handleGoogleAuth(request, env);
+      if (google && path === "/api/auth/config" && google.status === 200) {
+        const body = await google.json();
+        // The contract's probe reads google_enabled; the bridge's own pages
+        // read sign_in_ready. One truth, both names.
+        return json({ ...body, google_enabled: Boolean(body.sign_in_ready) });
+      }
+      if (google) return google;
       const response = await handleShipsiteAuth(request, env, {});
       if (response && path === "/api/auth/config" && response.status === 200) {
         const body = await response.json();

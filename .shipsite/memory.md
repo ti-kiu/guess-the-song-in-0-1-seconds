@@ -18,7 +18,8 @@ _(none yet)_
 - 2026-12-25 · 域名核查更新（2026-12-25）：TenthSong.com 与 SongTick.com 在 whois.com 查询均显示已被他人注册（跳转 Sedo 出价页），与当日早些时候「可注册」的结论相反；PulseGuess.com 尚未核。最终站名与域名以注册商下单页实时查询为准，关键词继续放 Title 和 H1。 — why: 避免后续运行沿用已失效的「.com 可注册」结论；品牌域是站名的决策前提。 (from dijiang:turn_17870f449408451b9c33)
 
 ## Open issues
-_(none yet)_
+- 2026-12-26 · Google sign-in lives in backend/google-auth.mjs (start/callback/session/logout/me/config), on only when GOOGLE_CLIENT_ID+GOOGLE_CLIENT_SECRET are set; identity comes from https://openidconnect.googleapis.com/v1/userinfo  — why: The backend floor blocks www.googleapis.com and names openidconnect.googleapis.com/v1/userinfo as the only approved Google login host; a JWKS-signature check at www.googleapis.com failed run_build_check (2026-12-26). (from run_06c818ee-139)
+- 2026-12-26 · Google sign-in is implemented in backend/google-auth.mjs (start/callback/session/logout/me/config), active only when GOOGLE_CLIENT_ID+GOOGLE_CLIENT_SECRET are bound; it claims /api/auth/* before the platform kit and answ — why: Owner's client (322050820715-…) was saved and is already on both Workers, but the released kit needs the broker pair (absent); verified on the dev Worker: start 302→accounts.google.com with site callback, bad/replayed state 400, me 401 signedIn:false, logout o (from run_06c818ee-139)
 
 ## Lessons
 - 2026-12-25 · 本站设计方向定为「Blink sliver 玩家乐队条」：品红 #D6336C 全宽乐队条 + 白色播放卡，暖白底 #F7F4EF，Unbounded + Atkinson Hyperlegible；契约与草稿已按此对齐，后续构建不得改色改字。 — why: check_design 通过且草稿已按该系统自查修复；避免构建阶段另起炉灶。 (from run_8f6f1600-fff-design)
