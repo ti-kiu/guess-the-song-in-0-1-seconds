@@ -933,6 +933,9 @@
     ]
   },
   "analyticsTags": {
+    "ga4": "G-QQKCJNNBBV",
+    "clarity": "zyuu3tjm48",
+    "gtm": "GTM-W24G38QT",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "tenthsong.com"
