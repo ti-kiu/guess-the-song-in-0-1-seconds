@@ -2,6 +2,7 @@
   "title": "Guess the Song by Artist - Artist Runs | Guess the Song in 0 1 Seconds",
   "description": "Pick an artist and start a 0.1-second guessing run drawn only from their catalog. Five songs a run, 10,000-point scoring, wrong guesses never end the run.",
   "h1": "Guess the Song by Artist",
+  "hint": "The cards below start preset runs; for any artist beyond the grid, the [artist search on the main game](/) opens the same 0.1-second run.",
   "heroText": "Pick an artist from the grid below and you get a dedicated 0.1-second run drawn only from their catalog. Same engine, same scoring as the main game — just their songs.",
   "ctas": [
     {
@@ -37,6 +38,34 @@
       "body": "The grid makes this concrete. Tap a card and you can guess the song by BTS or guess the song by Taylor Swift with a dedicated run — every clip drawn only from that artist's songs, nothing from the wider mix. The same goes for whichever card matches what you actually listen to: pick the act you know best and the run becomes a fair test of your ear, because a fan can guess the song by an artist they follow on production quirks alone — the vocal stack, the drum mix, the way an intro is built — long before the melody gives it away."
     },
     {
+      "id": "artist-worked-example",
+      "title": "An artist run, worked example",
+      "body": "Here is the whole flow on a real card. Tap BTS on the grid and the game asks Apple's iTunes Search for BTS songs, keeps only the tracks that are actually by BTS, removes duplicates, shuffles what is left and deals five. The first clip opens at 0.1 seconds — cut from anywhere in the track, not just the intro. Guess right and the next song loads; guess wrong and 500 points go, but the run stays open. Swap BTS for Taylor Swift, Drake or any other card and the identical flow runs on that catalog: that is a guess the song by artist run end to end."
+    },
+    {
+      "id": "artist-not-on-grid",
+      "title": "Any artist not on the grid",
+      "body": "The grid is only the 24 charting shortcuts. The [artist search on the main game](/) opens the same dedicated run for any artist: type a name, and the game searches Apple Music's catalog for their songs and builds the 0.1-second run from the matches. So an artist missing from the grid — a brand-new release, a deep-cut favourite, an act the chart has not caught yet — still gets a proper artist run, not a mix lookalike."
+    },
+    {
+      "id": "artist-vs-mix",
+      "title": "Artist run vs the chart mix",
+      "table": {
+        "caption": "Where each run's songs come from",
+        "columns": ["Run", "Song pool", "How you start it"],
+        "rows": [
+          { "cells": ["Artist run (card)", "One artist's catalog, from Apple's iTunes Search, filtered to that artist", "A card in the grid above"] },
+          { "cells": ["Artist run (search)", "The same, for any artist on Apple Music", "The artist search on the main game"] },
+          { "cells": ["Chart mix", "The overall top-200 charting list, all genres", "Pressing play on the main game with no preset"] }
+        ]
+      }
+    },
+    {
+      "id": "scoring-recap",
+      "title": "Scoring recap, once",
+      "body": "One block, so you never scroll back for it: a correct guess at 0.1 seconds keeps the full 10,000 points. Every whole second you unlock costs 1,000, so a fully unlocked 30-second clip is worth nothing extra. Every wrong guess costs 500 and never ends your run. A run's score is the sum of its five songs — guess all five blind and you walk away with the maximum."
+    },
+    {
       "id": "from-here",
       "title": "From here",
       "body": "Head back to the [main game](/) to play, or browse the genre runs from there. New to guessing from a sliver of audio? Start with the [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide. The game is free and supported by ads, so every artist run loads with no account and nothing to buy. Score chasing on one artist is also the best ear training there is: five runs from the same catalog and you start hearing production choices you never consciously noticed before."
@@ -45,7 +74,7 @@
   "faq": [
     {
       "question": "Why isn't a particular artist in the grid?",
-      "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here."
+      "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here. In the meantime, the [artist search on the main game](/) opens the same dedicated 0.1-second run for any artist on Apple Music."
     },
     {
       "question": "Can I play a run from just one artist, like BTS or Taylor Swift?",

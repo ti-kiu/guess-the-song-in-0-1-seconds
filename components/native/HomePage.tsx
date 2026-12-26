@@ -5,6 +5,7 @@ import { Points, Cards, Closing, Section } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { renderInline } from "@/lib/md";
 import GuessSongTool from "./GuessSongTool";
+import { SectionBody } from "./SectionBody";
 
 // The scoring figure is drawn from the real rule: 10,000 points at 0.1s,
 // −1,000 per whole second unlocked, −500 per wrong guess, floored at 0.
@@ -28,7 +29,15 @@ export default async function HomePage() {
   const content = await loadPageContent("home");
   const s = uiStringsFor(siteConfig.language);
   const schema = (content.schema ?? {}) as { dateModified?: string };
-  const [howItWorks, scoring, playNow] = content.sections ?? [];
+  const allSections = content.sections ?? [];
+  const pick = (id: string) => allSections.find((x) => x.id === id);
+  const howItWorks = pick("how-it-works");
+  const scoring = pick("scoring");
+  const playNow = pick("play-now");
+  const placedIds = ["how-it-works", "scoring", "play-now"];
+  // Content sections beyond the dedicated slots render here, in file order,
+  // between the scoring block and the page FAQ.
+  const extraSections = allSections.filter((x) => !placedIds.includes(x.id));
   const steps = (howItWorks?.steps ?? []).map((st) => ({ title: st.title, body: st.body }));
   const cards = (scoring?.items ?? []).map((it) => ({ title: it.title, body: it.body }));
   const firstCta = content.ctas?.[0];
@@ -41,6 +50,7 @@ export default async function HomePage() {
         <section className="band-tool" id="tool" aria-labelledby="home-title">
           <div className="ss-container band-inner">
             <h1 id="home-title" className="band-title">{content.h1}</h1>
+            {content.hint ? <p className="band-hint">{renderInline(content.hint)}</p> : null}
             <GuessSongTool strings={s} />
             <p className="band-lede">{renderInline(content.heroText)}</p>
             {schema.dateModified ? (
@@ -87,6 +97,12 @@ export default async function HomePage() {
               ))}
             </Cards>
           </section>
+          {extraSections.map((extra) => (
+            <section key={extra.id} id={extra.id} aria-labelledby={`${extra.id}-t`}>
+              <h2 id={`${extra.id}-t`} className="section-title">{extra.title}</h2>
+              <SectionBody section={extra} leadClass="section-lead" bodyClass="doc-body" />
+            </section>
+          ))}
         </div>
 
         <Section id="faq" title="FAQ">

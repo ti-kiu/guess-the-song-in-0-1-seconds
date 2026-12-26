@@ -5,15 +5,17 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import AdSlot from "@/components/site/AdSlot";
 import { Cards } from "@/components/Layout";
+import { SectionBody } from "./SectionBody";
 import { artistDirectory } from "@/lib/guess-song";
+import type { PageSection } from "@/lib/content";
 
-type Section = { id: string; title: string; body?: string };
+type Section = PageSection & { id: string; title: string };
 type FaqEntry = { question: string; answer: string };
 type Cta = { label: string; href: string; primary?: boolean };
 
 export default async function ArtistsPage() {
   const content = await loadPageContent("artists");
-  const sections = (content.sections ?? []) as unknown as Section[];
+  const sections = (content.sections ?? []) as Section[];
   const howScoring = sections.find((x) => x.id === "how-scoring-works");
   const runShape = sections.find((x) => x.id === "run-shape");
   const directory = sections.find((x) => x.id === "artist-directory");
@@ -38,6 +40,7 @@ export default async function ArtistsPage() {
         <header>
           <h1>{content.h1}</h1>
           <p className="lead">{renderInline(content.heroText)}</p>
+          {content.hint ? <p className="doc-hint">{renderInline(content.hint)}</p> : null}
           {ctas.length ? (
             <div className="closing-actions doc-ctas">
               {ctas.map((cta) => (
@@ -95,9 +98,7 @@ export default async function ArtistsPage() {
         {extraSections.map((extra) => (
           <section key={extra.id} id={extra.id} aria-labelledby={`${extra.id}-t`}>
             <h2 id={`${extra.id}-t`} className="section-h2">{extra.title}</h2>
-            {(extra.body ?? "").split(/\n\n+/).map((para, i) => (
-              <p key={i} className={i === 0 ? "lead" : "doc-body"}>{renderInline(para)}</p>
-            ))}
+            <SectionBody section={extra} leadClass="lead" bodyClass="doc-body" />
           </section>
         ))}
         {fromHere ? (
