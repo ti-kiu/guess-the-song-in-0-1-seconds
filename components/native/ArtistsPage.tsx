@@ -109,6 +109,12 @@ export default async function ArtistsPage() {
             <p className="lead">{renderInline(fromHere.body ?? "")}</p>
           </section>
         ) : null}
+        <p className="doc-body">
+          Related pages:{" "}
+          <a className="text-link" href="/strategy/">
+            Pro strategy: when to guess, when to wait
+          </a>
+        </p>
         {faq.length ? (
           <section id="faq" aria-labelledby="faq-t">
             <h2 id="faq-t" className="section-h2">

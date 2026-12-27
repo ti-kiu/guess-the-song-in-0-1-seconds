@@ -203,6 +203,17 @@
       "navLabel": "How to play",
       "lastModified": "2026-12-25",
       "canonical": "/how-to-play/"
+    },
+    {
+      "path": "/strategy/",
+      "contentKey": "strategy",
+      "role": "guide",
+      "title": "Song Guessing Game Pro: Strategy for Every Second",
+      "description": "When to guess, when to unlock one more second, and how to drill your weak pool — a song guessing game strategy guide you can test in a free run right now.",
+      "index": true,
+      "navLabel": "Pro strategy",
+      "lastModified": "2026-12-27",
+      "canonical": "/strategy/"
     }
   ],
   "nav": [
@@ -217,6 +228,10 @@
     {
       "label": "How to play",
       "href": "/how-to-play/"
+    },
+    {
+      "label": "Pro strategy",
+      "href": "/strategy/"
     }
   ],
   "navGroups": [],
@@ -887,6 +902,10 @@
         {
           "label": "How to play",
           "href": "/how-to-play/"
+        },
+        {
+          "label": "Pro strategy",
+          "href": "/strategy/"
         }
       ]
     },

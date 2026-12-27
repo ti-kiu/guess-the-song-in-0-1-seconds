@@ -102,11 +102,16 @@ export default async function HowToPlayPage() {
             </div>
           </section>
         ) : null}
-        <nav className="closing-actions doc-ctas" aria-label="Related pages">
+        <p className="doc-body">
+          Related pages:{" "}
           <a className="text-link" href="/artists/">
             Guess the song by artist
           </a>
-        </nav>
+          {" · "}
+          <a className="text-link" href="/strategy/">
+            Pro strategy: when to guess, when to wait
+          </a>
+        </p>
       </main>
       <SiteFooter config={siteConfig} />
     </>

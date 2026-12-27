@@ -1,0 +1,59 @@
+{
+  "title": "Song Guessing Game Pro: Strategy for Every Second",
+  "description": "When to guess, when to unlock one more second, and how to drill your weak pool — a song guessing game strategy guide you can test in a free run right now.",
+  "h1": "Song Guessing Game Pro: How to Guess, When to Unlock, and What to Drill",
+  "heroText": "Every second of a clip you unlock buys certainty and pays for it in score. This guide turns that trade into a habit: read the scoring curve first, guess on recognition instead of proof, run a fixed stop-loss order when the pool comes up empty, and drill the pools where you actually lose points. Each section is one decision you will face in a live run, in the order you will face it.",
+  "ctas": [
+    {
+      "label": "Test the strategy in a live run",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Pick your artist drill",
+      "href": "/artists/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "scoring-curve",
+      "title": "Read the scoring curve before anything else",
+      "body": "Every tip on this page is the same trade seen from a different angle, so the trade itself comes first. Score starts at 10,000 when the clip opens at 0.1 seconds, and every bit of clip you unlock drags it down from there. That is the whole economics of the game in one sentence: certainty is purchased with score, and the price only ever goes up.\n\nThe most expensive second of a run is never a fixed mark on the clock — it is whichever unlock you make without a guess behind it. That unlock pays the certainty tax in full, and you might still not name the song afterward, which means you paid for nothing. An unlock made after a committed guess is the cheapest second you will ever buy, because it either confirms a full-value hit or gives you a free lesson for the next song.\n\nYou do not need to memorize the drop-off table here; the scoring rules on /how-to-play/ spell out exactly how points fall as the clip grows. What you need from it is the shape: early unlocks are cheap, late unlocks are expensive, and the curve never runs back up. Once you see your score as a balance you spend on certainty, the rest of this guide is just advice about where that balance is well spent — and where players routinely burn it for nothing."
+    },
+    {
+      "id": "guess-on-recognition",
+      "title": "Early guess beats long listen",
+      "body": "Here is the asymmetry the whole game runs on. A wrong guess costs you nothing — the answer is checked instantly and the run moves on. An extra unlocked second costs score permanently, and you carry that cost even when the longer clip finally confirms what you already half-knew. If you have ever sat through three extra seconds of a song you had quietly named at the first hit of the bass, you already know what that habit costs over a five-song run.\n\nSo build the habit of guessing on recognition, not on proof. The moment a cue names the song — that synth figure, that vocal sheen, that drum attack — commit the guess and let the game check it. A worked example:\n\nInput: the 0.1-second clip opens on a round, saturated boom under a glassy, processed vowel.\nRecognition: that combination of 808 weight and pop vocal sheen names one track you have heard dozens of times.\nCommit: you type the guess at 0.1 seconds.\nChecked output: correct — a full-value hit near the top of the scoring curve.\n\nNow the same clip played the cautious way: you unlock one more second to be sure, hear the same song, guess, and get the same checked answer — at a lower score, for exactly the same result. The extra second bought no new information, only a discount on what you already knew. That is the mistake this habit removes. The single honest exception is a clip where you have no candidate at all, not even a shaky one: guessing blind there is noise, not recognition. That situation is not the wait habit either — it has its own order, next."
+    },
+    {
+      "id": "stop-loss-order",
+      "title": "The stop-loss order for a song you truly don't know",
+      "body": "Sometimes the clip plays and the pool comes up empty. Players lose the most score here, because they stall at 0.1 seconds, hear nothing new, and finally drag out seconds in slow, reluctant pieces — each one a small payment with no decision attached. The fix is a fixed sequence you run in your head before touching the unlock: exhaust the free thinking first, then pay once, deliberately.\n\nRun this order before you unlock anything. First, re-ask the 0.1-second clip for its three cheapest cues: what kind of attack started the sound, how low is the lowest layer, is there a voice and what is its texture. Second, use those cues to eliminate whole scenes rather than hunting for the song — a trap hat roll rules out a rock pool, a live kit rules out a produced dance record, a held synth bass points to one era and a plucked guitar to another. Third, check whether anything left standing triggers an artist: a language, a vocal style, a production fingerprint you associate with one name. If a name arrives, guess it. A wrong guess at this point is still free.\n\nOnly when all three steps come back empty do you unlock — one increment, and with it a question ready: does the new audio confirm or kill the closest thing you now have? Guess again immediately if anything surfaces. The discipline is not about being right; it is about never buying audio without a decision pending. Players who follow this order lose less on unknown songs than players who unlock early on songs they know — that is how much the stalling habit costs."
+    },
+    {
+      "id": "artist-before-title",
+      "title": "Guess the artist before the title",
+      "body": "On songs sitting at the edge of your memory, the artist usually arrives before the title does. Language, vocal style, era and production fingerprint are broad signals — a breathy Korean vocal over a maximalist drop, a laid-back flow over dusty samples — and broad signals surface fast. The exact title is a narrow signal, and a narrow signal can take another unlocked second or two to arrive, at full price.\n\nUse that order deliberately. When you hear who it probably is but cannot name the track, commit the artist. An artist hit still proves the ear — the game's artist runs are built on exactly these priors, rewarding you for knowing a voice and a sound before any single song — and it converts a stalled clip into a checked result instead of another second of listening. It also feeds your memory: naming the artist often pulls the title with it a moment later, which is worth more than silently waiting for the title to surface on its own.\n\nIn practice, this reframes every uncertain clip into two questions asked in sequence: whose voice is this, and then which song is it. Answer the cheap question first. If the second answer never comes, you have still banked a correct call — and saved the seconds you would have spent waiting for one."
+    },
+    {
+      "id": "drill-one-pool",
+      "title": "Drill one pool at a time",
+      "body": "Mixed runs train general recognition, but score comes from depth: knowing one pool's intro patterns so well that its clips resolve at 0.1 seconds. Skipping across all of pop every run spreads your reps thin over thousands of songs; concentrating them teaches the patterns that actually repeat — the drum programming a scene shares, the vocal processing an era favors, the intro structures producers reuse.\n\nSo pick one pool and stay in it for a stretch of runs. A K-pop run or a Rap run is the cleanest way to do this: every genre run is free with no daily cap, so you can run the same pool back to back until its openings start announcing themselves. The loop is the one from the worked example above, run at volume: play the 0.1-second clip, commit a guess and the cue that convinced you, unlock only on the stop-loss order, and confirm. Wrong guesses cost nothing, so treat them as data — each one tells you which cue in that pool misled you, and that cue is what the next reps should sharpen.\n\nStay in one pool until the miss rate you can feel drops, then move to the next. Breadth comes back on its own once each pool is deep; depth never comes from breadth."
+    },
+    {
+      "id": "drill-your-artist",
+      "title": "Drill the singer you actually follow",
+      "body": "Genre runs fix your scene-level ear; artist runs fix your weakest specific losses. Everyone has artists they follow hard and a longer tail they only half-know — and in a mixed run, the half-known tail is where the score quietly drains. The fix is to make those losses targeted reps instead of random misses: play a run built from one artist, learn that artist's opening seconds, and move on.\n\nPick the artist from the game's roster on /artists/, or search any artist in-game if yours is not listed. Then run the same loop, with one addition: because every clip now comes from the same voice and production world, your recognition reps isolate exactly what distinguishes that artist's tracks from each other — intro instrumentation, arrangement habits, the way their records open. That is the knowledge the artist question in step three of the stop-loss order draws on, and drilling it makes your artist-before-title guesses faster across every run, not just the ones in that artist's pool.\n\nOne pool per session is still the rule: one artist run at a time, same loop, until their openings resolve on contact."
+    },
+    {
+      "id": "realistic-bar",
+      "title": "Set a bar you can actually hold",
+      "body": "Honest goals keep training useful, so here is what solid looks like without inventing benchmark numbers. For a new player, a solid five-song run is not a run of full-value hits. It is this: full-value hits on the songs you genuinely follow, clean stop-loss discipline on the songs you do not — meaning few unlocked seconds with no guess pending — and a couple of artist calls banked on clips where the title never came. If your runs end with one or two songs you paid almost nothing for, you are playing well, whatever the total says.\n\nFor a regular, the bar moves: most clips in your drilled pool resolving at or near the opening, the stop-loss order running without thinking, and misses concentrated in pools you have not trained yet — which simply tells you where the next session goes. The gap between those two profiles is not talent; it is reps with the loop above. And because every run is five songs checked instantly, you can feel the difference within a single run: count the moments you guessed before unlocking, and try to add one next run. That count, more than any score, is your actual progress."
+    },
+    {
+      "id": "test-in-a-live-run",
+      "title": "Test every tip in a live run",
+      "body": "Nothing on this page needs to stay theoretical for longer than it takes to read it, because every tip runs in the real game: the whole thing is free and needs no sign-up, and a run is five songs with instant checking, so you can test the scoring trade, the stop-loss order and the artist-first habit in one sitting. Open a run on the home page and play it with one rule from this guide at a time — read the curve, then guess on recognition, then run the stop-loss order when the pool is empty.\n\nWhen you are ready to drill, take the targeted entries: the K-pop and Rap genre chips on the home page drop you straight into a single pool, and the artist pages on /artists/ start a run from any artist you follow. Pick the pool where your last run leaked points, run one focused session, and close with a mixed run to see what transferred. One drill now beats ten more paragraphs of strategy — this page has done its job the moment you stop reading and press play."
+    }
+  ]
+}
