@@ -20,7 +20,7 @@
     {
       "id": "run-shape",
       "title": "The shape of a run",
-      "body": "Five songs a run. If a clip has you stuck, drag the slider or press +1s to unlock the clip one second at a time — at a cost to your score, never to your streak. A wrong guess never ends your run; you keep guessing until you land it. Because each artist's pool is only as deep as their catalog, a five-song run from one act plays differently from the mix: when you know the discography, you can guess the song by artist on reputation alone, and the 0.1-second clip becomes a confirmation rather than a question."
+      "body": "Five songs a run.\n\nIf a clip has you stuck, drag the slider or press +1s to unlock the clip one second at a time — at a cost to your score, never to your streak.\n\nA wrong guess never ends your run; you keep guessing until you land it.\n\nBecause each artist's pool is only as deep as their catalog, a five-song run from one act plays differently from the mix:\n\nWhen you know the discography, you can guess the song by artist on reputation alone, and the 0.1-second clip becomes a confirmation rather than a question."
     },
     {
       "id": "artist-directory",

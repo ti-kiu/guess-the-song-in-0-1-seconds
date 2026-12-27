@@ -5,7 +5,7 @@ import { Points, Cards, Closing, Section } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { renderInline } from "@/lib/md";
 import GuessSongTool from "./GuessSongTool";
-import { SectionBody } from "./SectionBody";
+import { SectionBody, LeadPoints } from "./SectionBody";
 
 // The scoring figure is drawn from the real rule: 10,000 points at 0.1s,
 // −1,000 per whole second unlocked, −500 per wrong guess, floored at 0.
@@ -87,7 +87,7 @@ export default async function HomePage() {
             </figure>
             <img src="/images/blink-sliver.png" alt="" width={1600} height={120} className="sliver-art" />
             <h2 id="scoring-t" className="section-title">{scoring?.title}</h2>
-            <p className="section-lead">{scoring?.body ? renderInline(scoring.body) : null}</p>
+            {scoring?.body ? <LeadPoints body={scoring.body} leadClass="section-lead" /> : null}
             <Cards>
               {cards.map((c) => (
                 <div key={c.title} className="mini-card">
