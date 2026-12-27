@@ -15,7 +15,7 @@
     {
       "id": "how-scoring-works",
       "title": "How an artist run scores",
-      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep. The song pools come from the same live charts the [Billboard Artist 100](https://www.billboard.com/charts/artist-100/) tracks, so a guess the song by artist run is always built from songs people are actually playing — never from a frozen list someone typed in once."
+      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep. The song pools come from the same live charts the [Billboard Artist 100](https://www.billboard.com/charts/artist-100/) tracks, so a guess the song by artist run is always built from songs people are actually playing — never from a frozen list someone typed in once. A whole second of audio costs 1,000 points, a wrong guess costs 500 and never ends your run."
     },
     {
       "id": "run-shape",
@@ -26,16 +26,6 @@
       "id": "artist-directory",
       "title": "Pick your artist",
       "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog — artists and their previews come from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) — so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
-    },
-    {
-      "id": "guess-song-game",
-      "title": "One artist at a time: the guess the song game, narrowed",
-      "body": "If you have ever played a guess the song game — party rounds built on song intros, a radio host naming a track from its first notes — an artist run is that same contest with the pool narrowed to one catalog. The rules you know carry over untouched: hear a sliver, name the track, unlock more audio only when you must. What changes is the shape of the knowledge being tested. A general guess the song game rewards whoever has heard the widest spread of chart music; a run pinned to one act rewards whoever knows that act's discography deepest, because every clip in the run is theirs and every wrong guess tells you something about where you were listening."
-    },
-    {
-      "id": "by-artist",
-      "title": "Guess the song by the artist you follow",
-      "body": "The grid makes this concrete. Tap a card and you can guess the song by BTS or guess the song by Taylor Swift with a dedicated run — every clip drawn only from that artist's songs, nothing from the wider mix. The same goes for whichever card matches what you actually listen to: pick the act you know best and the run becomes a fair test of your ear, because a fan can guess the song by an artist they follow on production quirks alone — the vocal stack, the drum mix, the way an intro is built — long before the melody gives it away."
     },
     {
       "id": "artist-worked-example",
@@ -52,18 +42,35 @@
       "title": "Artist run vs the chart mix",
       "table": {
         "caption": "Where each run's songs come from",
-        "columns": ["Run", "Song pool", "How you start it"],
+        "columns": [
+          "Run",
+          "Song pool",
+          "How you start it"
+        ],
         "rows": [
-          { "cells": ["Artist run (card)", "One artist's catalog, from Apple's iTunes Search, filtered to that artist", "A card in the grid above"] },
-          { "cells": ["Artist run (search)", "The same, for any artist on Apple Music", "The artist search on the main game"] },
-          { "cells": ["Chart mix", "The overall top-200 charting list, all genres", "Pressing play on the main game with no preset"] }
+          {
+            "cells": [
+              "Artist run (card)",
+              "One artist's catalog, from Apple's iTunes Search, filtered to that artist",
+              "A card in the grid above"
+            ]
+          },
+          {
+            "cells": [
+              "Artist run (search)",
+              "The same, for any artist on Apple Music",
+              "The artist search on the main game"
+            ]
+          },
+          {
+            "cells": [
+              "Chart mix",
+              "The overall top-200 charting list, all genres",
+              "Pressing play on the main game with no preset"
+            ]
+          }
         ]
       }
-    },
-    {
-      "id": "scoring-recap",
-      "title": "Scoring recap, once",
-      "body": "One block, so you never scroll back for it: a correct guess at 0.1 seconds keeps the full 10,000 points. Every whole second you unlock costs 1,000, so a fully unlocked 30-second clip is worth nothing extra. Every wrong guess costs 500 and never ends your run. A run's score is the sum of its five songs — guess all five blind and you walk away with the maximum."
     },
     {
       "id": "from-here",
