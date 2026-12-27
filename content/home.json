@@ -15,7 +15,7 @@
     {
       "id": "how-it-works",
       "title": "How a run works",
-      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip — a song intro quiz where the sliver is cut from anywhere in the track, not just the opening. The genre chips above the tool double as a genre filter: pick Rap or K-pop and the whole run draws only from that pool.",
+      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip — a song intro quiz where the sliver is cut from anywhere in the track, not just the opening. Clips stream from Apple's own 30-second previews, so a run starts in seconds on any device.",
       "steps": [
         {
           "title": "Press play",
@@ -57,7 +57,17 @@
     {
       "id": "genre-runs",
       "title": "Genre runs: K-pop and Rap",
-      "body": "A genre run is the same 0.1-second game with the pool narrowed to one lane: tap the K-pop or Rap chip above the [tool](#tool) and every song in the run comes from that lane's live charting list — the game reads Apple's public iTunes chart feed, takes the lane's top 100, removes duplicates and deals five. Nothing else changes: five songs a run, 10,000 points at 0.1 seconds, wrong guesses never end it, and no account is needed. If you searched guess the song in 0.1 seconds kpop, the K-pop chip is the run you were after; Rap fans get the identical deal one chip over. And when a lane keeps handing you one act you know cold, skip the genre and pin the pool to a single catalog with an [artist run](/artists/)."
+      "body": "Every lane is fed straight from Apple's public iTunes chart feed: the game takes that lane's top 100 charting songs, removes duplicates and deals the run from what is left. If you searched guess the song in 0.1 seconds kpop, this is the run you were after; Rap fans get the identical deal on their lane.",
+      "items": [
+        {
+          "title": "What stays the same",
+          "body": "10,000 points for a 0.1-second guess, wrong guesses never end the run, and no account is needed."
+        },
+        {
+          "title": "When one act keeps coming up",
+          "body": "If a lane keeps handing you an artist you know cold, pin the pool to a single catalog with an [artist run](/artists/)."
+        }
+      ]
     },
     {
       "id": "play-now",
@@ -80,7 +90,7 @@
     },
     {
       "question": "Can I switch genre mid-run?",
-      "answer": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip above the [tool](#tool) to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
+      "answer": "No. A run is locked to the pool it started from — finish the run, then tap the other chip above the [tool](#tool) to start a fresh one from that lane. Your scores from each lane stay on the same scoreboard."
     },
     {
       "question": "What happens to my scores?",
@@ -145,7 +155,7 @@
             "name": "Can I switch genre mid-run?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip above the tool to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
+              "text": "No. A run is locked to the pool it started from — finish the run, then tap the other chip above the tool to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
             }
           }
         ]

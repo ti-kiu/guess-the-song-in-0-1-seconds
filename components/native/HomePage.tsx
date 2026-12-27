@@ -50,8 +50,8 @@ export default async function HomePage() {
         <section className="band-tool" id="tool" aria-labelledby="home-title">
           <div className="ss-container band-inner">
             <h1 id="home-title" className="band-title">{content.h1}</h1>
-            {content.hint ? <p className="band-hint">{renderInline(content.hint)}</p> : null}
             <GuessSongTool strings={s} />
+            {content.hint ? <p className="band-hint">{renderInline(content.hint)}</p> : null}
             <p className="band-lede">{renderInline(content.heroText)}</p>
             {schema.dateModified ? (
               <p className="band-updated">

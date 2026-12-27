@@ -180,7 +180,7 @@ a { color: inherit; }
   background: var(--surface); color: var(--text);
   border-radius: var(--radius);
   padding: clamp(18px, 3vw, 28px);
-  max-width: 680px; margin-inline: auto;
+  max-width: 760px; margin-inline: auto;
   display: grid; gap: var(--ss-related);
 }
 .pc-title { font-size: var(--text-small); font-weight: 700; color: var(--text-muted); margin: 0; }
@@ -479,7 +479,7 @@ main :is(h1, h2, h3) { max-inline-size: min(100%, var(--headline)); }
 /* Body copy sits at 560px: this face's ch is very wide (12px at 18px, so 60ch
    resolved to 720px and lines ran to 93 characters). Leads share the same
    measure, so paragraph right edges hold one line across the page. */
-.lead { max-inline-size: min(100%, var(--reading)); }
+.lead { max-inline-size: min(100%, 55rem); }
 /* Table label columns keep their words on one line: a length minimum, because
    Chrome ignores intrinsic values (max-content) in min-inline-size on table
    cells and still squeezes the label ("K-pop run" wraps) once the table is

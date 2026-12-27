@@ -30,12 +30,26 @@
     {
       "id": "artist-worked-example",
       "title": "An artist run, worked example",
-      "body": "Here is the whole flow on a real card. Tap BTS on the grid and the game asks Apple's iTunes Search for BTS songs, keeps only the tracks that are actually by BTS, removes duplicates, shuffles what is left and deals five. The first clip opens at 0.1 seconds — cut from anywhere in the track, not just the intro. Guess right and the next song loads; guess wrong and 500 points go, but the run stays open. Swap BTS for Taylor Swift, Drake or any other card and the identical flow runs on that catalog: that is a guess the song by artist run end to end."
+      "body": "Here is the whole flow on a real card — tap BTS on the grid.\n\nSwap BTS for Taylor Swift, Drake or any other card and the identical flow runs on that catalog: that is a guess the song by artist run end to end.",
+      "items": [
+        {
+          "title": "The pool",
+          "body": "The game asks Apple's iTunes Search for BTS songs, keeps only the tracks that are actually by BTS, removes duplicates, shuffles what is left and deals five."
+        },
+        {
+          "title": "The first clip",
+          "body": "It opens at 0.1 seconds — cut from anywhere in the track, not just the intro."
+        },
+        {
+          "title": "While you play",
+          "body": "Guess right and the next song loads; guess wrong and 500 points go, but the run stays open."
+        }
+      ]
     },
     {
       "id": "artist-not-on-grid",
       "title": "Any artist not on the grid",
-      "body": "The grid is only the 24 charting shortcuts. The [artist search on the main game](/) opens the same dedicated run for any artist: type a name, and the game searches Apple Music's catalog for their songs and builds the 0.1-second run from the matches. So an artist missing from the grid — a brand-new release, a deep-cut favourite, an act the chart has not caught yet — still gets a proper artist run, not a mix lookalike."
+      "body": "The grid is only the 24 charting shortcuts — a fast path, not a wall. A brand-new release, a deep-cut favourite, an act the chart has not caught yet: none of them waits for a card, because an artist run is built from the live catalog the moment you start it. That is what keeps a guess the song by artist run honest — you get that act's songs, not a mix lookalike dressed up as one."
     },
     {
       "id": "artist-vs-mix",
