@@ -57,53 +57,7 @@
     {
       "id": "genre-runs",
       "title": "Genre runs: K-pop and Rap",
-      "body": "A genre run is the same 0.1-second game with the pool narrowed to one lane: tap the K-pop or Rap chip above the [tool](#tool) and every song in the run comes from that genre's live charting list. Nothing else changes — five songs a run, 10,000 points at 0.1 seconds, wrong guesses never end it. If you searched guess the song in 0.1 seconds kpop, the K-pop chip is the run you were after; Rap fans get the identical deal one chip over."
-    },
-    {
-      "id": "kpop-pool",
-      "title": "How a K-pop run draws its pool",
-      "body": "The pool is not a hand-typed playlist. When you press the K-pop chip, the game reads Apple's public iTunes charts feed for the K-pop genre — the same charting list that shifts as songs move — takes its top 100, removes duplicates, shuffles what is left and deals the first five songs as your run. Each one plays from its official 30-second preview, so the clip you hear is the same audio Apple streams anywhere a preview plays. When the chart moves next week, the pool moves with it."
-    },
-    {
-      "id": "rap-pool",
-      "title": "How a Rap run draws its pool",
-      "body": "The Rap chip runs the exact same pipeline against the Hip-Hop/Rap chart: live feed, top 100, deduplicated, shuffled, five songs. Because the source is the real ranking, a rap run tracks what is actually streaming — a track that climbs into the top 100 this week can be in your run the same week. Both genre pools reset with the chart, so no two runs are guaranteed to share a song."
-    },
-    {
-      "id": "genre-vs-mix",
-      "title": "Genre run vs chart mix",
-      "table": {
-        "caption": "What each run draws from",
-        "columns": ["Run", "Song pool", "Started by"],
-        "rows": [
-          { "cells": ["K-pop run", "K-pop chart's top 100, live from Apple's feed, shuffled to five", "The K-pop chip on the tool"] },
-          { "cells": ["Rap run", "Hip-Hop/Rap chart's top 100, live from Apple's feed, shuffled to five", "The Rap chip on the tool"] },
-          { "cells": ["Chart mix", "The overall top-200 charting list — pop, rap and K-pop together", "Pressing play with no chip"] }
-        ]
-      }
-    },
-    {
-      "id": "genre-to-artist",
-      "title": "From a genre run to an artist run",
-      "body": "A genre narrows the chart; an artist narrows it further. If a K-pop or Rap run keeps handing you songs from one act you know cold, skip the genre and play their [artist run](/artists/): the artist grid over there, plus the main game's Apple Music artist search, can pin a run to one catalog so every clip is theirs. Same engine, same scoring — only the pool gets smaller."
-    },
-    {
-      "id": "genre-faq",
-      "title": "FAQ: genre runs",
-      "faqs": [
-        {
-          "question": "Is scoring the same on a genre run?",
-          "answer": "Yes. Genre runs use the main scoring exactly: 10,000 points at 0.1 seconds, 1,000 fewer for each whole second you unlock, 500 off per wrong guess, never below 0."
-        },
-        {
-          "question": "Can I switch genre mid-run?",
-          "answer": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip to start a fresh run from that lane."
-        },
-        {
-          "question": "Do genre runs need an account?",
-          "answer": "No. Genre runs are as free as the mix: no sign-up, no daily limit, and your run history stays on this device for 7 days."
-        }
-      ]
+      "body": "A genre run is the same 0.1-second game with the pool narrowed to one lane: tap the K-pop or Rap chip above the [tool](#tool) and every song in the run comes from that lane's live charting list — the game reads Apple's public iTunes chart feed, takes the lane's top 100, removes duplicates and deals five. Nothing else changes: five songs a run, 10,000 points at 0.1 seconds, wrong guesses never end it, and no account is needed. If you searched guess the song in 0.1 seconds kpop, the K-pop chip is the run you were after; Rap fans get the identical deal one chip over. And when a lane keeps handing you one act you know cold, skip the genre and pin the pool to a single catalog with an [artist run](/artists/)."
     },
     {
       "id": "play-now",
@@ -123,6 +77,10 @@
     {
       "question": "Can I play a rap-only run?",
       "answer": "Yes. The Hip-Hop and K-pop chips each start a dedicated run drawn only from that pool, and the mix run blends charting pop, rap and K-pop together. So if you searched guess the song kpop or guess the song rap, those chips at the top of the tool are the shortcut you were after."
+    },
+    {
+      "question": "Can I switch genre mid-run?",
+      "answer": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip above the [tool](#tool) to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
     },
     {
       "question": "What happens to my scores?",
@@ -184,26 +142,10 @@
           },
           {
             "@type": "Question",
-            "name": "Is scoring the same on a genre run?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Genre runs use the main scoring exactly: 10,000 points at 0.1 seconds, 1,000 fewer for each whole second you unlock, 500 off per wrong guess, never below 0."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Can I switch genre mid-run?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip to start a fresh run from that lane."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do genre runs need an account?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Genre runs are as free as the mix: no sign-up, no daily limit, and your run history stays on this device for 7 days."
+              "text": "No. A run is locked to the pool it started from — finish the five songs, then tap the other chip above the tool to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
             }
           }
         ]
