@@ -1,6 +1,6 @@
 import type { PageSection } from "@/lib/content";
 import { renderInline } from "@/lib/md";
-import { Cards } from "@/components/Layout";
+import { Cards, Points } from "@/components/Layout";
 
 /** Renders the shared shapes a content section can carry: body paragraphs,
  * mini cards, a scrolling table and its own FAQ items. Used by the pages that
@@ -74,3 +74,20 @@ export function SectionBody({
     </>
   );
 }
+
+/** A long body split at "\n\n" into its lead line and the rest as the kit's
+ * bullet list, so a visitor can scan it. Every sentence stays, only the shape
+ * changes. */
+export function LeadPoints({ body, leadClass }: { body: string; leadClass: string }) {
+  const paras = body.split(/\n\n+/).filter(Boolean);
+  if (!paras.length) return null;
+  return (
+    <>
+      <p className={leadClass}>{renderInline(paras[0])}</p>
+      {paras.length > 1 ? (
+        <Points items={paras.slice(1).map((text, i) => ({ key: String(i), text: renderInline(text) }))} />
+      ) : null}
+    </>
+  );
+}
+

@@ -5,7 +5,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import AdSlot from "@/components/site/AdSlot";
 import { Cards } from "@/components/Layout";
-import { SectionBody } from "./SectionBody";
+import { SectionBody, LeadPoints } from "./SectionBody";
 import { artistDirectory } from "@/lib/guess-song";
 import type { PageSection } from "@/lib/content";
 
@@ -73,7 +73,7 @@ export default async function ArtistsPage() {
             <h2 id={`${runShape.id}-t`} className="section-h2">
               {runShape.title}
             </h2>
-            <p className="lead">{renderInline(runShape.body ?? "")}</p>
+            {runShape.body ? <LeadPoints body={runShape.body} leadClass="lead" /> : null}
           </section>
         ) : null}
         {directory ? (
