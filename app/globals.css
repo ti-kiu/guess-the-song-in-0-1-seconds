@@ -418,6 +418,11 @@ a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-d
 .doc-h2 { margin: 0; }
 .doc-h3 { font-size: var(--text-0); margin: 0; }
 .doc-body { margin: 0; }
+/* Sections render several body paragraphs as siblings (content copy splits
+   on blank lines; a section's first paragraph is its lead); their margin
+   reset would run them together as one block, so a paragraph followed by a
+   body paragraph is spaced from the system's flow scale. */
+p + .doc-body { margin-block-start: var(--ss-related); }
 .doc-steps { margin-top: 0; }
 .doc-step-body { display: block; }
 .doc-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--ss-related); }
