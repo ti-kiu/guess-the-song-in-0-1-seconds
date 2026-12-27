@@ -78,6 +78,25 @@
       ]
     },
     {
+      "id": "kpop-rounds",
+      "title": "Winning K-pop rounds in 0.1 seconds",
+      "body": "K-pop is the lane most players pick, and it rewards the same four cues with one twist: a K-pop title track is built backwards from its own intro. The production team spends more time on the first five seconds than on any other part of the song, because the intro is the hook that has to stop a scroll. That is good news if you want to guess the song in 0.1 seconds: K-pop rounds pack the answer into the exact sliver the game plays. Tap the K-pop chip on the [tool](/) and the whole run draws from that genre's live charting list; these are the cues that make the short clips solvable.",
+      "items": [
+        {
+          "title": "Recognizing K-pop intros",
+          "body": "K-pop intros lean on signature sounds rather than a plain drum count: a glassy synth stab, a whispered or chanted lead-in, a hard-cut 808 hit, or a vocal line dropped straight onto beat one with no build-up. Listen for the one element a casual pop track would not open with — a chant, a sudden key change into the hook, a rap bar starting at the top. Because the clip can be cut from anywhere in the track, a chorus hook arriving at 0.1 seconds is itself a K-pop tell: title tracks front-load their best melody."
+        },
+        {
+          "title": "Common artist cues",
+          "body": "Texture narrows the artist faster than melody. A stacked group vocal — three or more voices in unison on one word — points at the bigger groups; a single close, stylized voice points at a soloist. A rap verse riding a bright synth bed is a mixed-group tell, since rap lines and vocal lines trade the same four bars. Producers leave accents too: the same synth patch or vocal-chop style shows up across one company's whole roster, so when the fingerprint feels familiar but unnamed, guess the act you have heard most recently in that style."
+        },
+        {
+          "title": "Difficulty tips",
+          "body": "K-pop is the hardest lane to guess blind for an honest reason: top producers mix the whole genre toward one polished sound, so the production fingerprint that separates two rock songs barely separates two K-pop comebacks. Compensate by committing earlier on vocal timbre and the English hook words most K-pop titles carry — one clear English word in the clip is worth more than ten seconds of generic polish. And when a clip defeats you, unlock the next second rather than guessing from era alone; in this genre, era is almost every song's era."
+        }
+      ]
+    },
+    {
       "id": "take-it-live",
       "title": "Take the drills into a real game",
       "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free and supported by ads, no sign-up, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1. Treat five cold clips answered right on the first, unaided call as the finish line: that is how to guess a song in 0.1 seconds with a habit instead of luck."
@@ -91,6 +110,14 @@
     {
       "question": "What if a clip fails to load mid-run?",
       "answer": "The game tells you honestly when a clip cannot be fetched instead of pretending it played. Skip past it and carry on with the run; your other guesses are unaffected."
+    },
+    {
+      "question": "How do I guess a K-pop song in 0.1 seconds?",
+      "answer": "Tap the K-pop chip on the [tool](/), then lean on intro cues rather than melody: K-pop title tracks are built around a hook intro, so listen for a glassy synth stab, a chanted lead-in, or a vocal dropped straight onto beat one. Vocal timbre — solo voice versus stacked group unison — and one clear English hook word carry more weight than production polish. The guide's K-pop section above walks through the cues in full."
+    },
+    {
+      "question": "Why do K-pop clips feel harder than other genres?",
+      "answer": "A handful of top producers mix most of the genre toward one polished sound, so the production fingerprint that separates two rock songs barely separates two K-pop comebacks. Narrow the pool first with the K-pop chip, then commit on vocal-line versus rap-line texture and any English title word you catch — those vary from act to act even when the mixing does not."
     }
   ]
 }

@@ -360,7 +360,11 @@ a.mini-card.artist-card:focus-visible .step-title { color: var(--accent); text-d
 .closing-actions { display: flex; flex-wrap: wrap; gap: 12px 16px; margin-top: var(--ss-group); }
 
 /* Prose pages (pricing, legal, contact) */
-.page-shell { padding: var(--ss-section) 0; display: grid; gap: var(--ss-section); }
+/* Row rhythm only: this grid rides on the layout kit's named-column template
+   (gutter | feature area | gutter), whose own tracks already provide the
+   horizontal spacing; a column-gap here re-inserts 48px between every track and
+   pushes the feature area past the viewport on narrow screens. */
+.page-shell { padding: var(--ss-section) 0; display: grid; row-gap: var(--ss-section); }
 .page-shell h1 { font-size: clamp(26px, 3vw, 40px); margin: 0 0 var(--ss-group); }
 .page-shell h1.text-display { font-size: var(--text-display); line-height: 1.08; }
 .lead { font-size: var(--text-1); color: var(--text-muted); max-width: 66ch; }

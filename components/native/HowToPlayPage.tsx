@@ -39,7 +39,7 @@ export default async function HowToPlayPage() {
   const ctas = (content.ctas ?? []) as Cta[];
   const byId = (id: string) => sections.find((s) => s.id === id);
   const prose = ["what-you-hear", "worked-example", "drill-instrument", "drill-game", "take-it-live"];
-  const cardSections = ["four-cues", "three-mistakes"];
+  const cardSections = ["four-cues", "three-mistakes", "kpop-rounds"];
 
   return (
     <>
