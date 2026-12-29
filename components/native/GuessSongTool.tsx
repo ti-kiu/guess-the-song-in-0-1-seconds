@@ -625,7 +625,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
           <div className="capability-actions">
             <button
               type="button"
-              className="btn btn-primary btn-block primary"
+              className="btn btn-primary primary"
               data-primary
               data-jtbd-action
               onClick={() => void checkGuess()}

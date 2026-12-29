@@ -36,6 +36,10 @@
       "answer": "Narrow pools always play harder than the mix. Unlock one more second (it costs 1,000 of the 10,000 points for that song) rather than guessing blind, and take what the confirm step told you back to the [drills](/how-to-play/) before your next run on this lane."
     }
   ],
+  "closing": {
+    "title": "Start your rap run",
+    "line": "The next five songs are already queued from the rap subset — press play at the top of the page and lock in the 0.1-second call."
+  },
   "schema": {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
