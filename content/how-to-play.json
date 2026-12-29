@@ -5,7 +5,7 @@
   "heroText": "In a tenth of a second you cannot hear a melody — but you can hear enough to guess a song from a short clip: a drum attack, a bass note, a voice's texture, a production style. This guide shows what the ear actually receives at 0.1 seconds, the four cues that carry the answer, a worked example on a chart hit, and two drills that end with a live run of the real game.",
   "schema": {
     "@context": "https://schema.org",
-    "dateModified": "2026-12-26"
+    "dateModified": "2026-12-29"
   },
   "ctas": [
     {
@@ -113,7 +113,7 @@
     },
     {
       "question": "How do I guess a K-pop song in 0.1 seconds?",
-      "answer": "Tap the K-pop chip on the [tool](/), then lean on intro cues rather than melody: K-pop title tracks are built around a hook intro, so listen for a glassy synth stab, a chanted lead-in, or a vocal dropped straight onto beat one. Vocal timbre — solo voice versus stacked group unison — and one clear English hook word carry more weight than production polish. The guide's K-pop section above walks through the cues in full."
+      "answer": "Run what searchers call \"guess the song in 0.1 seconds kpop\": tap the K-pop chip on the [tool](/) or start straight from the [K-pop lane](/play/kpop/), then lean on intro cues rather than melody: K-pop title tracks are built around a hook intro, so listen for a glassy synth stab, a chanted lead-in, or a vocal dropped straight onto beat one. Vocal timbre — solo voice versus stacked group unison — and one clear English hook word carry more weight than production polish. The guide's K-pop section above walks through the cues in full."
     },
     {
       "question": "Why do K-pop clips feel harder than other genres?",

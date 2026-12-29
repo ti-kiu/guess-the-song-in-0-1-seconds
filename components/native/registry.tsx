@@ -9,6 +9,7 @@ import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import ArtistsPage from "./ArtistsPage";
 import HowToPlayPage from "./HowToPlayPage";
+import GenrePage from "./GenrePage";
 import StrategyPage from "./StrategyPage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
@@ -29,6 +30,8 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/contact/": ContactPage,
   "/artists/": ArtistsPage,
   "/how-to-play/": HowToPlayPage,
+  "/play/kpop/": GenrePage,
+  "/play/rap/": GenrePage,
   "/strategy/": StrategyPage,
   "/cookies/": CookiesPage,
   "/privacy/": PrivacyPage,

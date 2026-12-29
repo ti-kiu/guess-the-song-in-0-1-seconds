@@ -1,0 +1,48 @@
+{
+  "title": "Guess the Song in 0.1 Seconds Kpop - K-pop Edition",
+  "description": "Start a 0.1-second guessing run drawn only from the K-pop chart subset. Five songs, 10,000 points a hit, free in your browser and supported by ads.",
+  "h1": "K-pop Edition",
+  "heroText": "The run below has already started from the K-pop subset — no lane picker, no setup. The rules are the mix's rules: five songs a run, 10,000 points for a 0.1-second call, and an extra second costs 1,000 of that song's points.",
+  "hint": "The clip has loaded from the K-pop subset — commit at 0.1 seconds.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-this-lane-is",
+      "title": "What the K-pop lane changes",
+      "body": "Only the deck changes, not the rules. Every draw comes from the same chart pool the [home page](/) uses, filtered to the K-pop titles in it, so the five songs of a run are all K-pop comebacks, B-sides and solo acts from today's charts. Instant checks, the unlock ladder and wrong-guesses-never-end-the-run all carry over unchanged. If the mixed pool suits the moment better, the [home tool](/) starts one; for the full K-pop cue training, the [how-to-play guide](/how-to-play/) walks through intro tells and artist fingerprints section by section."
+    },
+    {
+      "id": "kpop-tells",
+      "title": "K-pop tells at 0.1 seconds",
+      "body": "K-pop title tracks are built around the hook, so the clip can open straight onto the chorus: a vocal line landing on beat one with no build-up is itself a tell. Before that, listen for texture — a glassy synth stab, a whispered or chanted lead-in, a hard-cut 808, or a rap bar starting at the top. Stacked group unison points at the bigger acts; a single close, stylized voice points at a soloist; one clear English title word is worth more than any amount of polish. The [guide's K-pop section](/how-to-play/) drills these cues in full."
+    },
+    {
+      "id": "from-here",
+      "title": "From here",
+      "body": "Chase a specific act on the [artists page](/artists/), take the mixed pool on the [home page](/), or read [pro strategy](/strategy/) for when to guess and when to unlock one more second."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How do I guess a K-pop song in 0.1 seconds?",
+      "answer": "Listen for texture before melody: the glassy synth stab, chanted lead-in or hard-cut 808 that opens most title tracks, the stacked unison of a group vocal versus a soloist's single voice, and any English title word in the clip. K-pop intros front-load the hook, so a chorus arriving at 0.1 seconds is a K-pop tell in itself. The [guide's K-pop section](/how-to-play/) drills every cue."
+    },
+    {
+      "question": "Is the K-pop lane free to play?",
+      "answer": "Yes — the lane is the same free game as the [home page](/), supported by ads. No account, no subscription, and no daily limit on runs; your runs stay on your device."
+    },
+    {
+      "question": "What if the K-pop run feels too hard?",
+      "answer": "That is normal for a narrow pool. Unlock one more second (it costs 1,000 of the 10,000 points for that song) rather than guessing from era alone, and carry what the confirm step told you into the [drills](/how-to-play/) — they end back in a live run on this lane."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Guess the Song in 0.1 Seconds - K-pop Edition",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "url": "https://site.example/play/kpop/",
+    "dateModified": "2026-12-29"
+  }
+}

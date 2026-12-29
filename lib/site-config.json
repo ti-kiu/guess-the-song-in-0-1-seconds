@@ -201,7 +201,7 @@
       "description": "What 0.1 seconds of audio actually carries, four cues to listen for, a worked example on a real chart hit, and drills that end in a live 0.1-second run.",
       "index": true,
       "navLabel": "How to play",
-      "lastModified": "2026-12-25",
+      "lastModified": "2026-12-29",
       "canonical": "/how-to-play/"
     },
     {
@@ -214,6 +214,28 @@
       "navLabel": "Pro strategy",
       "lastModified": "2026-12-27",
       "canonical": "/strategy/"
+    },
+    {
+      "path": "/play/kpop/",
+      "contentKey": "play-kpop",
+      "role": "tool_variant",
+      "title": "Guess the Song in 0.1 Seconds Kpop - K-pop Edition",
+      "description": "Start a 0.1-second guessing run drawn only from the K-pop chart subset. Five songs, 10,000 points a hit, free in your browser and supported by ads.",
+      "index": true,
+      "navLabel": "K-pop",
+      "lastModified": "2026-12-29",
+      "canonical": "/play/kpop/"
+    },
+    {
+      "path": "/play/rap/",
+      "contentKey": "play-rap",
+      "role": "tool_variant",
+      "title": "Guess the Song in 0.1 Seconds Rap - Rap Edition",
+      "description": "Start a 0.1-second guessing run drawn only from the rap and hip-hop chart subset. Five songs, 10,000 points a hit, free in your browser and supported by ads.",
+      "index": true,
+      "navLabel": "Rap",
+      "lastModified": "2026-12-29",
+      "canonical": "/play/rap/"
     }
   ],
   "nav": [
@@ -224,6 +246,14 @@
     {
       "label": "Guess the Song",
       "href": "/"
+    },
+    {
+      "label": "K-pop",
+      "href": "/play/kpop/"
+    },
+    {
+      "label": "Rap",
+      "href": "/play/rap/"
     },
     {
       "label": "How to play",

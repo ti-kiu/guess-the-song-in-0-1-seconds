@@ -97,6 +97,26 @@ export function isGuessSongError(e: unknown): e is GuessSongError {
   return typeof e === "object" && e !== null && typeof (e as GuessSongError).code === "string" && typeof (e as GuessSongError).message === "string";
 }
 
+const ITUNES_RETRY_DELAY_MS = 700;
+
+/** Fetch a keyless iTunes JSON endpoint once, then retry once: iTunes rate-limits
+ * busy first loads, and a run that dies on a transient 403 reads as a broken game. */
+async function fetchJsonRetry(url: string, signal?: AbortSignal): Promise<unknown> {
+  let lastErr: unknown;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    if (attempt) await new Promise((resolve) => setTimeout(resolve, ITUNES_RETRY_DELAY_MS));
+    try {
+      const res = await fetch(url, { signal });
+      if (!res.ok) throw new Error(`status ${res.status}`);
+      return await res.json();
+    } catch (e) {
+      if (signal?.aborted) throw e;
+      lastErr = e;
+    }
+  }
+  throw lastErr;
+}
+
 type ITunesResult = {
   trackName?: string;
   artistName?: string;
@@ -115,9 +135,7 @@ export async function searchTrack(query: string, signal?: AbortSignal): Promise<
   const url = `https://itunes.apple.com/search?term=${encodeURIComponent(q)}&entity=song&limit=8`;
   let data: { results?: ITunesResult[] };
   try {
-    const res = await fetch(url, { signal });
-    if (!res.ok) throw new Error(`status ${res.status}`);
-    data = (await res.json()) as { results?: ITunesResult[] };
+    data = (await fetchJsonRetry(url, signal)) as { results?: ITunesResult[] };
   } catch {
     throw { code: "search_fail", message: "iTunes Search did not answer" } as GuessSongError;
   }
@@ -145,9 +163,7 @@ export async function drawRun(pool: PoolId, count = RUN_LENGTH, signal?: AbortSi
   const url = POOL_RSS[pool];
   let data: { feed?: { entry?: RSSEntry | RSSEntry[] } };
   try {
-    const res = await fetch(url, { signal });
-    if (!res.ok) throw new Error(`status ${res.status}`);
-    data = (await res.json()) as { feed?: { entry?: RSSEntry | RSSEntry[] } };
+    data = (await fetchJsonRetry(url, signal)) as { feed?: { entry?: RSSEntry | RSSEntry[] } };
   } catch {
     throw { code: "search_fail", message: "the chart feed did not answer" } as GuessSongError;
   }
@@ -189,9 +205,7 @@ export async function drawArtistRun(artist: string, count = RUN_LENGTH, signal?:
   const url = `https://itunes.apple.com/search?term=${encodeURIComponent(artist)}&entity=song&limit=200`;
   let data: { results?: ITunesResult[] };
   try {
-    const res = await fetch(url, { signal });
-    if (!res.ok) throw new Error(`status ${res.status}`);
-    data = (await res.json()) as { results?: ITunesResult[] };
+    data = (await fetchJsonRetry(url, signal)) as { results?: ITunesResult[] };
   } catch {
     throw { code: "search_fail", message: "the artist search did not answer" } as GuessSongError;
   }

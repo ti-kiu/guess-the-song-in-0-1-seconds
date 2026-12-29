@@ -47,7 +47,7 @@ type LastAction =
   | { kind: "next" }
   | null;
 
-export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
+export default function GuessSongTool({ strings: s, startPool }: { strings: UiStrings; startPool?: PoolId }) {
   const [query, setQuery] = useState(SAMPLE.query);
   const [guess, setGuess] = useState(SAMPLE.guess);
   const [unlock, setUnlockState] = useState(SAMPLE.unlock);
@@ -253,7 +253,9 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setResultKind(null);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setSongIndex(index);
       stopPlayback();
@@ -269,7 +271,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         setClipLoading(false);
       }
     },
-    [fail, stopPlayback],
+    [fail, s, stopPlayback],
   );
 
   const startRun = useCallback(
@@ -287,7 +289,9 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setRunScore(0);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setPhase("working");
       setClipLoading(true);
@@ -307,7 +311,7 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         setClipLoading(false);
       }
     },
-    [fail, stopPlayback],
+    [fail, s, stopPlayback],
   );
 
   const advance = useCallback(async () => {
@@ -348,7 +352,9 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
       setRunScore(0);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setPhase("working");
       setClipLoading(true);
@@ -369,18 +375,26 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
         setClipLoading(false);
       }
     },
-    [drawArtistRun, fail, searchTrack, stopPlayback],
+    [drawArtistRun, fail, s, searchTrack, stopPlayback],
   );
 
   // A run started from the artists directory lands on the tool with
-  // ?artist=<name>; the run starts as soon as the visitor arrives.
-  const artistBootRef = useRef(false);
+  // ?artist=<name> and starts as soon as the visitor arrives. A lane page
+  // (/play/kpop/, /play/rap/) hands its pool to the tool as the focused lane
+  // but opens in practice mode: the lane's required search field stays
+  // mounted, so the tool's own sample stays playable on the first screen,
+  // and the lane run starts from its chip in the run row below the tool.
+  const bootRef = useRef(false);
   useEffect(() => {
-    if (artistBootRef.current) return;
-    artistBootRef.current = true;
+    if (bootRef.current) return;
+    bootRef.current = true;
+    if (startPool) {
+      setPool(startPool);
+      return;
+    }
     const name = new URLSearchParams(window.location.search).get("artist");
     if (name && name.trim()) void startArtistRun(name.trim());
-  }, [startArtistRun]);
+  }, [startArtistRun, startPool, startRun]);
 
   const endRun = useCallback(() => {
     stopPlayback();
@@ -392,7 +406,9 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
     setRunScore(0);
     setWrongs(0);
     setUnlock(SAMPLE.unlock);
-    setGuess("");
+    // Back in practice: restore the home page's opening example so its first
+    // click still runs the sample instead of erroring on an empty field.
+    setGuess(SAMPLE.guess);
     setRevealed(false);
     setResult(null);
     setResultKind(null);
