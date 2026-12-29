@@ -906,6 +906,12 @@ header:where(.ss-header) a:where(:not(.ss-primary, .ss-secondary, .ss-header-dro
 /* Older unlayered nav rules can expose the full row alongside the same links
    in the phone drawer. Scope this to the kit's matching pair. */
 @container ss-nav (width < 60rem) {
+  /* A site can set flex: none on its brand outside the cascade layers.
+     Let the name wrap before it pushes the account or menu off the row. */
+  [data-chrome="site"] > .ss-header-row:has(> .ss-header-actions > [data-shipsite-account]) > .ss-brand:has(> .ss-brand-name) {
+    flex-shrink: 1;
+    min-inline-size: 0;
+  }
   [data-chrome="site"] > .ss-header-row > .ss-header-nav:has(+ .ss-header-actions > .ss-header-menu:not([hidden])) {
     display: none;
   }

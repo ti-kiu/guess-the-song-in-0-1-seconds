@@ -2,7 +2,7 @@ import { renderInline } from "@/lib/md";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import AdSlot from "@/components/site/AdSlot";
-import { Section } from "@/components/Layout";
+import { Closing, Section } from "@/components/Layout";
 import GuessSongTool from "./GuessSongTool";
 import { SectionBody } from "./SectionBody";
 import type { NativeRouteProps } from "./registry";
@@ -25,6 +25,7 @@ export default function GenrePage({ route, content, config }: NativeRouteProps) 
   const pool = LANE_POOLS[route.path] ?? "mix";
   const sections = (content.sections ?? []) as SectionData[];
   const faq = (content.faq ?? []) as FaqEntry[];
+  const closing = (content as typeof content & { closing?: { title: string; line?: string } }).closing;
   const schema = (content.schema ?? {}) as { dateModified?: string };
 
   return (
@@ -64,6 +65,15 @@ export default function GenrePage({ route, content, config }: NativeRouteProps) 
             ))}
           </div>
         </Section>
+
+        {closing ? (
+          <Closing
+            id="closing"
+            title={closing.title}
+            line={closing.line ? renderInline(closing.line) : undefined}
+            action={<a className="btn btn-primary" href="#tool">{s.checkReady}</a>}
+          />
+        ) : null}
 
         <AdSlot label="Advertisement" />
       </main>
