@@ -379,15 +379,17 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
   );
 
   // A run started from the artists directory lands on the tool with
-  // ?artist=<name>; a lane page (/play/kpop/, /play/rap/) hands its pool
-  // straight to the tool. Either way the run starts as soon as the visitor
-  // arrives.
+  // ?artist=<name> and starts as soon as the visitor arrives. A lane page
+  // (/play/kpop/, /play/rap/) hands its pool to the tool as the focused lane
+  // but opens in practice mode: the lane's required search field stays
+  // mounted, so the tool's own sample stays playable on the first screen,
+  // and the lane run starts from its chip in the run row below the tool.
   const bootRef = useRef(false);
   useEffect(() => {
     if (bootRef.current) return;
     bootRef.current = true;
     if (startPool) {
-      void startRun(startPool);
+      setPool(startPool);
       return;
     }
     const name = new URLSearchParams(window.location.search).get("artist");

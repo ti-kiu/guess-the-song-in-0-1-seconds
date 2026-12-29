@@ -13,7 +13,8 @@ type SectionData = PageSection & { id: string; title: string };
 type FaqEntry = { question: string; answer: string };
 
 // The genre lane pages (/play/kpop/, /play/rap/): the same game as the home
-// page, dealt from one pool. The run starts the moment the visitor arrives.
+// page, focused on one pool. The tool opens in practice mode (its required
+// search field stays mounted) and the lane run starts from the pool chip.
 const LANE_POOLS: Record<string, PoolId> = {
   "/play/kpop/": "kpop",
   "/play/rap/": "rap",
