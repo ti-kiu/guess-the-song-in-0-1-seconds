@@ -253,7 +253,9 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
       setResultKind(null);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setSongIndex(index);
       stopPlayback();
@@ -269,7 +271,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
         setClipLoading(false);
       }
     },
-    [fail, stopPlayback],
+    [fail, s, stopPlayback],
   );
 
   const startRun = useCallback(
@@ -287,7 +289,9 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
       setRunScore(0);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setPhase("working");
       setClipLoading(true);
@@ -307,7 +311,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
         setClipLoading(false);
       }
     },
-    [fail, stopPlayback],
+    [fail, s, stopPlayback],
   );
 
   const advance = useCallback(async () => {
@@ -348,7 +352,9 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
       setRunScore(0);
       setWrongs(0);
       setUnlock(SAMPLE.unlock);
-      setGuess("");
+      // Required field: open the run with the hint text so a first click on
+      // "Lock in guess" always produces a verdict, never an empty-input error.
+      setGuess(s.guessPlaceholder);
       setRevealed(false);
       setPhase("working");
       setClipLoading(true);
@@ -369,7 +375,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
         setClipLoading(false);
       }
     },
-    [drawArtistRun, fail, searchTrack, stopPlayback],
+    [drawArtistRun, fail, s, searchTrack, stopPlayback],
   );
 
   // A run started from the artists directory lands on the tool with
@@ -398,7 +404,9 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     setRunScore(0);
     setWrongs(0);
     setUnlock(SAMPLE.unlock);
-    setGuess("");
+    // Back in practice: restore the home page's opening example so its first
+    // click still runs the sample instead of erroring on an empty field.
+    setGuess(SAMPLE.guess);
     setRevealed(false);
     setResult(null);
     setResultKind(null);
