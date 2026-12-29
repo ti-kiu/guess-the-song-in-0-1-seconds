@@ -47,7 +47,7 @@ type LastAction =
   | { kind: "next" }
   | null;
 
-export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
+export default function GuessSongTool({ strings: s, startPool }: { strings: UiStrings; startPool?: PoolId }) {
   const [query, setQuery] = useState(SAMPLE.query);
   const [guess, setGuess] = useState(SAMPLE.guess);
   const [unlock, setUnlockState] = useState(SAMPLE.unlock);
@@ -373,14 +373,20 @@ export default function GuessSongTool({ strings: s }: { strings: UiStrings }) {
   );
 
   // A run started from the artists directory lands on the tool with
-  // ?artist=<name>; the run starts as soon as the visitor arrives.
-  const artistBootRef = useRef(false);
+  // ?artist=<name>; a lane page (/play/kpop/, /play/rap/) hands its pool
+  // straight to the tool. Either way the run starts as soon as the visitor
+  // arrives.
+  const bootRef = useRef(false);
   useEffect(() => {
-    if (artistBootRef.current) return;
-    artistBootRef.current = true;
+    if (bootRef.current) return;
+    bootRef.current = true;
+    if (startPool) {
+      void startRun(startPool);
+      return;
+    }
     const name = new URLSearchParams(window.location.search).get("artist");
     if (name && name.trim()) void startArtistRun(name.trim());
-  }, [startArtistRun]);
+  }, [startArtistRun, startPool, startRun]);
 
   const endRun = useCallback(() => {
     stopPlayback();
