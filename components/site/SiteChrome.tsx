@@ -6,7 +6,6 @@
 // client component never imports lib/site-config itself.
 import { usePathname } from "next/navigation";
 import { Header, Footer, Brand } from "@/components/Layout";
-import { AccountArea } from "@/components/AccountArea";
 import type { SiteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 
@@ -31,18 +30,9 @@ export function SiteHeader({
 }) {
   const s = uiStringsFor(config.language);
   const current = norm(currentPath ?? usePathname() ?? "/");
-  // AccountArea's words (chrome words from ui-strings) and the tier-id → plan
-  // name map for the account menu ("adfree" is the site's one paid tier).
-  const accountWords = {
-    google: s.googleLabel,
-    signIn: s.signInLabel,
-    comingSoon: s.comingSoonLabel,
-    signOut: s.signOutLabel,
-    manage: s.manageLabel,
-    account: s.accountMenuLabel,
-    plan: (plan: string) => s.planLine.replace("{plan}", plan),
-  };
-  const planName = (id: string) => (id === "adfree" ? "Ad-Free" : id.charAt(0).toUpperCase() + id.slice(1));
+  // Free-first launch: sign-in and checkout are deferred (the free tool keeps
+  // everything on the visitor's device; a later change turns the account
+  // entry back on), so the chrome shows no account control at all.
   const links = [
     ...config.nav.map((item) => (
       <a
@@ -53,13 +43,6 @@ export function SiteHeader({
         {item.label}
       </a>
     )),
-    // The account rides in the links so the phone drawer carries it; the
-    // desktop nav row's copy is hidden in globals.css (a span slot, since the
-    // area itself carries inline styles that would beat a stylesheet rule)
-    // and the compact menu-layout one sits in the actions end instead.
-    <span key="account-list" className="account-list-slot">
-      <AccountArea layout="list" className="account-list" labels={accountWords} planName={planName} />
-    </span>,
   ];
   return (
     <>
@@ -74,7 +57,7 @@ export function SiteHeader({
           />
         }
         links={links}
-        actions={<AccountArea labels={accountWords} planName={planName} />}
+        actions={null}
         menuLabel={s.menuOpen}
       />
     </>
