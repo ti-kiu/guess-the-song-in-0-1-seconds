@@ -1,126 +1,55 @@
 {
-  "title": "Refunds - Guess the Song in 0 1 Seconds",
-  "description": "The song guessing game is free and supported by ads, so there is nothing to buy. If a charge ever points at this site, ask on the contact page and we refund it in full.",
-  "h1": "Refund policy",
-  "heroText": "This game is free and supported by ads — there is no plan, no subscription and nothing to buy. If a charge still points at this site, write through the form on the [contact page](/contact/) and include what the charge says and the date, and we refund it in full.",
+  "title": "Refund Policy | Guess the Song in 0 1 Seconds",
+  "description": "Refund policy for the $6.99 Ad-Free purchase on tenthsong.com: 14 days to request a refund, what qualifies, and how to ask.",
+  "h1": "Refund Policy",
+  "heroText": "",
   "ctas": [
     {
-      "label": "Ask about a charge",
+      "label": "Ask for a refund",
       "href": "/contact/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "what-you-bought",
-      "title": "What a charge could be",
-      "body": "The game needs no account and takes no payment, so the only charge that could ever point at this site is one you did not make. That is still our problem, not yours:",
+      "id": "the-policy",
+      "title": "The policy",
+      "body": "The only thing this site sells is the Ad-Free purchase, a one-time $6.99 digital good. Because it unlocks instantly and cannot be returned the way a physical product can, refunds work on one simple rule: if the purchase did not do what this page of the site says it does, you get your money back."
+    },
+    {
+      "id": "how-to-request",
+      "title": "How to request one",
+      "body": "",
       "items": [
         {
-          "title": "A charge you did not make",
-          "body": "Write to us with what the charge says and the date. We confirm it and refund the full amount."
+          "title": "Within 14 days",
+          "body": "Request a refund any time in the 14 days after your purchase. You do not need to explain why."
         },
         {
-          "title": "A double payment",
-          "body": "If a technical error ever charged you twice, the extra payment comes back in full."
+          "title": "After 14 days",
+          "body": "Requests past 14 days are still read. If ads are still showing after your purchase — that is the purchase failing, whenever you notice it — the 14-day limit does not apply."
         },
         {
-          "title": "A payment platform error",
-          "body": "If a provider charges in our name by mistake, we start the refund on our side the same day we see it."
+          "title": "What to include",
+          "body": "Send your request through the contact form with the date of purchase and the email shown on your payment receipt, so the payment can be matched."
         }
       ]
     },
     {
-      "id": "how-refunds-work",
-      "title": "How to get your money back",
-      "body": "Send one message and we handle the rest. Every message is read by the owner alone.",
-      "steps": [
-        {
-          "title": "Write to us",
-          "body": "Use the form on the [contact page](/contact/). Include what the charge says, the amount and the date."
-        },
-        {
-          "title": "We check the charge",
-          "body": "We match your message to the payment and confirm the amount. This usually takes a day or two."
-        },
-        {
-          "title": "You get the refund",
-          "body": "We refund the full amount to the card or account you paid from. Your bank may take a few more days to show it."
-        }
-      ]
+      "id": "how-refunds-are-issued",
+      "title": "How a refund is issued",
+      "body": "Approved refunds go back to the card or payment method you paid with, through the same payment provider that handled the checkout. They usually appear within 5 to 10 business days, depending on your bank. Nothing is kept from the refund: you receive the full $6.99."
     },
     {
-      "id": "what-refunds-cover",
-      "title": "What a refund covers",
-      "body": "Any charge that points at this site is refunded in full: a payment you did not want is refunded inside the window described above, and a double payment or a technical error is refunded at any time.",
-      "items": [
-        {
-          "title": "Nothing to pay here",
-          "body": "The game is free and supported by ads: no plan, no subscription, no one-time pass. If a page or a message ever asks you to pay for this game, that page is not ours — tell us on the contact page."
-        },
-        {
-          "title": "A refund asked in time",
-          "body": "Ask within 14 days of a charge that points at this site and the full amount comes back, whatever the reason."
-        },
-        {
-          "title": "After the window",
-          "body": "A double charge, a charge you did not make or a technical error on our side is refunded at any time, not only inside the window."
-        }
-      ]
-    },
-    {
-      "id": "about-the-game",
-      "title": "What the game costs",
-      "body": "Nothing. The whole game is free, and ads keep it that way. What every run gives you, piece by piece:",
-      "items": [
-        {
-          "title": "The first guess is 0.1 seconds",
-          "body": "Press play on the first 0.1 seconds of a clip, and drag or press +1s to unlock more audio when you need it."
-        },
-        {
-          "title": "Wrong guesses are safe",
-          "body": "A wrong guess costs points but never ends a run."
-        },
-        {
-          "title": "Your track pool",
-          "body": "Guess kpop hits, rap tracks or older chart songs, and narrow the pool with the genre and artist filter."
-        },
-        {
-          "title": "Share your score",
-          "body": "Share your score after each run."
-        },
-        {
-          "title": "Your history stays yours",
-          "body": "Your run history is kept on this device for 7 days, then deleted — no account, nothing to pay."
-        }
-      ]
-    }
-  ],
-  "faq": [
-    {
-      "question": "How long does a refund take to arrive?",
-      "answer": "We confirm most refunds within a day or two of your message. After that, your bank or card issuer usually needs a few more days to post the money back to your account. If nothing has arrived after ten days, write again on the contact page and we will check with the payment provider."
-    },
-    {
-      "question": "Can I get a refund after the window?",
-      "answer": "Yes, in some cases. A double charge, a charge you did not make, or a technical error on our side is refunded at any time, not only inside the window. A change of mind after the window has closed is looked at case by case; we would rather keep a player than keep a payment that felt unfair."
-    },
-    {
-      "question": "Does a refund delete my score history?",
-      "answer": "No. The free song guessing game keeps working exactly as before, with the same track pool. Your score history from your runs stays on your device."
-    },
-    {
-      "question": "Who handles my refund request?",
-      "answer": "This site is run by its owner alone, and every message is read. The same person who answers your message checks the charge and starts the refund. No call center, no ticket queue."
+      "id": "after-a-refund",
+      "title": "After a refund",
+      "body": "A refunded purchase stops being active and ads return to the site for you. You keep everything the game always gave for free: every mode, the daily challenge and full scoring."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Guess the Song in 0 1 Seconds"
-    }
+    "name": "Refund Policy",
+    "url": "https://tenthsong.com/refund/"
   }
 }

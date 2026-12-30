@@ -1,0 +1,105 @@
+{
+  "title": "Song Guessing Game Alternatives | Guess the Song in 0 1 Seconds",
+  "description": "Where this 0.1-second song game stands next to Songless and Songspot: pools, modes, apps and paid tiers compared, with each game's real strengths named first.",
+  "h1": "Compare Song Guessing Games",
+  "heroText": "",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "why-compare",
+      "title": "Why compare at all",
+      "body": "Every 0.1-second song game plays the same trick: start a famous clip almost too short to hear and grow it on demand. The differences are in the pool, the modes around it, and what a paid tier adds. This page compares the two games players most often weigh against this one, and names each one's real strengths first."
+    },
+    {
+      "id": "honest-comparison",
+      "title": "The honest comparison",
+      "body": "Songless is the stronger pick if you want native apps or to race friends in a room, and its paid tier archives past weeks, which this site does not. Songspot covers more genres out of the box and carries a family of spin-off mini-games with far more variety. This site is the simpler choice: chart-hit runs with transparent scoring, a deterministic daily track, no app and no account, and one small purchase if you want the ads gone for good.",
+      "table": {
+        "caption": "Three 0.1-second song guessing games, as of 30 Dec 2026",
+        "columns": [
+          "Game",
+          "How it plays",
+          "What it offers",
+          "Where it is stronger"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Guess the Song in 0 1 Seconds",
+              "Five-song runs from 0.1 seconds, 10,000 points per song, one daily track",
+              "Free in the browser; one-time $6.99 removes ads",
+              "Fast runs, transparent scoring, the daily habit"
+            ],
+            "status": "working",
+            "recordKey": "tenthsong",
+            "sourceUrl": "https://tenthsong.com/"
+          },
+          {
+            "cells": [
+              "Songless",
+              "Daily-style solving plus lives, friend rooms, artist-only rounds and a custom artist pool",
+              "Free apps for iOS and Android; a Songless+ tier with paid hints, every week archived and no ads",
+              "Apps, playing with friends, the weekly archive"
+            ],
+            "status": "working",
+            "recordKey": "songless-pro",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://songless.pro/"
+          },
+          {
+            "cells": [
+              "Songspot",
+              "0.1-second guessing across genres including K-Pop, plus spin-off mini-games in the same family",
+              "Free browser game with many themed variants",
+              "Genre choice, especially K-Pop, and variety beyond song guessing"
+            ],
+            "status": "working",
+            "recordKey": "songspot-net",
+            "evidenceRefs": [
+              "ev_028"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://songspot.net/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    },
+    {
+      "id": "which-to-pick",
+      "title": "Which one to play",
+      "body": "Pick by the visit you want, not by a ranking.",
+      "items": [
+        {
+          "title": "For the daily ritual",
+          "body": "If you play one song a day, the [daily challenge](/daily/) here is deterministic: every visitor gets the same track on the same date, one attempt, one shareable result."
+        },
+        {
+          "title": "For K-pop runs",
+          "body": "Songspot's genre shelf is wide; if K-pop is your lane, the dedicated [K-pop mode](/play/kpop/) keeps a trimmed pool so recognition comes faster."
+        },
+        {
+          "title": "For learning the format",
+          "body": "New to 0.1-second guessing? The [how-to-play guide](/how-to-play/) walks through the rules, scoring and first habits before you commit to any game."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Compare Song Guessing Games",
+    "url": "https://tenthsong.com/alternatives/",
+    "author": {
+      "@type": "Organization",
+      "name": "Guess the Song in 0 1 Seconds"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Guess the Song in 0 1 Seconds"
+    }
+  }
+}

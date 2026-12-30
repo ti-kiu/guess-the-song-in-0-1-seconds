@@ -1,52 +1,175 @@
 {
-  "title": "Guess the Song in 0.1 Seconds Kpop - K-pop Edition",
-  "description": "Start a 0.1-second guessing run drawn only from the K-pop chart subset. Five songs, 10,000 points a hit, free in your browser and supported by ads.",
-  "h1": "K-pop Edition",
-  "heroText": "The run below has already started from the K-pop subset — no lane picker, no setup. The rules are the mix's rules: five songs a run, 10,000 points for a 0.1-second call, and an extra second costs 1,000 of that song's points.",
-  "hint": "The clip has loaded from the K-pop subset — commit at 0.1 seconds.",
-  "ctas": [],
+  "title": "Guess the Song Kpop – Free K-pop Intro Quiz | Tenthsong",
+  "description": "Play K-pop guess the song with real charting clips. Name each track from 0.1 seconds, unlock more only when you need it, and share your score card.",
+  "h1": "Guess the Song: K-pop Mode",
+  "heroText": "Your K-pop playlist is already set. Each round starts from 0.1 seconds of a real K-pop track, and every extra second is one you choose to unlock. Guess the title or artist, score up to 10,000 a song, and [share your result](/daily/) as a card when the run ends. The [full music quiz game](/) on tenthsong.com runs free in your browser, with no sign-up.",
+  "ctas": [
+    {
+      "label": "Start the K-pop run",
+      "href": "/play/kpop/",
+      "primary": true
+    },
+    {
+      "label": "See how scoring works",
+      "href": "/how-to-play/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "what-this-lane-is",
-      "title": "What the K-pop lane changes",
-      "body": "Only the deck changes, not the rules. Every draw comes from the same chart pool the [home page](/) uses, filtered to the K-pop titles in it, so the five songs of a run are all K-pop comebacks, B-sides and solo acts from today's charts. Instant checks, the unlock ladder and wrong-guesses-never-end-the-run all carry over unchanged. If the mixed pool suits the moment better, the [home tool](/) starts one; for the full K-pop cue training, the [how-to-play guide](/how-to-play/) walks through intro tells and artist fingerprints section by section."
+      "id": "mode-explainer",
+      "title": "How a K-pop run plays out",
+      "body": "One run is five songs, all from the K-pop pool. The rules are the site's usual ones; here is what they mean when the track is a K-pop release.",
+      "items": [
+        {
+          "title": "You hear 0.1 seconds",
+          "body": "The clip starts at a tenth of a second. If you cannot name it, unlock one more second at a time, up to 30 seconds in total. Every unlocked second lowers the song's value."
+        },
+        {
+          "title": "Scoring runs from 10,000 downward",
+          "body": "Each song starts worth 10,000. The value drops as the clip gets longer, and a wrong guess costs another 500. A five-song run totals 50,000."
+        },
+        {
+          "title": "Title or artist both count",
+          "body": "Type either the song title or the artist name. Spelling is matched against the pool, so close guesses on group names still register."
+        },
+        {
+          "title": "The card comes at the end",
+          "body": "A finished run renders a shareable score card with your total and each song's detail, saved or shared straight from the browser."
+        }
+      ]
     },
     {
-      "id": "kpop-tells",
-      "title": "K-pop tells at 0.1 seconds",
-      "body": "K-pop title tracks are built around the hook, so the clip can open straight onto the chorus: a vocal line landing on beat one with no build-up is itself a tell. Before that, listen for texture — a glassy synth stab, a whispered or chanted lead-in, a hard-cut 808, or a rap bar starting at the top. Stacked group unison points at the bigger acts; a single close, stylized voice points at a soloist; one clear English title word is worth more than any amount of polish. The [guide's K-pop section](/how-to-play/) drills these cues in full."
+      "id": "kpop-pool",
+      "title": "What is in the K-pop pool",
+      "body": "The mode filters the site's built-in pool of charting songs down to K-pop tracks, so every round stays inside the genre you came for. K-pop is also a built-in genre on other 0.1-second guessing sites such as [Songspot](https://songspot.net/) (read 2026-12-16), which lists it beside Pop, Hip-Hop and Rock. The difference here is that the pool, the scoring and the share card are all free and run without an account.",
+      "items": [
+        {
+          "title": "Charting releases, not deep cuts",
+          "body": "Tracks come from the charting-song pool the whole site plays from, so the rounds favor songs people actually know."
+        },
+        {
+          "title": "Group and solo tracks both appear",
+          "body": "Expect a mix of group singles and solo releases, which is what makes short intros hard: production styles inside the genre are close."
+        }
+      ]
     },
     {
-      "id": "from-here",
-      "title": "From here",
-      "body": "Chase a specific act on the [artists page](/artists/), take the mixed pool on the [home page](/), or read [pro strategy](/strategy/) for when to guess and when to unlock one more second."
+      "id": "daily-kpop",
+      "title": "The daily challenge is one song",
+      "body": "Alongside free runs, the site runs a daily challenge: one deterministic track per calendar date, one attempt per visitor per day, stored on your own device. Your [daily song guess](/daily/) keeps a streak going across modes, so a K-pop miss today does not end tomorrow's round."
+    },
+    {
+      "id": "practice",
+      "title": "Getting better at K-pop intros",
+      "body": "Short intros reward ears that have listened deliberately. Three habits that move the score.",
+      "steps": [
+        {
+          "title": "Play the run before reading any tips",
+          "body": "Your first score is the honest baseline. Write down which songs you missed and how many seconds you needed."
+        },
+        {
+          "title": "Learn the producers, not only the groups",
+          "body": "Many K-pop singles share writers and producers across groups, so a signature sound often names the song faster than the vocal tone does."
+        },
+        {
+          "title": "Study the openers of songs you love",
+          "body": "Replay the first seconds of tracks in your own playlist. Guess-the-intro skill is mostly a memory of how songs begin."
+        },
+        {
+          "title": "Move to harder artists once scoring plateaus",
+          "body": "The [artist pages](/artists/) list who dominates the main pool; practicing around fewer, harder artists raises what 0.1 seconds is worth to you."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready for a K-pop run",
+      "body": "The mode is loaded above. Five songs, free, no account."
     }
   ],
   "faq": [
     {
-      "question": "How do I guess a K-pop song in 0.1 seconds?",
-      "answer": "Listen for texture before melody: the glassy synth stab, chanted lead-in or hard-cut 808 that opens most title tracks, the stacked unison of a group vocal versus a soloist's single voice, and any English title word in the clip. K-pop intros front-load the hook, so a chorus arriving at 0.1 seconds is a K-pop tell in itself. The [guide's K-pop section](/how-to-play/) drills every cue."
+      "question": "Is the K-pop mode free?",
+      "answer": "Yes. K-pop runs cost nothing and need no account, the same as the rest of tenthsong.com. An optional one-time purchase removes ads site-wide, including future modes."
     },
     {
-      "question": "Is the K-pop lane free to play?",
-      "answer": "Yes — the lane is the same free game as the [home page](/), supported by ads. No account, no subscription, and no daily limit on runs; your runs stay on your device."
+      "question": "Can I play the K-pop mode on my phone?",
+      "answer": "Yes. The game runs in the mobile browser on iPhone and Android, with the press-to-play button sized for a thumb. Nothing installs and no download is needed."
     },
     {
-      "question": "What if the K-pop run feels too hard?",
-      "answer": "That is normal for a narrow pool. Unlock one more second (it costs 1,000 of the 10,000 points for that song) rather than guessing from era alone, and carry what the confirm step told you into the [drills](/how-to-play/) — they end back in a live run on this lane."
+      "question": "Does the K-pop pool overlap with the main game?",
+      "answer": "The K-pop mode filters the same built-in charting pool the main game uses. A song you learned in a main run can show up again here, which is exactly why mode practice raises your main score."
+    },
+    {
+      "question": "How many times can I play?",
+      "answer": "Free runs carry no stated cap. Only the daily challenge is limited, to one attempt per visitor per day, so every player gets the same track."
+    },
+    {
+      "question": "Can I share a K-pop run?",
+      "answer": "Yes. A finished run renders a score card with your total and per-song detail that you download or share from the browser, with no account."
     }
   ],
-  "closing": {
-    "title": "Start your K-pop run",
-    "line": "The next five songs are already queued from the K-pop subset — press play at the top of the page and lock in the 0.1-second call."
-  },
   "schema": {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Guess the Song in 0.1 Seconds - K-pop Edition",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Web",
-    "url": "https://site.example/play/kpop/",
-    "dateModified": "2026-12-29"
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Guess the Song: K-pop Mode",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "url": "https://tenthsong.com/play/kpop/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the K-pop mode free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. K-pop runs cost nothing and need no account, the same as the rest of tenthsong.com. An optional one-time purchase removes ads site-wide, including future modes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I play the K-pop mode on my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The game runs in the mobile browser on iPhone and Android, with the press-to-play button sized for a thumb. Nothing installs and no download is needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the K-pop pool overlap with the main game?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The K-pop mode filters the same built-in charting pool the main game uses. A song you learned in a main run can show up again here, which is exactly why mode practice raises your main score."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many times can I play?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free runs carry no stated cap. Only the daily challenge is limited, to one attempt per visitor per day, so every player gets the same track."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I share a K-pop run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A finished run renders a score card with your total and per-song detail that you download or share from the browser, with no account."
+            }
+          }
+        ]
+      }
+    ]
   }
 }

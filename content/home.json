@@ -1,161 +1,157 @@
 {
-  "title": "Guess the Song in 0.1 Seconds - Free Song Guessing Game",
-  "description": "Press play and guess the song from just 0.1 seconds of audio. Five charting hits a run, free, ad-supported, no sign-up.",
+  "title": "Guess the Song in 0.1 Seconds – Free Music Quiz | Tenthsong",
+  "description": "Hear 0.1 seconds of a real charting hit and name it. Five songs a run, up to 50,000 points, free in your browser with no sign-up.",
   "h1": "Guess the Song in 0.1 Seconds",
-  "hint": "Prefer one lane? Tap the K-pop or Rap chip on the [tool](#tool) — the whole run then draws only from that genre's live charting songs.",
-  "heroText": "Press play and guess the song from just 0.1 seconds of audio — a music quiz game where the clip starts shorter than a blink. Every run is five charting hits, played right in your browser. Free, supported by ads, no sign-up needed.",
+  "heroText": "You get one tenth of a second of a real charting hit. If you can name the song from that, you score full marks; if you can't, unlock more audio one second at a time and watch your score drop. Five songs per run, up to 50,000 points, and a score card you can download or share the moment the run ends. It runs right here in your browser: no account, no download, nothing to install. Want a different rhythm? The daily challenge gives you one song per day at [guess the song daily](/daily/).",
   "ctas": [
     {
-      "label": "Lock in your first guess",
-      "href": "/",
+      "label": "Play today's daily song",
+      "href": "/daily/",
       "primary": true
     }
   ],
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How a run works",
-      "body": "One run, five songs, no setup. Each song starts with its shortest possible clip — a song intro quiz where the sliver is cut from anywhere in the track, not just the opening. Clips stream from Apple's own 30-second previews, so a run starts in seconds on any device.",
+      "title": "How the run works",
+      "body": "Each run is five songs picked from the current chart pool. The clip always starts at the shortest length; everything after that is a trade between your confidence and your score.",
       "steps": [
         {
-          "title": "Press play",
-          "body": "The clip opens at 0.1 seconds of a real charting hit, pulled from its official preview."
+          "title": "Press play, hear 0.1 seconds",
+          "body": "The clip plays the first 0.1 seconds of the track. If the intro alone gives it away, type your guess right away."
         },
         {
-          "title": "Type your guess",
-          "body": "Name the title or the artist. A correct guess moves you straight to the next song."
+          "title": "Type the title or the artist",
+          "body": "A guess matches either the song title or the performer. A right answer moves you to the next song of the run."
         },
         {
-          "title": "Unlock more audio",
-          "body": "Not sure yet? Drag the slider or press +1s to unlock the clip a second at a time — it grows up to 30 seconds."
+          "title": "Unlock more if you need it",
+          "body": "Wrong or skipped guesses cost 500 points and unlock one more second of audio, up to a maximum of 30 seconds."
         },
         {
-          "title": "Finish the run",
-          "body": "Five songs, from charting pop, rap and K-pop. Start another run whenever you like."
+          "title": "Bank your score and share",
+          "body": "Each song starts at 10,000 points, so a perfect five-song run totals 50,000. At the end you get a score card with the run type and every song on it, ready to download or share."
         }
       ]
     },
     {
-      "id": "scoring",
-      "title": "Scoring",
-      "body": "Scoring is simple: the less you hear before a correct guess, the better the brag.\n\nNot sure what to listen for in a 0.1-second clip? The [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide walks through four cues and two drills.\n\nAnd because every run draws from charting hits — the songs the [Billboard Hot 100](https://www.billboard.com/charts/hot-100/) tracks week to week — the game only asks you to guess the song in 0.1 seconds when the song is one people are actually streaming.",
+      "id": "modes",
+      "title": "Pick a lane",
+      "body": "The default run mixes today's chart hits. If you only listen to one corner of music, start where your ears are strongest.",
       "items": [
         {
-          "title": "Wrong guess",
-          "body": "A wrong guess never ends your run. Unlock a longer clip and try again on the same song."
+          "title": "K-pop run",
+          "body": "A pool of K-pop titles for the [guess the song kpop mode](/play/kpop/), from the groups that open every reel to the newer releases."
         },
         {
-          "title": "Your record",
-          "body": "Your run history stays on this device for 7 days — no account needed."
+          "title": "Rap run",
+          "body": "Rap and hip-hop cuts only, in the [guess the song rap mode](/play/rap/), where voices and beats carry the intro."
         },
         {
-          "title": "Beat your friends",
-          "body": "Finish a run, then compare scores in the group chat. Lower clip counts win the argument."
+          "title": "Artist pages",
+          "body": "Narrow the game to one performer on the [artist pages](/artists/), the fastest way to learn one catalogue inside out."
         }
       ]
     },
     {
-      "id": "genre-runs",
-      "title": "Genre runs: K-pop and Rap",
-      "body": "Every lane is fed straight from Apple's public iTunes chart feed: the game takes that lane's top 100 charting songs, removes duplicates and deals the run from what is left. If you searched guess the song in 0.1 seconds kpop, [this is the run you were after](/play/kpop/); Rap fans get the identical deal on [their lane](/play/rap/).",
-      "items": [
-        {
-          "title": "What stays the same",
-          "body": "10,000 points for a 0.1-second guess, wrong guesses never end the run, and no account is needed."
-        },
-        {
-          "title": "When one act keeps coming up",
-          "body": "If a lane keeps handing you an artist you know cold, pin the pool to a single catalog with an [artist run](/artists/)."
-        }
-      ]
+      "id": "closing",
+      "title": "Your first run is one click away",
+      "body": "The game sits at the top of this page, and [the tips page](/strategy/) is there if you want to sharpen your ear before you start. [Play the daily challenge](/daily/) and come back tomorrow for the next song."
     },
     {
-      "id": "play-now",
-      "title": "Ready when you are",
-      "body": "No account, no waiting — ads keep the game free. Make it your daily run; your first one starts now. Every 10,000 starts the same way: guess the song in 0.1 seconds, on a song you have heard a hundred times without ever really listening."
+      "id": "faq",
+      "title": "Questions players ask",
+      "body": "Answers to the things players ask before their first run, from cost to where the clips come from, follow below."
     }
   ],
   "faq": [
     {
-      "question": "Where does the music come from?",
-      "answer": "Every clip is the official 30-second preview of a real charting song, fetched from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) and played in your browser. Nothing you do here is uploaded anywhere."
+      "question": "Is the game really free?",
+      "answer": "Yes. Every run on this site is free, with no run cap: no account, no email, no download. The clips come from Apple's iTunes Search API, so a round costs you nothing but a few seconds of listening. If you want a quieter screen, a one-time Ad-Free purchase removes ads on every page, including future modes."
     },
     {
-      "question": "Is it really free?",
-      "answer": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription, nothing to buy, and no ad-free tier: ads are how the game pays for itself."
+      "question": "What if 0.1 seconds is not enough for me?",
+      "answer": "That is the normal way to play. Every wrong guess adds one more second of audio, up to 30 seconds, and takes 500 points off that song. Most players crack a song somewhere between the first blip and the chorus; the skill is reading as much as you can from the shortest clip you dare."
     },
     {
-      "question": "Can I play a rap-only run?",
-      "answer": "Yes. The Hip-Hop and K-pop chips each start a dedicated run drawn only from that pool, and the mix run blends charting pop, rap and K-pop together. So if you searched guess the song kpop or guess the song rap, those chips at the top of the tool are the shortcut you were after."
+      "question": "Can I share my result?",
+      "answer": "Yes. When a run ends, the site builds a score card with your total, the run type and each song from the round. You can download it or share it straight from your browser, and no account is needed to do either. The daily challenge gives you its own one-song card to post."
     },
     {
-      "question": "Can I switch genre mid-run?",
-      "answer": "No. A run is locked to the pool it started from — finish the run, then tap the other chip above the [tool](#tool) to start a fresh one from that lane. Your scores from each lane stay on the same scoreboard."
+      "question": "Where do the songs come from?",
+      "answer": "Every clip is a real charting song, pulled from the previews Apple makes available through its iTunes Search API. The pool leans on current pop, rap and K-pop charts, which is why the [guess the song game](/how-to-play/) plays like the clips you have seen on short video."
     },
     {
-      "question": "What happens to my scores?",
-      "answer": "Your run history is kept on this device for 7 days, then deleted. Our [privacy policy](/privacy/) explains the whole picture."
+      "question": "Does anything I do get uploaded?",
+      "answer": "Your guesses, scores and daily attempts are handled on your own device and are not sent to a server. The [privacy policy](/privacy/) lists the few cases where something leaves your browser, such as a contact form message."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "dateModified": "2026-12-26",
     "@graph": [
       {
-        "@type": "WebApplication",
+        "@type": "WebSite",
+        "name": "Guess the Song in 0 1 Seconds",
+        "url": "https://tenthsong.com/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Guess the Song in 0 1 Seconds",
+        "url": "https://tenthsong.com/"
+      },
+      {
+        "@type": "SoftwareApplication",
         "name": "Guess the Song in 0 1 Seconds",
         "applicationCategory": "GameApplication",
         "operatingSystem": "Any",
-        "offers": [
-          {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-          }
-        ],
-        "description": "A music quiz game: guess the song from 0.1 seconds of a charting hit, unlock up to 30 seconds if you need more. Free, supported by ads, no sign-up."
+        "url": "https://tenthsong.com/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
       },
       {
         "@type": "FAQPage",
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Where does the music come from?",
+            "name": "Is the game really free?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every clip is the official 30-second preview of a real charting song, fetched from Apple's public iTunes Search API and played in your browser. Nothing you do here is uploaded anywhere."
+              "text": "Yes. Every run on this site is free, with no run cap: no account, no email, no download. The clips come from Apple's iTunes Search API."
             }
           },
           {
             "@type": "Question",
-            "name": "Is it really free?",
+            "name": "What if 0.1 seconds is not enough for me?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The full game is free, needs no sign-up and has no daily limit — ads keep it free, so there is no subscription and nothing to buy."
+              "text": "Every wrong guess adds one more second of audio, up to 30 seconds, and takes 500 points off that song."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I play a rap-only run?",
+            "name": "Can I share my result?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The Hip-Hop and K-pop chips start a dedicated run drawing only from that pool, and the mix run blends charting pop, rap and K-pop together."
+              "text": "When a run ends the site builds a score card with your total, the run type and each song, ready to download or share from the browser with no account."
             }
           },
           {
             "@type": "Question",
-            "name": "What happens to my scores?",
+            "name": "Where do the songs come from?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Your run history is kept on this device for 7 days, then deleted."
+              "text": "Every clip is a real charting song, pulled from the previews Apple makes available through its iTunes Search API."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I switch genre mid-run?",
+            "name": "Does anything I do get uploaded?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. A run is locked to the pool it started from — finish the run, then tap the other chip above the tool to start a fresh run from that lane. Your scores from each lane stay on the same scoreboard."
+              "text": "Your guesses, scores and daily attempts are handled on your own device. The privacy policy lists the few cases where something leaves your browser."
             }
           }
         ]

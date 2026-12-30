@@ -1,53 +1,206 @@
 {
-  "title": "Guess the Song in 0.1 Seconds Rap - Rap Edition",
-  "description": "Start a 0.1-second guessing run drawn only from the rap and hip-hop chart subset. Five songs, 10,000 points a hit, free in your browser and supported by ads.",
-  "h1": "Rap Edition",
-  "heroText": "The run below has already started from the rap subset — no lane picker, no setup. The rules are the mix's rules: five songs a run, 10,000 points for a 0.1-second call, and an extra second costs 1,000 of that song's points.",
-  "hint": "The clip has loaded from the rap subset — commit at 0.1 seconds.",
-  "ctas": [],
+  "title": "Guess the Song Rap – Free Hip-Hop Intro Quiz | Tenthsong",
+  "description": "Guess rap songs from 0.1-second intros. Real Hip-Hop charting tracks, one attempt at a time, a score card to share at the end. Free, no sign-up.",
+  "h1": "Guess the Song: Rap Mode",
+  "heroText": "Rap rounds on tenthsong.com pull from the Hip-Hop side of the built-in charting pool: 1,424 tracks, from Drake and Eminem to Kendrick Lamar. You hear 0.1 seconds first and buy back time one second at a time only when you need it. It is the same [free music quiz](/) engine as the main game, set to rap and hip-hop tracks, and [share your result](/daily/) as a card when you finish — free, in your browser, no sign-up.",
+  "ctas": [
+    {
+      "label": "Start the rap run",
+      "href": "/play/rap/",
+      "primary": true
+    },
+    {
+      "label": "Read the full rules",
+      "href": "/how-to-play/",
+      "primary": false
+    }
+  ],
   "sections": [
     {
-      "id": "what-this-lane-is",
-      "title": "What the rap lane changes",
-      "body": "Only the deck changes, not the rules. Every draw comes from the same chart pool the [home page](/) uses, filtered to the rap and hip-hop titles in it, so the five songs of a run are all rap cuts from today's charts. Instant checks, the unlock ladder and wrong-guesses-never-end-the-run all carry over unchanged. If the mixed pool suits the moment better, the [home tool](/) starts one; for how scoring rewards an early call, the [how-to-play guide](/how-to-play/) works a real chart hit second by second."
+      "id": "mode-explainer",
+      "title": "Rap rounds, beat by beat",
+      "body": "A run is five rap songs. What changes in this genre is not the rules but what your ears reach for: where the beat drops, who produced it, which flow opens the track.",
+      "items": [
+        {
+          "title": "0.1 seconds is often the producer's signature",
+          "body": "Hip-Hop releases tend to open with a beat or sample rather than a vocal, so a tagged producer sound can name the track faster than a lyric would."
+        },
+        {
+          "title": "Scoring rewards stopping early",
+          "body": "Each song starts at 10,000 and falls as the clip grows toward 30 seconds; a wrong guess costs 500 more. Locking the answer on the beat alone is where big scores come from."
+        },
+        {
+          "title": "Type the artist or the title",
+          "body": "Either counts. Guessing the featured artist first is a common miss, so check the main name before you submit."
+        },
+        {
+          "title": "Your run ends on a share card",
+          "body": "The card shows your total and each song's reveal, downloadable and shareable from the browser without an account."
+        }
+      ]
     },
     {
-      "id": "rap-tells",
-      "title": "Rap tells at 0.1 seconds",
-      "body": "Rap production carries its signature in the low end: a long, saturated 808 boom, hi-hat rolls with a crisp ticking attack, or a sampled break that already rings before the verse lands. Voice is the second tell — a gravelly, laid-back delivery, a melodic rap cadence, or an ad-lib stab riding the hook. And producers leave fingerprints too: the same 808 patch or tag-style vocal chop shows up across one circle of tracks, so a familiar texture with no name attached still narrows the field. The [guide's cue drills](/how-to-play/) train each of these on its own."
+      "id": "rap-pool",
+      "title": "Who is in the rap pool",
+      "body": "The Hip-Hop side of the pool holds 1,424 tracks. The artists below carry the largest shares, which tells you where most rounds are won and lost.",
+      "items": [
+        {
+          "title": "Genre siblings sit in the same pool",
+          "body": "The main pool also lists Hip-Hop as a genre alongside Alternative, Rock and R&B, so some rap rounds overlap with the [main game](/) and its other modes."
+        },
+        {
+          "title": "Rap is a standard genre filter elsewhere too",
+          "body": "[Songspot](https://songspot.net/) (read 2026-12-16) lists Hip-Hop among its genre choices. Here the filter comes with the site's own scoring and free share cards."
+        }
+      ],
+      "table": {
+        "caption": "Artists with the most tracks in the Hip-Hop pool",
+        "columns": [
+          "Artist",
+          "Tracks in pool"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Drake",
+              "107"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-drake",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Kanye West",
+              "58"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-kanye-west",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Travis Scott",
+              "47"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-travis-scott",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Juice WRLD",
+              "46"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-juice-wrld",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Post Malone",
+              "44"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-post-malone",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Eminem",
+              "40"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-eminem",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Kendrick Lamar",
+              "37"
+            ],
+            "status": "working",
+            "recordKey": "rap-pool-kendrick-lamar",
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
     },
     {
-      "id": "from-here",
-      "title": "From here",
-      "body": "Chase a specific act on the [artists page](/artists/), take the mixed pool on the [home page](/), or read [pro strategy](/strategy/) for when to guess and when to unlock one more second."
+      "id": "daily-rap",
+      "title": "One rap track per day",
+      "body": "The daily challenge picks one deterministic track per calendar date from the built-in pool and allows a single attempt per visitor per day, kept in local storage on your device. Play the [song of the day](/daily/) to keep a streak; the rap run above stays free with no stated cap whenever you want more."
+    },
+    {
+      "id": "practice",
+      "title": "Getting sharper at rap intros",
+      "body": "Rap guessing is a memory of beats and openers, and it trains fast.",
+      "steps": [
+        {
+          "title": "Run the mode first, study second",
+          "body": "Take a five-song run before reading anything. Note which producers fooled you and how many seconds you had to unlock."
+        },
+        {
+          "title": "Learn eras, not just artists",
+          "body": "Pool tracks span years of charting hip-hop, and era tells: the opening sound of a 2010s mixtape single differs from a 2020s streaming hit."
+        },
+        {
+          "title": "Drill the heavy hitters",
+          "body": "Seven artists hold the largest share of the pool, so knowing their catalogs cold covers most rounds. The [artist pages](/artists/) break the pool down further."
+        },
+        {
+          "title": "Read one strategy page, then re-test",
+          "body": "The [strategy guide](/strategy/) collects scoring tactics for every mode. Apply one at a time and watch which move your total."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Take a rap run now",
+      "body": "Five tracks, free, straight in the browser."
     }
   ],
   "faq": [
     {
-      "question": "How do I guess a rap song in 0.1 seconds?",
-      "answer": "Commit on the low end first: the long saturated 808 boom and the crisp hat-roll attack separate rap from almost everything else on the charts at 0.1 seconds. Then read the voice — a laid-back gravelly delivery, a melodic cadence or an ad-lib stab — and any producer fingerprint in the texture. The [guide's cue section](/how-to-play/) shows what each one sounds like."
+      "question": "How many rap tracks are in the pool?",
+      "answer": "The Hip-Hop side holds 1,424 tracks. Drake leads with 107, followed by Kanye West with 58 and Travis Scott with 47, so most rounds come from a catalog you can genuinely learn."
     },
     {
-      "question": "Is the rap lane free to play?",
-      "answer": "Yes — the lane is the same free game as the [home page](/), supported by ads. No account, no subscription, and no daily limit on runs; your runs stay on your device."
+      "question": "Are rap runs free and do they have a cap?",
+      "answer": "Yes. Rap runs are free, need no account, and carry no stated cap. Only the daily challenge caps you at one attempt per day."
     },
     {
-      "question": "What if the rap run feels too hard?",
-      "answer": "Narrow pools always play harder than the mix. Unlock one more second (it costs 1,000 of the 10,000 points for that song) rather than guessing blind, and take what the confirm step told you back to the [drills](/how-to-play/) before your next run on this lane."
+      "question": "Do featured artists count as correct guesses?",
+      "answer": "Guesses are matched by title or artist against the selected track. On collaborations, type the main artist's name first; the featured name alone may not register."
+    },
+    {
+      "question": "What do I do with the score card?",
+      "answer": "A finished run renders a card with your total and per-song detail. Download it or share it directly from the browser — no account and no upload involved."
+    },
+    {
+      "question": "How is this different from the main game?",
+      "answer": "The engine, the scoring and the 0.1-second start are the same. Rap mode fixes the pool to Hip-Hop tracks so every round is in the genre you chose."
     }
   ],
-  "closing": {
-    "title": "Start your rap run",
-    "line": "The next five songs are already queued from the rap subset — press play at the top of the page and lock in the 0.1-second call."
-  },
   "schema": {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Guess the Song in 0.1 Seconds - Rap Edition",
+    "name": "Guess the Song: Rap Mode",
     "applicationCategory": "GameApplication",
     "operatingSystem": "Web",
-    "url": "https://site.example/play/rap/",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "dateModified": "2026-12-29"
+    "url": "https://tenthsong.com/play/rap/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
   }
 }

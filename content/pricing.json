@@ -1,0 +1,141 @@
+{
+  "title": "Pricing – Free Music Quiz, Ad-Free for $6.99 | Tenthsong",
+  "description": "Play the full song intro guessing game free, with ads. One $6.99 purchase removes ads on every page of tenthsong.com forever, including future modes.",
+  "h1": "Pricing",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Play free now",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "who-plans-are-for",
+      "title": "Two ways to play",
+      "body": "Tenthsong is a free music quiz game: hear a song intro, name the track, score up to 50,000 across a five-song run. The game itself costs nothing and stays free. Ads keep it that way. If you would rather play without them, one plan removes them for good. New here? See [how to play](/how-to-play/), or try the [rap mode](/play/rap/) first — it costs nothing."
+    },
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0 · ads on every page. The complete game: the 0.1-second start, daily challenge, K-pop and rap modes, artist pages and the full scoring run. Nothing is locked."
+        },
+        {
+          "title": "Ad-Free",
+          "body": "$6.99 · one-time purchase. No ads on any page of tenthsong.com forever, including future modes. Buy once, play forever."
+        }
+      ],
+      "table": {
+        "caption": "What separates the plans",
+        "columns": [
+          "Free",
+          "Ad-Free"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Price",
+              "$0"
+            ],
+            "status": "working",
+            "recordKey": "price-row",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Billing",
+              "Nothing to pay"
+            ],
+            "status": "working",
+            "recordKey": "billing-row",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Ads",
+              "Ads on every page"
+            ],
+            "status": "working",
+            "recordKey": "ads-row",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Game modes",
+              "Daily challenge, K-pop, rap, artist runs — all included"
+            ],
+            "status": "working",
+            "recordKey": "modes-row",
+            "observedAt": "2026-12-30"
+          },
+          {
+            "cells": [
+              "Account needed",
+              "No"
+            ],
+            "status": "working",
+            "recordKey": "account-row",
+            "observedAt": "2026-12-30"
+          }
+        ],
+        "lastCheckedAt": "2026-12-30"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "What happens right after I pay the $6.99?",
+      "answer": "Ads disappear from every page of the site immediately, on the browser where you bought it. Nothing else changes: the game, the daily challenge and every mode already worked, and they stay exactly the same."
+    },
+    {
+      "question": "Is this a subscription?",
+      "answer": "No. $6.99 is charged once. There is no monthly fee, no renewal, and no charge you have to cancel. If you ever see a second charge, that is a mistake — write to us through the contact form and we will fix it."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "Yes, within 14 days of purchase, if ads are still showing after your purchase or the buy did not work as described. The details are on the refund policy page, and requests go through the contact form."
+    },
+    {
+      "question": "Does buying remove ads from the rap and K-pop modes too?",
+      "answer": "Yes. The purchase covers the whole site: every page, every mode, and the modes added in the future. There is no per-mode upsell."
+    },
+    {
+      "question": "Do I need an account to buy?",
+      "answer": "No. There is no sign-up on this site at all. Checkout opens in a new window, you pay, and you come back to a page with no ads."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Guess the Song in 0 1 Seconds",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web browser",
+        "url": "https://tenthsong.com/",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Ad-Free",
+            "price": "6.99",
+            "priceCurrency": "USD",
+            "priceValidUntil": "2027-12-31",
+            "url": "https://tenthsong.com/pricing/"
+          },
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD",
+            "url": "https://tenthsong.com/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,117 +1,888 @@
 {
-  "title": "Guess the Song by Artist - Artist Runs | Guess the Song in 0 1 Seconds",
-  "description": "Pick an artist and start a 0.1-second guessing run drawn only from their catalog. Five songs a run, 10,000-point scoring, wrong guesses never end the run.",
+  "title": "Guess the Song by Artist – Song Pools & Modes | Tenthsong",
+  "description": "Browse the artist pool behind Guess the Song in 0.1 Seconds: how many songs each artist, genre and difficulty level holds, then play that pool for free in your browser.",
   "h1": "Guess the Song by Artist",
-  "hint": "The cards below start preset runs; for any artist beyond the grid, the [artist search on the main game](/) opens the same 0.1-second run.",
-  "heroText": "Pick an artist from the grid below and you get a dedicated 0.1-second run drawn only from their catalog. Same engine, same scoring as the main game — just their songs.",
-  "ctas": [
-    {
-      "label": "Play the main game",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "heroText": "",
+  "ctas": [],
   "sections": [
     {
-      "id": "how-scoring-works",
-      "title": "How an artist run scores",
-      "body": "Artist runs run on the same engine as the game you know. Every clip starts at 0.1 seconds and your score for the song starts at 10,000, falling each time you unlock more audio. The less you hear, the more points you keep. The song pools come from the same live charts the [Billboard Artist 100](https://www.billboard.com/charts/artist-100/) tracks, so a guess the song by artist run is always built from songs people are actually playing — never from a frozen list someone typed in once. A whole second of audio costs 1,000 points, a wrong guess costs 500 and never ends your run."
-    },
-    {
-      "id": "run-shape",
-      "title": "The shape of a run",
-      "body": "Five songs a run.\n\nIf a clip has you stuck, drag the slider or press +1s to unlock the clip one second at a time — at a cost to your score, never to your streak.\n\nA wrong guess never ends your run; you keep guessing until you land it.\n\nBecause each artist's pool is only as deep as their catalog, a five-song run from one act plays differently from the mix:\n\nWhen you know the discography, you can guess the song by artist on reputation alone, and the 0.1-second clip becomes a confirmation rather than a question."
-    },
-    {
-      "id": "artist-directory",
-      "title": "Pick your artist",
-      "body": "Each card below names one artist and is one control: tap it and a run preset for their catalog loads straight into the game. The grid is built from the live catalog — artists and their previews come from Apple's public [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTuneSearchAPI/Searching.html) — so what you see here is what you can play. If a clip ever fails to load, the run tells you honestly instead of faking a song."
-    },
-    {
-      "id": "artist-worked-example",
-      "title": "An artist run, worked example",
-      "body": "Here is the whole flow on a real card — tap BTS on the grid.\n\nSwap BTS for Taylor Swift, Drake or any other card and the identical flow runs on that catalog: that is a guess the song by artist run end to end.",
-      "items": [
-        {
-          "title": "The pool",
-          "body": "The game asks Apple's iTunes Search for BTS songs, keeps only the tracks that are actually by BTS, removes duplicates, shuffles what is left and deals five."
-        },
-        {
-          "title": "The first clip",
-          "body": "It opens at 0.1 seconds — cut from anywhere in the track, not just the intro."
-        },
-        {
-          "title": "While you play",
-          "body": "Guess right and the next song loads; guess wrong and 500 points go, but the run stays open."
-        }
-      ]
-    },
-    {
-      "id": "artist-not-on-grid",
-      "title": "Any artist not on the grid",
-      "body": "The grid is only the 24 charting shortcuts — a fast path, not a wall. A brand-new release, a deep-cut favourite, an act the chart has not caught yet: none of them waits for a card, because an artist run is built from the live catalog the moment you start it. That is what keeps a guess the song by artist run honest — you get that act's songs, not a mix lookalike dressed up as one."
-    },
-    {
-      "id": "artist-vs-mix",
-      "title": "Artist run vs the chart mix",
+      "id": "browse",
+      "title": "Browse the artist pool",
+      "body": "Every round draws from one built-in pool of charting tracks, and the table below shows who is in it. Pick an artist you know cold and you can name their songs from a 0.1-second clip; pick a genre you barely listen to and the same game turns hard. The site's [K-pop mode](/play/kpop/) and [rap mode](/play/rap/) are pre-filtered cuts of this pool, and the [daily challenge](/daily/) draws one deterministic track from it every calendar day.",
       "table": {
-        "caption": "Where each run's songs come from",
+        "caption": "Artists, genres and difficulty levels in the song pool (source: playdaily.org/songless, observed 2026-12-30)",
         "columns": [
-          "Run",
-          "Song pool",
-          "How you start it"
+          "Artist / pool",
+          "Songs in pool",
+          "Rows",
+          "Tier"
         ],
         "rows": [
           {
             "cells": [
-              "Artist run (card)",
-              "One artist's catalog, from Apple's iTunes Search, filtered to that artist",
-              "A card in the grid above"
-            ]
+              "Taylor Swift",
+              "143",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-taylor-swift",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
           },
           {
             "cells": [
-              "Artist run (search)",
-              "The same, for any artist on Apple Music",
-              "The artist search on the main game"
-            ]
+              "Drake",
+              "107",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-drake",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
           },
           {
             "cells": [
-              "Chart mix",
-              "The overall top-200 charting list, all genres",
-              "Pressing play on the main game with no preset"
-            ]
+              "The Weeknd",
+              "62",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-the-weeknd",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Kanye West",
+              "58",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-kanye-west",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Ariana Grande",
+              "57",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-ariana-grande",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Billie Eilish",
+              "54",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-billie-eilish",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Ed Sheeran",
+              "51",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-ed-sheeran",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Travis Scott",
+              "47",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-travis-scott",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Juice WRLD",
+              "46",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-juice-wrld",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Post Malone",
+              "44",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-post-malone",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Justin Bieber",
+              "42",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-justin-bieber",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Rihanna",
+              "41",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-rihanna",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Eminem",
+              "40",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-eminem",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Lana Del Rey",
+              "39",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-lana-del-rey",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "David Guetta",
+              "38",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-david-guetta",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Kendrick Lamar",
+              "37",
+              "Artist",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "artist-kendrick-lamar",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Hip-Hop",
+              "1,424",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-hip-hop",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Alternative",
+              "967",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-alternative",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Rock",
+              "703",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-rock",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Dance",
+              "544",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-dance",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "R&B",
+              "460",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-r-b",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Country",
+              "324",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-country",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Other",
+              "314",
+              "Genre",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "genre-other",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Medium: 700M+ streams",
+              "817",
+              "Difficulty",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "diff-medium",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Hard: 500M+ streams",
+              "1,031",
+              "Difficulty",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "diff-hard",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Expert: 350M+ streams",
+              "1,609",
+              "Difficulty",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "diff-expert",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
+          },
+          {
+            "cells": [
+              "Brutal: 250M+ streams",
+              "2,015",
+              "Difficulty",
+              "—"
+            ],
+            "status": "working",
+            "recordKey": "diff-brutal",
+            "evidenceRefs": [
+              "ev_012"
+            ],
+            "observedAt": "2026-12-30",
+            "sourceUrl": "https://playdaily.org/songless"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-30"
       }
     },
     {
-      "id": "from-here",
-      "title": "From here",
-      "body": "Head back to the [main game](/) to play, or browse the genre runs from there. New to guessing from a sliver of audio? Start with the [How to Guess a Song in 0.1 Seconds](/how-to-play/) guide. The game is free and supported by ads, so every artist run loads with no account and nothing to buy. Score chasing on one artist is also the best ear training there is: five runs from the same catalog and you start hearing production choices you never consciously noticed before."
+      "id": "how-pools-work",
+      "title": "How the pools change the game",
+      "body": "The same clip plays for half a second, so what separates an easy round from a brutal one is how well you know the pool, not the tool. A round restricted to one artist rewards fans; a round that only cuts songs above 700 million streams rewards people who follow chart hits. When you are ready, the [full game](/) starts every run at the standard mixed pool.",
+      "items": [
+        {
+          "title": "Artist rounds reward recognition speed",
+          "body": "If you can name 40 Taylor Swift songs, an artist round is a race against the clock on your own knowledge, not a lucky guess."
+        },
+        {
+          "title": "Genre rounds widen the field",
+          "body": "The Hip-Hop pool holds 1,424 songs and the Rock pool 703, so genre rounds test breadth across decades of hits."
+        },
+        {
+          "title": "Difficulty is a stream count",
+          "body": "A Brutal round can draw any song above 250 million streams — 2,015 of them — so the pool includes hits you may have heard once in a store."
+        }
+      ]
+    },
+    {
+      "id": "choosing",
+      "title": "Choosing where to start",
+      "body": "Start with the standard mixed pool in the [main game](/) once, then narrow. K-pop fans should try the [K-pop mode](/play/kpop/); rap fans the [rap mode](/play/rap/). The [how-to-play guide](/how-to-play/) walks through scoring and the 0.1-second reveal step by step, and [tips and strategy](/strategy/) covers what to do when you only hear a vowel. This page is a directory: it does not run a game itself, it points you at the right pool.",
+      "items": [
+        {
+          "title": "If you want one song a day",
+          "body": "Play the [daily challenge](/daily/) instead of a free run: one deterministic track per calendar date, one attempt, a shareable result card."
+        },
+        {
+          "title": "If you want a score to beat",
+          "body": "A free 5-song run totals 50,000 points at most, so an artist round you know well is the fastest way to a high total."
+        }
+      ]
+    },
+    {
+      "id": "artists-directory",
+      "title": "Artists",
+      "body": "",
+      "table": {
+        "columns": [
+          "Name",
+          "songs-in-pool",
+          "1-901",
+          "1-165"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Taylor Swift",
+              "143",
+              "",
+              ""
+            ],
+            "recordKey": "rec_taylor-swift",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Drake",
+              "107",
+              "",
+              ""
+            ],
+            "recordKey": "rec_drake",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "The Weeknd",
+              "62",
+              "",
+              ""
+            ],
+            "recordKey": "rec_the-weeknd",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Kanye West",
+              "58",
+              "",
+              ""
+            ],
+            "recordKey": "rec_kanye-west",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Ariana Grande",
+              "57",
+              "",
+              ""
+            ],
+            "recordKey": "rec_ariana-grande",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Billie Eilish",
+              "54",
+              "",
+              ""
+            ],
+            "recordKey": "rec_billie-eilish",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Ed Sheeran",
+              "51",
+              "",
+              ""
+            ],
+            "recordKey": "rec_ed-sheeran",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Travis Scott",
+              "47",
+              "",
+              ""
+            ],
+            "recordKey": "rec_travis-scott",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Juice WRLD",
+              "46",
+              "",
+              ""
+            ],
+            "recordKey": "rec_juice-wrld",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Post Malone",
+              "44",
+              "",
+              ""
+            ],
+            "recordKey": "rec_post-malone",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Justin Bieber",
+              "42",
+              "",
+              ""
+            ],
+            "recordKey": "rec_justin-bieber",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Rihanna",
+              "41",
+              "",
+              ""
+            ],
+            "recordKey": "rec_rihanna",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Eminem",
+              "40",
+              "",
+              ""
+            ],
+            "recordKey": "rec_eminem",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Lana Del Rey",
+              "39",
+              "",
+              ""
+            ],
+            "recordKey": "rec_lana-del-rey",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "David Guetta",
+              "38",
+              "",
+              ""
+            ],
+            "recordKey": "rec_david-guetta",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Kendrick Lamar",
+              "37",
+              "",
+              ""
+            ],
+            "recordKey": "rec_kendrick-lamar",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Hip-Hop",
+              "",
+              "1,424",
+              ""
+            ],
+            "recordKey": "rec_hip-hop",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Alternative",
+              "",
+              "967",
+              ""
+            ],
+            "recordKey": "rec_alternative",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Rock",
+              "",
+              "703",
+              ""
+            ],
+            "recordKey": "rec_rock",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Dance",
+              "",
+              "544",
+              ""
+            ],
+            "recordKey": "rec_dance",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "R&B",
+              "",
+              "460",
+              ""
+            ],
+            "recordKey": "rec_r-b",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Country",
+              "",
+              "324",
+              ""
+            ],
+            "recordKey": "rec_country",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Other",
+              "",
+              "314",
+              ""
+            ],
+            "recordKey": "rec_other",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Medium 700M+ streams",
+              "",
+              "",
+              "817"
+            ],
+            "recordKey": "rec_medium-700m-streams",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Hard 500M+ streams",
+              "",
+              "",
+              "1,031"
+            ],
+            "recordKey": "rec_hard-500m-streams",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Expert 350M+ streams",
+              "",
+              "",
+              "1,609"
+            ],
+            "recordKey": "rec_expert-350m-streams",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          },
+          {
+            "cells": [
+              "Brutal 250M+ streams",
+              "",
+              "",
+              "2,015"
+            ],
+            "recordKey": "rec_brutal-250m-streams",
+            "evidenceRefs": [
+              "ev_015"
+            ],
+            "sourceUrl": "https://playdaily.org/songless",
+            "observedAt": "2026-12-25T08:19:45.160Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-25T08:19:45.160Z"
+      }
     }
   ],
   "faq": [
     {
-      "question": "Why isn't a particular artist in the grid?",
-      "answer": "The directory only lists artists currently in the live catalog. When an artist's track pool is added, their card appears here. In the meantime, the [artist search on the main game](/) opens the same dedicated 0.1-second run for any artist on Apple Music."
+      "question": "Can I play a round with only one artist's songs?",
+      "answer": "The ready-made narrow pools right now are the [K-pop](/play/kpop/) and [rap](/play/rap/) modes, and the main game draws from the full mixed pool. This page lists the pool sizes so you can see what each cut holds: 143 Taylor Swift tracks, 40 Eminem tracks, 324 Country tracks."
     },
     {
-      "question": "Can I play a run from just one artist, like BTS or Taylor Swift?",
-      "answer": "Yes — that is exactly what the grid is for. Tap a card and every clip in your run comes from that artist's catalog, so you can guess the song by BTS, guess the song by Taylor Swift, or whichever act's card you picked, without anything from the wider mix sneaking in."
+      "question": "Where does the artist list come from?",
+      "answer": "The pool was compiled from playdaily.org/songless on 30 December 2026 and the counts above are that build's numbers. The site refreshes its data as charting songs change, so an artist's count can move up between visits."
     },
     {
-      "question": "Is an artist run a different game from the main one?",
-      "answer": "No. It is the same guess the song game with the song pool narrowed: same engine, same scoring, same unlock-a-second mechanic. Only the source of the clips changes."
-    },
-    {
-      "question": "How current is the artist grid?",
-      "answer": "It is rebuilt from the live charts, so a card can appear or drop as songs move up and down. The date under the intro is the page's last update; if an artist you want is missing, the mix run on the [main game](/) still draws their charting songs."
+      "question": "Do harder pools give more points?",
+      "answer": "No. Scoring is the same everywhere: each song starts at 10,000 points and drops as the clip unlocks, with 500 off for every wrong guess. A harder pool does not raise the ceiling of 50,000 for a 5-song run — it just makes the same ceiling harder to reach."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "dateModified": "2026-12-26"
+    "@type": "Article",
+    "headline": "Guess the Song by Artist",
+    "author": {
+      "@type": "Organization",
+      "name": "Guess the Song in 0 1 Seconds"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Guess the Song in 0 1 Seconds"
+    },
+    "url": "https://tenthsong.com/artists/",
+    "mainEntityOfPage": "https://tenthsong.com/artists/"
   }
 }
