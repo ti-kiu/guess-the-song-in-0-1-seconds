@@ -191,6 +191,56 @@ export async function drawRun(pool: PoolId, count = RUN_LENGTH, signal?: AbortSi
   return pool2.slice(0, count);
 }
 
+/** FNV-1a over a string, as an unsigned 32-bit seed: the daily's deterministic pick. */
+export function hashString(text: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+/** Today's UTC date ("2027-01-05"): the daily draws by this key, so everyone
+ * playing the same day hears the same song, and the song turns over at
+ * 00:00 UTC. */
+export function dailyDateKey(now = new Date()): string {
+  return now.toISOString().slice(0, 10);
+}
+
+/** The daily challenge's one song: the chart pool sorted into a stable order,
+ * then the UTC date's hash picks the index — no randomness in the draw, so
+ * the same date on the same chart always lands on the same entry. */
+export async function drawDaily(signal?: AbortSignal): Promise<PoolEntry> {
+  const url = POOL_RSS.mix;
+  let data: { feed?: { entry?: RSSEntry | RSSEntry[] } };
+  try {
+    data = (await fetchJsonRetry(url, signal)) as { feed?: { entry?: RSSEntry | RSSEntry[] } };
+  } catch {
+    throw { code: "search_fail", message: "the chart feed did not answer" } as GuessSongError;
+  }
+  const entries = data.feed?.entry;
+  const list = Array.isArray(entries) ? entries : entries ? [entries] : [];
+  const seen = new Set<string>();
+  const pool2: PoolEntry[] = [];
+  for (const entry of list) {
+    const title = entry["im:name"]?.label ?? "";
+    const artist = entry["im:artist"]?.label ?? "";
+    if (!title || !artist) continue;
+    const key = `${normalizeTitle(title)}|${normalizeGuess(artist)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    pool2.push({ title, artist, query: `${title} ${artist}` });
+  }
+  if (pool2.length === 0) {
+    throw { code: "search_fail", message: "chart came back empty" } as GuessSongError;
+  }
+  pool2.sort((a, b) => a.query.localeCompare(b.query));
+  const day = dailyDateKey();
+  const picked = pool2[hashString(`${day}|guess-the-song-daily`) % pool2.length];
+  return { ...picked, query: `${picked.title} ${picked.artist}` };
+}
+
 /** Match a chart/search artist against a directory name: normalized equality or containment. */
 export function sameArtist(a: string, b: string): boolean {
   const na = normalizeGuess(a);

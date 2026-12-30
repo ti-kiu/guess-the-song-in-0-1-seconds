@@ -52,6 +52,20 @@ export default function ContactForm({ strings }: { strings: UiStrings }) {
   return (
     <form className="contact-form" data-shipsite-contact onSubmit={submit} noValidate>
       <div>
+        <label className="field-label" htmlFor="contact-message">
+          {strings.messageLabel}
+        </label>
+        <textarea
+          id="contact-message"
+          name="message"
+          className="field"
+          rows={5}
+          value={message}
+          onChange={(e) => setMessage(e.target.value)}
+          required
+        />
+      </div>
+      <div>
         <label className="field-label" htmlFor="contact-email">
           {strings.emailLabel}
         </label>
@@ -63,20 +77,6 @@ export default function ContactForm({ strings }: { strings: UiStrings }) {
           autoComplete="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          required
-        />
-      </div>
-      <div>
-        <label className="field-label" htmlFor="contact-message">
-          {strings.messageLabel}
-        </label>
-        <textarea
-          id="contact-message"
-          name="message"
-          className="field"
-          rows={5}
-          value={message}
-          onChange={(e) => setMessage(e.target.value)}
           required
         />
       </div>

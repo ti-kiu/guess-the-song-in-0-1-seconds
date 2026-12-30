@@ -2,6 +2,8 @@
 
 import { useEffect, useRef } from "react";
 
+import { usePayState } from "@/lib/use-pay-status";
+
 /**
  * One AdSense slot. The owner's AdSense client id arrives at build time as
  * NEXT_PUBLIC_ADSENSE_CLIENT; with none connected the slot renders nothing —
@@ -18,6 +20,7 @@ export default function AdSlot({
   label?: string;
 }) {
   const insRef = useRef<HTMLModElement | null>(null);
+  const pay = usePayState();
 
   useEffect(() => {
     if (!client) return;
@@ -42,7 +45,9 @@ export default function AdSlot({
     return () => window.clearInterval(timer);
   }, [client]);
 
-  if (!client) return null;
+  // A visitor with an active Ad-Free purchase (server-checked entitlement) is
+  // never shown an ad slot — the purchase's promise, checked per page load.
+  if (!client || pay.entitled) return null;
 
   return (
     <aside className="ad-slot" aria-label={label ?? "Advertisement"}>
