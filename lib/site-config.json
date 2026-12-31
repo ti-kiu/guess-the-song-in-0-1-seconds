@@ -2775,13 +2775,13 @@
     }
   ],
   "footerNote": "Tenthsong is an independent game and is not affiliated with Apple, Spotify or any artist. Song previews come from Apple's public iTunes Search API.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "accounts_missing",
     "deferred": [
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-QQKCJNNBBV",
     "clarity": "zyuu3tjm48",
