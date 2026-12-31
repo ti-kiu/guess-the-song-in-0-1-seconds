@@ -50,16 +50,15 @@
       ]
     },
     {
-      "id": "closing",
-      "title": "Today's song is waiting",
-      "body": "The daily game sits at the top of this page. Warm up first with the [K-pop mode](/play/kpop/) or the [rap mode](/play/rap/), or read the [strategy tips](/strategy/) before you spend your one attempt."
-    },
-    {
       "id": "faq",
       "title": "Daily challenge questions",
       "body": "The rules, the reset time and a rejected answer: the three things daily players ask, answered below."
     }
   ],
+  "closing": {
+    "title": "Today's song is waiting",
+    "line": "The daily game sits at the top of this page. Warm up first with the [K-pop mode](/play/kpop/) or the [rap mode](/play/rap/), or read the [strategy tips](/strategy/) before you spend your one attempt."
+  },
   "faq": [
     {
       "question": "When does the daily song reset?",

@@ -60,6 +60,8 @@ export default function DailyPage({ route, content, config }: NativeRouteProps) 
           </div>
         </Section>
 
+        <AdSlot label="Advertisement" />
+
         {closing ? (
           <Closing
             id="closing"
@@ -68,8 +70,6 @@ export default function DailyPage({ route, content, config }: NativeRouteProps) 
             action={<a className="btn btn-primary" href="#tool">{s.playLabel}</a>}
           />
         ) : null}
-
-        <AdSlot label="Advertisement" />
       </main>
       <SiteFooter config={config} />
     </>

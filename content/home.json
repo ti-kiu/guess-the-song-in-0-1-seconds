@@ -54,14 +54,14 @@
       ]
     },
     {
-      "id": "closing",
-      "title": "Your first run is one click away",
-      "body": "The game sits at the top of this page, and [the tips page](/strategy/) is there if you want to sharpen your ear before you start. [Play the daily challenge](/daily/) and come back tomorrow for the next song."
-    },
-    {
       "id": "faq",
       "title": "Questions players ask",
       "body": "Answers to the things players ask before their first run, from cost to where the clips come from, follow below."
+    },
+    {
+      "id": "closing",
+      "title": "Your first run is one click away",
+      "body": "The game sits at the top of this page, and [the tips page](/strategy/) is there if you want to sharpen your ear before you start. [Play the daily challenge](/daily/) and come back tomorrow for the next song."
     }
   ],
   "faq": [
