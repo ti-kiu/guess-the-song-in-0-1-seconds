@@ -1,25 +1,46 @@
 {
-  "title": "Cookie Policy — Guess the Song in 0 1 Seconds",
-  "description": "Cookie Policy for Guess the Song in 0 1 Seconds: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Guess the Song in 0 1 Seconds. Practices change only after this page is updated.",
-  "ctas": [],
+  "title": "Cookies Policy | Guess the Song in 0 1 Seconds",
+  "description": "How tenthsong.com uses cookies and local storage: the essentials the game needs, and the advertising cookies the free version carries.",
+  "h1": "Cookies Policy",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "what-we-store",
+      "title": "What this site stores",
+      "body": "The game needs very little to work. Your browser keeps your best scores and daily-challenge attempts in local storage, on your device, so the one attempt per day rule holds and your results survive a page reload. This storage is not a cookie, carries no identifier about you, and leaves the site when you clear your browser data."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "advertising-cookies",
+      "title": "Advertising cookies",
+      "body": "The free version of the game is supported by ads. Advertising cookies let the ad network measure how often an ad is shown and cap repetitions. They are set by the ad provider, not by this site's own code, and removing ads with the $6.99 purchase ends this site's reason to carry them."
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing them",
+      "body": "",
+      "items": [
+        {
+          "title": "In your browser",
+          "body": "Every major browser lets you block or delete cookies and site data in its settings. Blocking them does not stop the game working: scores and daily attempts simply reset when the storage is cleared."
+        },
+        {
+          "title": "Do Not Track",
+          "body": "This site does not track you across other sites, so it sends no signals to honour beyond what your browser already blocks."
+        }
+      ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-25"
+    "name": "Cookies Policy",
+    "url": "https://tenthsong.com/cookies/"
   }
 }

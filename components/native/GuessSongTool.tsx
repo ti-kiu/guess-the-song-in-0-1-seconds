@@ -10,6 +10,8 @@ import {
 } from "@/lib/guess-song";
 import type { UiStrings } from "@/lib/ui-strings";
 import { track as trackEvent } from "@/lib/shipsite-events";
+import { OfferCard } from "@/components/Paywall";
+import { usePayState } from "@/lib/use-pay-status";
 
 type Mode = "practice" | "run" | "summary";
 type Phase = "idle" | "working" | "success" | "error";
@@ -65,12 +67,15 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
   const [error, setError] = useState<{ code: string; text: string } | null>(null);
   const [result, setResult] = useState<string | null>(null);
   const [resultKind, setResultKind] = useState<ResultKind | null>(null);
+  const [roundsDone, setRoundsDone] = useState(0);
+  const pay = usePayState();
   const [playing, setPlaying] = useState(false);
   const [playPos, setPlayPos] = useState(0);
   const [copied, setCopied] = useState(false);
   const [clipLoading, setClipLoading] = useState(false);
   const [guessError, setGuessError] = useState<string | null>(null);
   const [deviceBest, setDeviceBest] = useState<number | null>(null);
+  const [statsOpen, setStatsOpen] = useState(false);
 
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const unlockRef = useRef(SAMPLE.unlock);
@@ -215,6 +220,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
           setRevealed(true);
           setResult(fill(s.practiceCorrect, { title: t.title, artist: t.artist, points: formatPoints(pts), s: String(unlock) }));
         }
+        setRoundsDone((r) => r + 1);
         setResultKind("correct");
         setPhase("success");
       } else {
@@ -222,6 +228,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
         setWrongs(newWrongs);
         const shown = songPoints(unlock, newWrongs);
         setResult(fill(mode === "run" ? s.runWrong : s.practiceWrong, { points: formatPoints(shown) }));
+        setRoundsDone((r) => r + 1);
         setResultKind("wrong");
         setPhase("success");
       }
@@ -332,6 +339,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     stopPlayback();
     setRevealed(true);
     setResult(fill(s.skipLine, { title: t?.title ?? "", artist: t?.artist ?? "", k: String(songIndex + 1) }));
+    setRoundsDone((r) => r + 1);
     setResultKind("skip");
     setPhase("success");
   }, [s, songIndex, stopPlayback, track]);
@@ -428,7 +436,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     }
   }, [artistPool, pool, poolLabel, runScore, s]);
 
-  const saveCard = useCallback(() => {
+  const saveCard = useCallback((score: number, subtitle: string) => {
     const canvas = document.createElement("canvas");
     canvas.width = 640;
     canvas.height = 360;
@@ -448,11 +456,11 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     ctx.fillText("Guess the Song in 0.1 Seconds", 32, 54);
     ctx.fillStyle = ink;
     ctx.font = "700 72px 'Atkinson Hyperlegible', system-ui, sans-serif";
-    ctx.fillText(formatPoints(runScore), 32, 208);
+    ctx.fillText(formatPoints(score), 32, 208);
     ctx.fillStyle = muted;
     ctx.font = "400 22px 'Atkinson Hyperlegible', system-ui, sans-serif";
     ctx.fillText(
-      `${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}`,
+      `${subtitle} · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" })}`,
       32,
       252,
     );
@@ -471,7 +479,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
       window.setTimeout(() => URL.revokeObjectURL(url), 5000);
       trackEvent("export", { format: "png" });
     }, "image/png");
-  }, [artistPool, pool, poolLabel, runScore, s]);
+  }, [s]);
 
   const retry = useCallback(() => {
     const a = lastActionRef.current;
@@ -483,6 +491,10 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     else if (a.kind === "next") void advance();
   }, [advance, checkGuess, handlePlay, startArtistRun, startRun]);
 
+  // Tool-spec surfaces: the home tool is the guess-scorer; a lane page's tool
+  // is the intro-player (pool select exposed) and carries the score-card strip.
+  const capability = startPool ? "intro-player" : "guess-scorer";
+
   const bars = useMemo(() => waveBars(track ? track.title + track.artist : SAMPLE.query), [track]);
   const litBars = Math.max(1, Math.ceil((unlock / MAX_UNLOCK) * BARS));
   const playheadX = Math.min(479, (playPos / MAX_UNLOCK) * 480);
@@ -493,9 +505,9 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
     <>
       <section
         className="player-card"
-        data-capability="guess-song-clip"
-        data-operation="guess"
-        data-instrument="guess-song-clip"
+        data-capability={capability}
+      data-operation="guess"
+      data-instrument={capability}
         data-state={phase}
         data-error={phase === "error" && error ? error.code : undefined}
       >
@@ -508,6 +520,26 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
         )}
 
         <form noValidate onSubmit={(e) => { e.preventDefault(); void checkGuess(); }} className="pc-form">
+          {startPool && (
+            <div className="pc-field pool-field">
+              <label className="field-label" htmlFor="gs-pool">{s.poolFieldLabel}</label>
+              <select
+                id="gs-pool"
+                className="field select-field"
+                data-tool-input="pool"
+                value={pool ?? startPool}
+                onChange={(e) => {
+                  const p: PoolId = e.target.value === "chart" ? "mix" : (e.target.value as PoolId);
+                  setPool(p);
+                  void startRun(p);
+                }}
+              >
+                <option value="chart">{s.poolMix}</option>
+                <option value="kpop">{s.poolKpop}</option>
+                <option value="rap">{s.poolRap}</option>
+              </select>
+            </div>
+          )}
           {mode === "practice" && (
             <div className="pc-field">
               <label className="field-label" htmlFor="gs-query">{s.searchLabel}</label>
@@ -546,6 +578,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
                   <rect x="31.5" y="17" width="6.5" height="22" rx="2" fill="currentColor" />
                 </g>
               </svg>
+              <span className="play-label">{playing ? s.pauseLabel : s.playLabel}</span>
             </button>
             <div className="wave-side">
               <div className="wave-strip">
@@ -600,7 +633,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
                 aria-valuetext={`${unlock} seconds`}
                 onChange={(e) => setUnlock(parseFloat(e.target.value))}
               />
-              <output className="unlock-output" htmlFor="gs-unlock">{fill(s.unlockReadout, { s: String(unlock) })}</output>
+              <output className="unlock-output" htmlFor="gs-unlock" data-tool-output={startPool ? true : undefined}>{fill(s.unlockReadout, { s: String(unlock) })}</output>
               <button type="button" className="btn btn-secondary" onClick={() => setUnlock(unlock + 1)} disabled={unlock >= MAX_UNLOCK}>{s.plusOne}</button>
             </div>
           </div>
@@ -613,7 +646,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
               className="field"
               type="text"
               autoComplete="off"
-              data-tool-input="guess-text"
+              data-tool-input="guess"
               value={guess}
               placeholder={s.guessPlaceholder}
               onChange={(e) => { setGuess(e.target.value); if (guessError) setGuessError(null); }}
@@ -639,7 +672,7 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
           </div>
         </form>
 
-        <div className="result-region" data-tool-output aria-live="polite">
+        <div className="result-region" data-tool-output={startPool ? undefined : true} aria-live="polite">
           {mode === "summary" ? (
             <div className="run-summary">
               <p className="run-summary-title">{s.runCompleteTitle}</p>
@@ -647,8 +680,6 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
               {deviceBest !== null && <p className="score-line score-line-muted">{fill(s.deviceBestLine, { points: formatPoints(deviceBest) })}</p>}
               <p className="score-line score-line-muted">{s.runSavedLine}</p>
               <div className="run-summary-actions">
-                <button type="button" className="btn btn-secondary" onClick={() => void copyScore()}>{copied ? s.copied : s.copyScore}</button>
-                <button type="button" className="btn btn-secondary" onClick={saveCard}>{s.saveCard}</button>
                 <button type="button" className="btn btn-primary" onClick={() => (artistPool ? void startArtistRun(artistPool) : pool && void startRun(pool))}>{s.anotherRun}</button>
                 <button type="button" className="text-link" onClick={endRun}>{s.backToPractice}</button>
               </div>
@@ -676,30 +707,57 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
             </>
           )}
         </div>
+
+        {/* The contract's result-moment offer: from the third round on, when the
+            owner's payment keys are bound and this visitor has not bought. */}
+        {pay.loaded && pay.keysBound && !pay.entitled && roundsDone >= 3 && (
+          <OfferCard
+            moment="result"
+            offer={{ id: "adfree", tierId: "adfree", button: s.offerButton, terms: s.offerTerms, href: "/api/pay/checkout?plan=adfree" }}
+            title={s.offerTitle}
+            bullets={s.offerBullets}
+            workaround={s.offerKeepFree}
+          />
+        )}
+
+        <div className="pc-stats" data-capability="score-card" data-operation="share-card" data-state={statsOpen ? "success" : "idle"}>
+          <button
+            type="button"
+            className="text-link pc-stats-toggle"
+            aria-expanded={statsOpen}
+            aria-controls="gs-stats"
+            onClick={() => setStatsOpen((o) => !o)}
+          >
+            {s.statsShare}
+          </button>
+          {statsOpen && (
+            <div className="pc-stats-panel" id="gs-stats" data-tool-output>
+              <p className="pc-stats-line">{s.scoringLine}</p>
+              {deviceBest !== null && (
+                <p className="pc-stats-line pc-stats-soft">{fill(s.deviceBestLine, { points: formatPoints(deviceBest) })}</p>
+              )}
+              <p className="pc-stats-line pc-stats-soft">{s.runSavedLine}</p>
+              <div className="pc-stats-actions">
+                <button
+                  type="button"
+                  className="btn btn-secondary"
+                  onClick={() => saveCard(mode === "practice" ? (deviceBest ?? 0) : runScore, mode === "practice" ? s.statsPracticeLabel : `${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run`)}
+                >
+                  {s.downloadCard}
+                </button>
+                {mode !== "practice" && (
+                  <button type="button" className="btn btn-secondary" onClick={() => void copyScore()}>{copied ? s.copied : s.copyScore}</button>
+                )}
+              </div>
+            </div>
+          )}
+        </div>
       </section>
 
       {mode === "practice" && (
         <p className="sample-note" data-shipsite-sample>{s.sampleNote}</p>
       )}
 
-      {mode !== "run" && (
-        <div className="band-entries">
-          <span className="band-entries-label">{s.runChipLabel}</span>
-          <div className="band-entries-chips">
-            {(["mix", "rap", "kpop"] as PoolId[]).map((p) => (
-              <button
-                key={p}
-                type="button"
-                className="chip"
-                aria-pressed={pool === p && mode === "summary" ? true : undefined}
-                onClick={() => void startRun(p)}
-              >
-                {poolLabel(p)}
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
     </>
   );
 }

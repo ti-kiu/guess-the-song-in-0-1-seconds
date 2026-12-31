@@ -8,7 +8,7 @@ import { handleShipsiteAuth } from "../lib/shipsite-auth.mjs";
 import { handleGoogleAuth } from "./google-auth.mjs";
 import { handleShipsiteRelay } from "../lib/shipsite-relay.mjs";
 
-const PRO_PLANS = new Set(["pro_yearly", "lifetime"]);
+const PRO_PLANS = new Set(["adfree"]);
 const tablesReady = new WeakSet();
 
 function json(body, status = 200, headers = {}) {
@@ -224,14 +224,16 @@ function wantsJson(request) {
 
 // One atomic idempotent grant, keyed by the Stripe session: whatever arrives
 // first — the signed webhook or the buyer's return — grants once, and a retry
-// of either never double-writes. A lifetime row is never shortened by a later
+// of either never double-writes. A one-time purchase (Ad-Free) never expires,
+// so its row carries no expires_at and no later grant can shorten it.
 // yearly grant.
 async function grantPurchase(db, { sub, plan, stripeEventId, stripeSessionId, amountUsd, customerId, subscriptionId }) {
   const existing = stripeSessionId
     ? await db.prepare(`SELECT id, status FROM orders WHERE stripe_session_id = ?`).bind(stripeSessionId).first()
     : null;
   if (existing?.status === "paid") return { granted: false, reason: "already_paid" };
-  const expires = plan === "pro_yearly" ? new Date(Date.now() + 365 * 24 * 3600 * 1000).toISOString() : null;
+  // Ad-Free is a one-time purchase: it never expires, so every grant gets null.
+  const expires = null;
   await db.prepare(
     `INSERT INTO entitlements (user_id, plan, status, expires_at, stripe_event_id, stripe_customer_id, stripe_subscription_id)
      VALUES (?, ?, 'active', ?, ?, ?, ?)
@@ -263,8 +265,15 @@ async function handleCheckout(request, env) {
     : String((await request.json().catch(() => ({})))?.plan ?? "");
   if (!PRO_PLANS.has(plan)) return json({ error: "bad_request" }, 400);
   const secretKey = env.STRIPE_SECRET_KEY ?? env.PAYMENT_SECRET_KEY ?? "";
-  const priceId = plan === "pro_yearly" ? env.PAYMENT_PRICE_PRO_YEARLY : env.PAYMENT_PRICE_LIFETIME;
-  if (!secretKey || !priceId) return json({ error: "payment_platform_not_connected" }, 503);
+  const priceId = env.PAYMENT_PRICE_ADFREE;
+  if (!secretKey || !priceId) {
+    // A visitor who taps the buy link while no keys are bound gets the honest
+    // page notice, not a raw JSON error; scripts keep the JSON answer.
+    if (request.method === "GET" && !wantsJson(request)) {
+      return Response.redirect(`${new URL(request.url).origin}/pricing/?checkout=not-connected`, 303);
+    }
+    return json({ error: "payment_platform_not_connected" }, 503);
+  }
   const user = await sessionUser(request, env);
   if (request.method === "GET") {
     // A crawler probe: never a session, never a checkout_started event.
@@ -282,7 +291,7 @@ async function handleCheckout(request, env) {
   const origin = env.NEXT_PUBLIC_SITE_URL || new URL(request.url).origin;
   const returnTo = keptPage(request);
   const form = new URLSearchParams({
-    mode: plan === "pro_yearly" ? "subscription" : "payment",
+    mode: "payment",
     "line_items[0][price]": priceId,
     "line_items[0][quantity]": "1",
     success_url: `${origin}/api/pay/return?session_id={CHECKOUT_SESSION_ID}`,
@@ -305,7 +314,7 @@ async function handleCheckout(request, env) {
   const orderId = newId("order");
   await env.DB?.prepare(
     `INSERT INTO orders (id, user_id, plan, amount_usd, status, stripe_session_id, return_to, mode, created_at) VALUES (?, ?, ?, ?, 'pending', ?, ?, ?, ?)`,
-  ).bind(orderId, user.sub, plan, plan === "pro_yearly" ? 19.99 : 29.99, String(data.id ?? "").slice(0, 200),
+  ).bind(orderId, user.sub, plan, 6.99, String(data.id ?? "").slice(0, 200),
     returnTo.slice(0, 200), env.PAYMENT_SECRET_KEY?.startsWith("sk_live_") || env.STRIPE_SECRET_KEY?.startsWith("sk_live_") ? "live" : "test",
     new Date().toISOString()).run();
   if (request.method === "GET") {
@@ -416,7 +425,7 @@ async function handleWebhook(request, env) {
     }
   } else if (event.type === "customer.subscription.deleted") {
     const subId = event.data?.object?.id ?? null;
-    if (subId) await env.DB.prepare(`UPDATE entitlements SET status = 'cancelled' WHERE plan = 'pro_yearly' AND stripe_subscription_id = ?`).bind(subId).run();
+    if (subId) await env.DB.prepare(`UPDATE entitlements SET status = 'cancelled' WHERE stripe_subscription_id = ?`).bind(subId).run();
   }
   return json({ received: true });
 }
@@ -475,29 +484,21 @@ async function handleAuthMe(request, env) {
 const PLAN_LIMITS = {
   free: {
     price: "$0",
-    daily_runs: "unlimited",
-    run_history: "this device, 7 days",
-    saved_presets: 0,
-    devices: 1,
+    amount_usd: 0,
+    period: "free forever",
+    ads: "Ads on every page",
+    billing: "Nothing to pay",
+    game_modes: "Daily challenge, K-pop, rap, artist runs — all included",
+    account_needed: "No",
   },
-  pro_yearly: {
-    price: "$14.99 first year, then $19.99/year",
-    intro_amount_usd: 14.99,
-    amount_usd: 19.99,
-    period: "year",
-    daily_runs: "unlimited",
-    run_history: "cloud, 10 years",
-    saved_presets: 60,
-    devices: "unlimited",
-  },
-  lifetime: {
-    price: "$29.99 once",
-    amount_usd: 29.99,
-    period: "once",
-    daily_runs: "unlimited",
-    run_history: "cloud, 100 years",
-    saved_presets: 60,
-    devices: "unlimited",
+  adfree: {
+    price: "$6.99 once",
+    amount_usd: 6.99,
+    period: "one-time",
+    ads: "No ads on any page, forever",
+    billing: "One-time purchase",
+    game_modes: "Daily challenge, K-pop, rap, artist runs — all included",
+    account_needed: "No",
   },
 };
 
@@ -506,7 +507,7 @@ async function handlePayPlan(request, env) {
   const user = await sessionUser(request, env);
   const ent = user ? await entitlement(env.DB, user.sub) : null;
   const active = Boolean(ent?.pro);
-  const plan = active ? ent?.plan ?? "pro_yearly" : "free";
+  const plan = active ? ent?.plan ?? "adfree" : "free";
   const limits = PLAN_LIMITS[plan] ?? PLAN_LIMITS.free;
   return json({
     paid: active,
@@ -525,8 +526,7 @@ async function handlePayStatus(request, env) {
   const key = String(env.PAYMENT_SECRET_KEY ?? "");
   const live = key.startsWith("sk_live_") || key.startsWith("rk_live_");
   const products = {};
-  if (env.PAYMENT_PRICE_PRO_YEARLY) products.pro_yearly = env.PAYMENT_PRICE_PRO_YEARLY;
-  if (env.PAYMENT_PRICE_LIFETIME) products.lifetime = env.PAYMENT_PRICE_LIFETIME;
+  if (env.PAYMENT_PRICE_ADFREE) products.adfree = env.PAYMENT_PRICE_ADFREE;
   return json({
     keysBound: Boolean(key),
     mode: live ? "live" : "test",
@@ -587,13 +587,16 @@ export async function handleApiRequest(request, env) {
       case "/api/me/entitlements": return await handleEntitlements(request, env);
       case "/api/auth/me": return await handleAuthMe(request, env);
       case "/api/pay/status": return await handlePayStatus(request, env);
-      // The site is ad-monetized and sells nothing (owner, orq_rwxo2xnvzu): the sell-side
-      // payment endpoints stay unrouted, so no Stripe wiring is reachable from anywhere.
-      case "/api/pay/plan": return json({ error: "payments_not_offered" }, 404);
-      case "/api/pay/checkout": return json({ error: "payments_not_offered" }, 404);
-      case "/api/pay/return": return json({ error: "payments_not_offered" }, 404);
-      case "/api/pay/portal": return json({ error: "payments_not_offered" }, 404);
-      case "/api/pay/webhook": return json({ error: "payments_not_offered" }, 404);
+      // The plan sells one one-time purchase, Ad-Free $6.99 (content/pricing.json):
+      // plan facts, status, checkout, return, portal and webhook are wired and all
+      // gated on the owner's payment keys — until they are bound a browser that
+      // opens checkout is sent back to /pricing/?checkout=not-connected and a
+      // script gets 503 payment_platform_not_connected.
+      case "/api/pay/plan": return await handlePayPlan(request, env);
+      case "/api/pay/checkout": return await handleCheckout(request, env);
+      case "/api/pay/return": return await handlePayReturn(request, env);
+      case "/api/pay/portal": return await handlePayPortal(request, env);
+      case "/api/pay/webhook": return await handleWebhook(request, env);
       case "/api/_site/events":
         return await handleSiteEvents(request, env);
       case "/api/_site/contact": return await handleContact(request, env);

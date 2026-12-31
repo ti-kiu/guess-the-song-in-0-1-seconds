@@ -1,52 +1,51 @@
 {
-  "title": "Contact | Guess the Song in 0 1 Seconds",
-  "description": "Write to Guess the Song in 0 1 Seconds: a result that looks wrong, a billing question, a missing feature, or a privacy request.",
-  "h1": "Contact",
-  "heroText": "This site is run by its owner alone, and every message is read. The form below goes straight to the site's own mailbox — tell us what you need and what you were doing when it happened.",
-  "ctas": [
-    {
-      "label": "Send a message",
-      "href": "/contact/",
-      "primary": true
-    }
-  ],
+  "title": "Contact Tenthsong",
+  "description": "Write to the team behind Tenthsong: a wrong answer in the game, a missing song, an Ad-Free purchase question, or a privacy request.",
+  "h1": "Contact Tenthsong",
+  "heroText": "Use the form on this page and a real person reads it. The site is run by its owner, so what you write goes straight to the person who can fix it.",
+  "ctas": [],
   "sections": [
     {
       "id": "what-to-write",
-      "title": "What to write",
-      "body": "So we can act on your message, include what matters to it.",
+      "title": "What to write about",
+      "body": "Most messages fall into one of these, and each is easier to answer with a few specifics from you.",
       "items": [
         {
-          "title": "A run that looks wrong",
-          "body": "Name the song you were on, what the game showed, and what you expected."
+          "title": "A result that looks wrong",
+          "body": "Tell us the date, the song, exactly what you typed and what you expected. Wrong marks on title or artist spellings are the most common fix."
         },
         {
-          "title": "A billing question",
-          "body": "Use the email you paid with and say which plan it was — Pro or Lifetime."
+          "title": "A missing song or feature",
+          "body": "Name the artist, track or mode you want in the pool. Requests shape what gets added next."
         },
         {
-          "title": "Privacy or deletion",
-          "body": "Tell us the email on the account and what you want deleted. We confirm once it is done."
+          "title": "A purchase or billing question",
+          "body": "For the one-time Ad-Free purchase, include the email used at checkout and what went wrong: a charge question, a refund, or ads still showing."
         },
         {
-          "title": "A missing feature",
-          "body": "Say what you wanted the game to do. Requests shape what we build next."
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed and the email or purchase that identifies you. See the [privacy policy](/privacy/) for what the site keeps."
         }
       ]
     },
     {
-      "id": "not-our-job",
-      "title": "What we cannot help with",
-      "body": "We can't identify a song you heard somewhere else — the game only runs charting hits — and we can't grant rights to use the music clips anywhere but this game. The game is free and supported by ads; there are no plans or purchases here."
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "Tenthsong is a guessing game, not a music identification service, so requests to identify a song from a clip you heard elsewhere are out of scope. Music licensing and rights questions about the chart clips should go to the rights holders, not this form."
+    },
+    {
+      "id": "expect",
+      "title": "What to expect",
+      "body": "Messages are answered in the order they arrive, usually within a few days. Include what the sections above ask for and the first reply can be the fix, not another question."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebPage",
-        "name": "Contact",
-        "url": "https://site.example/contact/"
+        "@type": "Article",
+        "headline": "Contact Tenthsong",
+        "url": "https://tenthsong.com/contact/"
       }
     ]
   }

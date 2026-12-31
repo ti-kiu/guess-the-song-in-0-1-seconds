@@ -1,123 +1,177 @@
 {
-  "title": "How to Guess a Song in 0.1 Seconds: Cues and Drills",
-  "description": "What 0.1 seconds of audio actually carries, four cues to listen for, a worked example on a real chart hit, and drills that end in a live 0.1-second run.",
-  "h1": "How to Guess a Song in 0.1 Seconds",
-  "heroText": "In a tenth of a second you cannot hear a melody — but you can hear enough to guess a song from a short clip: a drum attack, a bass note, a voice's texture, a production style. This guide shows what the ear actually receives at 0.1 seconds, the four cues that carry the answer, a worked example on a chart hit, and two drills that end with a live run of the real game.",
-  "schema": {
-    "@context": "https://schema.org",
-    "dateModified": "2026-12-29"
-  },
+  "title": "Guess the Song Game: How to Play | Guess the Song in 0 1 Seconds",
+  "description": "How the song guessing game works: each clip starts at 0.1 seconds, you unlock more audio second by second, and five correct songs score up to 50,000.",
+  "h1": "How to Play the Song Guessing Game",
+  "heroText": "Guess the song from the first 0.1 seconds. Each round plays a real chart hit, and the less you listen before typing the right title or artist, the more of its 10,000 points you keep. This guide walks through the rules, the scoring, and the habits that separate a 22,000 run from a 45,000 one.",
   "ctas": [
     {
-      "label": "Play a live 0.1-second run",
+      "label": "Play a five-song run",
       "href": "/",
       "primary": true
+    },
+    {
+      "label": "Take today's daily",
+      "href": "/daily/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "what-you-hear",
-      "title": "What 0.1 seconds of audio actually carries",
-      "body": "Set expectations honestly before you train, because most people who wonder how to guess songs quickly are listening for the wrong thing. A tenth of a second is roughly the length of a single drum hit, plus a thin sliver of whatever is playing underneath it. There is no melody yet. There is no lyric. You cannot hum what you just heard.\n\nWhat you do get is three things. First, the transient: how the sound begins — the sharp crack of a snare, the rounded thump of a kick, the soft breath before a vocal. Attacks are the most distinctive feature of any recording at this length, because every instrument starts a note differently. Second, a fragment of pitch contour: a rising or falling shape, a held tone, a low pulse. Not enough to name the melody, but enough to tell a bass note from a lead line. Third, timbre: the texture of the sound itself — bright and glassy, warm and analog, clipped and digital, breathy or belted.\n\nNo single one of those three names a song. Together, on a track you know well, they often do — and that is what the rest of this page trains."
-    },
-    {
-      "id": "four-cues",
-      "title": "Four cues to train",
-      "body": "These are the four things experienced players hear inside a sub-second clip. Each takes deliberate listening to isolate, but every one of them is audible at 0.1 seconds on a track you already know.",
-      "items": [
+      "id": "rules",
+      "title": "The rules in four steps",
+      "body": "A run is five songs, each worth 10,000 points, for a maximum of 50,000. Every clip is a real 30-second preview of a charting song, and it always starts at 0.1 seconds.",
+      "steps": [
         {
-          "title": "Drum attack",
-          "body": "Listen to how the clip starts, not what plays after. A trap hi-hat rolls with a crisp, ticking attack; an 808 kick lands with a long, saturated boom; a live drum kit carries the airy slap of a room around it. If the clip opens mid-hit, that hit's shape — sharp, round, smeared — is your fastest clue to genre and era. To notice it, play a clip once and ask only one question: did the sound start hard, soft, or already ringing?"
+          "title": "Press play",
+          "body": "The clip plays 0.1 seconds of audio. That is shorter than a finger snap, and most songs are unrecognizable at that point. A correct guess made immediately is how top scores happen."
         },
         {
-          "title": "Bass note",
-          "body": "The lowest thing in the clip usually survives the slice, because bass lines move slowly and a tenth of a second rarely crosses a note change. Ask two questions: how low is it, and is it a sustained synth pad, a plucked bass guitar, or a sub-bass you feel more than hear? A held minor chord under a smooth bass points to one era; a wobbling sub points to another."
+          "title": "Type a guess",
+          "body": "Type a title or an artist. A guess counts when it matches the song's title or its artist, so the act you are sure of is often the safer entry. A wrong guess costs 500 points off that song's score."
         },
         {
-          "title": "Vocal timbre",
-          "body": "If a voice appears inside the clip, you usually get one consonant and a vowel — but a single vowel sung by a voice you know is often enough. Texture carries identity: breathy and close, nasal and bright, autotuned and glassy, a rap flow riding the beat. Do not try to catch a word at 0.1 seconds; catch the throat, not the lyric."
+          "title": "Unlock more when you need it",
+          "body": "Grow the clip by a second at a time, up to 30 seconds total. The score falls as the clip grows, so every extra second of listening costs points. Budget them: halfway through the clip, roughly half the points are already gone."
         },
         {
-          "title": "Production fingerprint",
-          "body": "Every era and scene mixes differently, and mixing is audible even in a slice: how compressed everything is, how much reverb hangs in the air, whether the top end is crisp or rolled off, how wide the stereo image feels. This is the cue that separates two songs with similar drums and bass. Think of it as the recording's accent rather than its content."
+          "title": "Finish the run and share it",
+          "body": "After five songs the run totals out of 50,000 and the game renders a score card with your total and each song's detail. Download or share that card straight from the browser, with no account. The [daily song](/daily/) uses the same rules on one fixed track, with one attempt per day."
         }
       ]
     },
     {
-      "id": "worked-example",
-      "title": "Worked example: naming Blinding Lights at 0.1 seconds",
-      "body": "Here is how the four cues stack into a confident guess, walking through the opening of The Weeknd's \"Blinding Lights\" in the order the ear meets them. The clip starts mid-song, so this is what actually plays in the tenth of a second.\n\nStep 1 — drum attack. There is no crashing hit at the top of the clip. Instead a steady, even pulse sits underneath everything: a clean mechanical tick, not a live kit, not a trap roll. That alone narrows the field to a produced pop or synth record rather than a rap or rock opening.\n\nStep 2 — bass note. Under the tick sits a persistent, urgent synth bassline — mid-low, driving, playing a quick repeating figure rather than a held note. It feels like an 80s bass synth, and it is already moving fast, which tells you the song is propulsive rather than laid back.\n\nStep 3 — vocal timbre. In many slices of this song a voice slips in: bright, slightly processed, close to the mic, with the glassy sheen of modern pop production. Even a single vowel carries that sheen, and the sheen is recognizable if you have heard the song a handful of times.\n\nStep 4 — production fingerprint. The two cues together — that particular synth-bass figure under that particular vocal sheen, wrapped in a deliberately retro-80s mix — do not describe many chart hits precisely. On a track this saturated, the fingerprint alone often closes the case before the clip ends.\n\nThe takeaway is the order: attack first, lowest note second, voice third, mix fourth. Practice hearing them in that sequence instead of waiting for a word or a melody that never arrives."
-    },
-    {
-      "id": "drill-instrument",
-      "title": "Drill 1: name the instrument before the song",
-      "body": "Before you guess songs, train your ear to isolate one cue at a time. Pick any track you know well and can replay.\n\nRound one, listen only to attack. Replay the first moment several times and name the very first instrument you hear — kick, snare, hat, synth, breath — and its shape: sharp, round, smeared. Do not let yourself think about the song yet.\n\nRound two, listen only to the lowest layer. Same replays, same rule: name what is playing underneath — sub-bass, bass guitar, synth pad — and whether it sustains or moves.\n\nRound three, listen only to texture. Describe the sound the way you would describe a fabric: warm, glassy, gritty, close, distant.\n\nTen minutes of this on three or four familiar tracks does more for a 0.1-second guess than a hundred full-song listens, because it teaches your ear what a slice actually contains — and that these name that tune tips work on any track, not just the ones in the game."
-    },
-    {
-      "id": "drill-game",
-      "title": "Drill 2: guess at 0.1 seconds, confirm at +1 second",
-      "body": "This drill mirrors exactly how the game scores, so everything you practice here transfers straight into a live run. The game starts every clip at 0.1 seconds. If you cannot guess yet, you drag to unlock a longer piece, and the longer the clip you need, the fewer points the guess is worth — a confident call at 0.1 seconds is worth the most. A run is five songs, checked instantly as you go.\n\nSo run the drill the same way. Play the 0.1-second clip, and before unlocking anything, commit out loud to a guess and to the cue that convinced you: \"synth bass plus glassy vocal — Blinding Lights.\" Then unlock and confirm. If you were right, note which cue carried it. If you were wrong, note which cue misled you — usually a production style shared across a whole era or scene, which is exactly the ambiguity the fourth cue resolves.\n\nKeep the loop short: guess, unlock, confirm, next. The point is not to be right every time; it is to build the habit of committing at 0.1 seconds instead of waiting for the longer clip your points depend on skipping."
-    },
-    {
-      "id": "three-mistakes",
-      "title": "Three mistakes that cost you the guess",
-      "body": "When a player unlocks a longer clip without needing to, the cause is almost always one of three fixable habits.",
+      "id": "tips",
+      "title": "Tips for higher scores",
+      "body": "Scoring well is about discipline more than music-trivia depth. These habits move a middling run into the 40,000s.",
       "items": [
         {
-          "title": "Waiting for a word",
-          "body": "At 0.1 seconds a lyric is not coming, and chasing one stalls your decision. Train yourself to hear texture and attack instead — the cues above exist because the word never arrives."
+          "title": "Start with the sound, not the melody",
+          "body": "At 0.1 seconds you usually hear one texture: a drum hit, a synth stab, a voice. Placing the era or genre from that single sound narrows the artist before any melody arrives."
         },
         {
-          "title": "Guessing from era alone",
-          "body": "\"That sounds 80s\" is not a song. It is a useful first filter, but always follow it with a second question: which part of the slice is unique to this track, not just to its decade?"
+          "title": "Type the artist first",
+          "body": "Either the title or the artist matches, so typing the act you are most confident about is safer than hunting for an exact title."
         },
         {
-          "title": "Unlocking out of politeness",
-          "body": "Players often unlock not because they lack the answer but because they lack confidence in it. If the fingerprint matches, commit. The unlock is there for when you genuinely cannot hear enough — spending it on certainty you already have only costs you points."
+          "title": "Commit before the clip runs out",
+          "body": "If you are fifteen seconds in and still unsure, give your best artist guess rather than unlocking toward the 30-second mark. The last seconds rarely name the song but always cost points."
+        },
+        {
+          "title": "Practise genres separately",
+          "body": "The [K-pop mode](/play/kpop/) and the [rap mode](/play/rap/) trim the pool, so the same listening habit turns into recognition faster than in mixed runs."
+        },
+        {
+          "title": "Train on the deepest pools",
+          "body": "The pool leans on chart hits, and a few acts appear again and again. The [artist list](/artists/) shows who holds the largest pools, so start your ear training there."
         }
       ]
     },
     {
-      "id": "kpop-rounds",
-      "title": "Winning K-pop rounds in 0.1 seconds",
-      "body": "K-pop is the lane most players pick, and it rewards the same four cues with one twist: a K-pop title track is built backwards from its own intro. The production team spends more time on the first five seconds than on any other part of the song, because the intro is the hook that has to stop a scroll. That is good news if you want to guess the song in 0.1 seconds: K-pop rounds pack the answer into the exact sliver the game plays. Tap the K-pop chip on the [tool](/) and the whole run draws from that genre's live charting list; these are the cues that make the short clips solvable.",
-      "items": [
-        {
-          "title": "Recognizing K-pop intros",
-          "body": "K-pop intros lean on signature sounds rather than a plain drum count: a glassy synth stab, a whispered or chanted lead-in, a hard-cut 808 hit, or a vocal line dropped straight onto beat one with no build-up. Listen for the one element a casual pop track would not open with — a chant, a sudden key change into the hook, a rap bar starting at the top. Because the clip can be cut from anywhere in the track, a chorus hook arriving at 0.1 seconds is itself a K-pop tell: title tracks front-load their best melody."
-        },
-        {
-          "title": "Common artist cues",
-          "body": "Texture narrows the artist faster than melody. A stacked group vocal — three or more voices in unison on one word — points at the bigger groups; a single close, stylized voice points at a soloist. A rap verse riding a bright synth bed is a mixed-group tell, since rap lines and vocal lines trade the same four bars. Producers leave accents too: the same synth patch or vocal-chop style shows up across one company's whole roster, so when the fingerprint feels familiar but unnamed, guess the act you have heard most recently in that style."
-        },
-        {
-          "title": "Difficulty tips",
-          "body": "This lane rewards committing earlier than the others do: lean on vocal timbre and the English hook words most K-pop titles carry — one clear English word in the clip is worth more than ten seconds of generic polish. And when a clip defeats you, unlock the next second rather than guessing from era alone; in this genre, era is almost every song's era."
-        }
-      ]
+      "id": "faq",
+      "title": "Frequently asked questions",
+      "body": "Answers to what players ask before their first run."
     },
     {
-      "id": "take-it-live",
-      "title": "Take the drills into a real game",
-      "body": "Both drills end at the same place: a live run on the home page, where 0.1-second clips, unlock scoring and instant checks are already working — free and supported by ads, no sign-up, and no daily limit on how often you play. Start a run cold, commit at 0.1 seconds, and let the confirm step tell you which cue needs another ten minutes of Drill 1. Treat five cold clips answered right on the first, unaided call as the finish line: that is how to guess a song in 0.1 seconds with a habit instead of luck."
+      "id": "closing",
+      "title": "Ready to hear 0.1 seconds",
+      "body": "The rules take a minute to learn; the ear takes a few runs."
     }
   ],
   "faq": [
     {
-      "question": "Do I need an account to play a run?",
-      "answer": "No. The game on the [home page](/) is free, needs no sign-up, and is supported by ads — you can start a run the moment the page loads. There is no subscription and nothing to buy."
+      "question": "Do I need an account to play?",
+      "answer": "No. The game runs in your browser and there is nothing to sign up for. Your guesses and scores stay on your device, and the daily challenge uses your browser's local storage to remember that you have taken today's single attempt."
     },
     {
-      "question": "What if a clip fails to load mid-run?",
-      "answer": "The game tells you honestly when a clip cannot be fetched instead of pretending it played. Skip past it and carry on with the run; your other guesses are unaffected."
+      "question": "How are guesses matched?",
+      "answer": "A guess is correct when it matches the track's title or its artist against the selected pool. Naming the act correctly is enough; you do not need the exact title."
     },
     {
-      "question": "How do I guess a K-pop song in 0.1 seconds?",
-      "answer": "Run what searchers call \"guess the song in 0.1 seconds kpop\": tap the K-pop chip on the [tool](/) or start straight from the [K-pop lane](/play/kpop/), then lean on intro cues rather than melody: K-pop title tracks are built around a hook intro, so listen for a glassy synth stab, a chanted lead-in, or a vocal dropped straight onto beat one. Vocal timbre — solo voice versus stacked group unison — and one clear English hook word carry more weight than production polish. The guide's K-pop section above walks through the cues in full."
+      "question": "What songs are in the pool?",
+      "answer": "Chart hits: short, real audio previews of popular charting songs. The pool is organised by artist and genre, with the deepest pools behind the most-played acts."
     },
     {
-      "question": "Why do K-pop clips feel harder than other genres?",
-      "answer": "A handful of top producers mix most of the genre toward one polished sound, so the production fingerprint that separates two rock songs barely separates two K-pop comebacks. Narrow the pool first with the K-pop chip, then commit on vocal-line versus rap-line texture and any English title word you catch — those vary from act to act even when the mixing does not."
+      "question": "Can I play more than one run?",
+      "answer": "Yes. Normal runs come with no stated cap: finish a five-song run, start another, as many times as you like. Only the daily challenge holds you to one attempt per calendar day."
+    },
+    {
+      "question": "How do I share my result?",
+      "answer": "When a run or a daily attempt finishes, the game renders a score card with the total score and each song's detail. You download or share that card directly from your browser."
+    },
+    {
+      "question": "Does it cost anything?",
+      "answer": "Playing is free. A one-time $6.99 purchase removes ads from every page of the site, permanently, including modes added later."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Play the Song Guessing Game",
+        "url": "https://tenthsong.com/how-to-play/",
+        "author": {
+          "@type": "Organization",
+          "name": "Guess the Song in 0 1 Seconds"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Guess the Song in 0 1 Seconds"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need an account to play?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The game runs in your browser and there is nothing to sign up for."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are guesses matched?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A guess is correct when it matches the track's title or its artist against the selected pool."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What songs are in the pool?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chart hits: short, real audio previews of popular charting songs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I play more than one run?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Normal runs come with no stated cap; only the daily challenge holds you to one attempt per calendar day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I share my result?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A score card with the total and each song's detail renders after the run; download or share it from the browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it cost anything?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Playing is free; a one-time $6.99 purchase removes ads from every page of the site."
+            }
+          }
+        ]
+      }
+    ]
+  }
 }

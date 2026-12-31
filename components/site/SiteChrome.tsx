@@ -30,15 +30,20 @@ export function SiteHeader({
 }) {
   const s = uiStringsFor(config.language);
   const current = norm(currentPath ?? usePathname() ?? "/");
-  const links = config.nav.map((item) => (
-    <a
-      key={item.href}
-      href={item.href}
-      aria-current={norm(item.href) === current ? "page" : undefined}
-    >
-      {item.label}
-    </a>
-  ));
+  // Free-first launch: sign-in and checkout are deferred (the free tool keeps
+  // everything on the visitor's device; a later change turns the account
+  // entry back on), so the chrome shows no account control at all.
+  const links = [
+    ...config.nav.map((item) => (
+      <a
+        key={item.href}
+        href={item.href}
+        aria-current={norm(item.href) === current ? "page" : undefined}
+      >
+        {item.label}
+      </a>
+    )),
+  ];
   return (
     <>
       <a className="skip-link" href="#main">{s.skip}</a>
@@ -52,6 +57,7 @@ export function SiteHeader({
           />
         }
         links={links}
+        actions={null}
         menuLabel={s.menuOpen}
       />
     </>

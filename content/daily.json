@@ -1,0 +1,127 @@
+{
+  "title": "Guess the Song Daily – One Song Every Day | Tenthsong",
+  "description": "One new song every day, one attempt each. Name it from 0.1 seconds, then share your daily result card. Free, no account, one try per day.",
+  "h1": "Guess the Song Daily – One Song Every Day",
+  "heroText": "Every calendar date brings one new song, the same song for everyone playing that day. You hear the first 0.1 seconds, you get one attempt, and the result is a card you can download or share. No account, no download: the game runs in your browser and keeps your attempt on your own device. If you want back-to-back runs instead of one, the main [guess the song game](/) has a free-play mode with no run cap.",
+  "ctas": [
+    {
+      "label": "Play the free-run mode",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-daily-works",
+      "title": "How the daily challenge works",
+      "body": "One song, one shot, one shared answer. The daily track is chosen by the calendar date itself, so the same song faces every visitor who plays on that date and no one gets an easier draw.",
+      "steps": [
+        {
+          "title": "A new song every date",
+          "body": "The daily track is picked from the built-in chart pool by the date, not at random each visit. Refresh as often as you like: today's song stays today's song."
+        },
+        {
+          "title": "You get one attempt",
+          "body": "Your try is recorded on your own device, so a refresh or a second tab does not buy you another go. When you answer, win or lose, the day is settled."
+        },
+        {
+          "title": "Guess by title or artist",
+          "body": "Scoring follows the same rules as a normal run: start from full marks and lose ground as the clip unlocks. The [how to play guide](/how-to-play/) walks through it step by step."
+        },
+        {
+          "title": "Share the result card",
+          "body": "After your attempt the site builds a daily result card you can download or share from the browser, so friends can compare the same song without spoilers until they have played."
+        }
+      ]
+    },
+    {
+      "id": "why-daily",
+      "title": "Why one song beats a hundred",
+      "body": "Free-play mode is for warming up; the daily challenge is the part you talk about. Because everyone answers the same track on the same date, a shared card means something, and missing a day actually costs you something.",
+      "items": [
+        {
+          "title": "One fair draw",
+          "body": "No rerolls. The date decides the song, your device records the attempt, and the result stands until tomorrow."
+        },
+        {
+          "title": "A reason to come back",
+          "body": "The next song unlocks at midnight, your local time, so the habit fits whatever timezone you wake up in."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Today's song is waiting",
+      "body": "The daily game sits at the top of this page. Warm up first with the [K-pop mode](/play/kpop/) or the [rap mode](/play/rap/), or read the [strategy tips](/strategy/) before you spend your one attempt."
+    },
+    {
+      "id": "faq",
+      "title": "Daily challenge questions",
+      "body": "The rules, the reset time and a rejected answer: the three things daily players ask, answered below."
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does the daily song reset?",
+      "answer": "At midnight, your local time. The date on your device decides which song is live, so travellers and night owls all get a full day with their own track. Once the date rolls over, a new song is ready and yesterday's card stays saved on your device."
+    },
+    {
+      "question": "Can I replay today's song if I get it wrong?",
+      "answer": "No, and that is the point. The daily challenge records one attempt per visitor per day in your browser's local storage, so a wrong answer, a lucky guess or a perfect full-clip solve all stand until tomorrow. The free-play mode on the home page, with no run cap, is the place for reruns."
+    },
+    {
+      "question": "Do I need an account to play the daily?",
+      "answer": "No. There is no sign-in anywhere in the game. Your attempt is kept in your browser's local storage, which also means clearing your browser data wipes the record of today's try and lets nothing recover it."
+    },
+    {
+      "question": "I think the daily marked my answer wrong unfairly. What now?",
+      "answer": "Guesses match the song title or the artist name, so spellings count. If a correct title or artist was rejected, send it in through the [contact page](/contact/): tell us the date, the song, and exactly what you typed, and it will be checked."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Guess the Song Daily",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "url": "https://tenthsong.com/daily/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "When does the daily song reset?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "At midnight, your local time. The date on your device decides which song is live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I replay today's song if I get it wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The daily challenge records one attempt per visitor per day in your browser's local storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to play the daily?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. There is no sign-in anywhere in the game."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
