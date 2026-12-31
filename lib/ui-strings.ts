@@ -165,7 +165,7 @@ const en: UiStrings = {
   replayLabel: "Play the clip again",
   playWait: "Finding the clip — one moment",
   checkReady: "Guess",
-  closingAction: "Play a five-song run",
+  closingAction: "Play a run now",
   faqTitle: "FAQ",
   checkNoGuess: "Type a guess first",
   checkWorking: "Listening…",

@@ -14,7 +14,7 @@
     {
       "id": "how-it-works",
       "title": "How the run works",
-      "body": "Each run is five songs picked from the current chart pool. The clip always starts at the shortest length; everything after that is a trade between your confidence and your score.",
+      "body": "Songs are picked from the current chart pool, and the clip always starts at the shortest length; everything after that is a trade between your confidence and your score.",
       "steps": [
         {
           "title": "Press play, hear 0.1 seconds",
@@ -30,7 +30,7 @@
         },
         {
           "title": "Bank your score and share",
-          "body": "Each song starts at 10,000 points, so a perfect five-song run totals 50,000. At the end you get a score card with the run type and every song on it, ready to download or share."
+          "body": "Each song starts at 10,000 points, so the total you bank is whatever is left once every song is locked in."
         }
       ]
     },
