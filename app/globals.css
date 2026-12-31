@@ -192,7 +192,7 @@ a { color: inherit; }
 .pc-track-artist { color: var(--text-muted); font-size: var(--text-small); overflow-wrap: anywhere; }
 .pc-store-row { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
 .pc-store-note { color: var(--text-muted); font-size: var(--text-small); }
-.text-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; padding: 4px 0; }
+.text-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; padding: 4px 0; cursor: pointer; }
 .text-link:hover { color: var(--accent); }
 .text-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
@@ -498,9 +498,11 @@ main :is(h1, h2, h3) { max-inline-size: min(100%, var(--headline)); }
 .ss-scroll th[scope="row"] { min-inline-size: 9rem; }
 
 /* ——— Home: steps + figure row, daily link, closing action ——— */
-.steps-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--ss-group); align-items: start; margin-top: var(--ss-group); }
-.steps-row .sliver-figure { margin: 0; }
-@media (max-width: 900px) { .steps-row { grid-template-columns: minmax(0, 1fr); } }
+/* One column, short part leading: the chart sits above the step list and
+   spans the row, so the long list no longer leaves an empty column beside
+   the short figure (A6). */
+.steps-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ss-group); align-items: start; margin-top: var(--ss-group); }
+.steps-row > .sliver-figure, .steps-row > .score-figure-box { order: -1; margin: 0; max-inline-size: 480px; }
 .closing-block { display: grid; gap: var(--ss-related); justify-items: start; }
 .closing-block .section-lead { margin: 0; }
 .band-cta-row { margin: var(--ss-group) auto 0; display: flex; justify-content: center; }
