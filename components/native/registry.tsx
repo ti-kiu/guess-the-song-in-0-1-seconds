@@ -17,6 +17,7 @@ import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import StrategyPage from "./StrategyPage";
 import TermsPage from "./TermsPage";
+import UnlimitedPage from "./UnlimitedPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -43,5 +44,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/refund/": RefundPage,
   "/strategy/": StrategyPage,
   "/terms/": TermsPage,
+  "/unlimited/": UnlimitedPage,
 };
 

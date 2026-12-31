@@ -738,13 +738,17 @@ export default function GuessSongTool({ strings: s, startPool }: { strings: UiSt
               )}
               <p className="pc-stats-line pc-stats-soft">{s.runSavedLine}</p>
               <div className="pc-stats-actions">
-                <button
-                  type="button"
+                <a
                   className="btn btn-secondary"
-                  onClick={() => saveCard(mode === "practice" ? (deviceBest ?? 0) : runScore, mode === "practice" ? s.statsPracticeLabel : `${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run`)}
+                  href="#score-card"
+                  download="guess-the-song-score.png"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    saveCard(mode === "practice" ? (deviceBest ?? 0) : runScore, mode === "practice" ? s.statsPracticeLabel : `${artistPool ?? (pool ? poolLabel(pool) : s.poolMix)} run`);
+                  }}
                 >
                   {s.downloadCard}
-                </button>
+                </a>
                 {mode !== "practice" && (
                   <button type="button" className="btn btn-secondary" onClick={() => void copyScore()}>{copied ? s.copied : s.copyScore}</button>
                 )}
