@@ -1,0 +1,137 @@
+{
+  "title": "Guess the Song in 0.1 Seconds Unlimited – Free Endless Rounds | Tenthsong",
+  "description": "Play guess the song in 0.1 seconds unlimited: endless free rounds instead of one daily puzzle. Same tenth-of-a-second first clue, a score card after every round. No login, no app.",
+  "h1": "Guess the Song in 0.1 Seconds Unlimited – Endless Rounds",
+  "heroText": "This page is guess the song in 0.1 seconds unlimited — the endless take on the game on our [home page](/). Every round is five songs, every song starts at 0.1 seconds, and when a round ends you are one press away from the next. No sign-up, no download, no cap on how many rounds you play: it runs free in your browser and your scores stay on your device.",
+  "hint": "Answer with the artist alone if the title escapes you — a guess matches either, and both score the same way.",
+  "ctas": [
+    {
+      "label": "Start an unlimited round",
+      "href": "#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-unlimited-works",
+      "title": "How unlimited play works",
+      "body": "Nothing about the game itself changes on this page — you get the same 0.1-second opening and the same scoring as a run on the home page, and the only difference is what happens when a round ends.",
+      "steps": [
+        {
+          "title": "Five songs per round",
+          "body": "Each song is a real charting clip. It plays 0.1 seconds to start, and every extra second you unlock costs part of that song's 10,000 points."
+        },
+        {
+          "title": "The next round waits for you",
+          "body": "Finish a round, see your score card, and press play again. A new mix of five songs loads right away — no timer, no day gate, nothing to earn."
+        },
+        {
+          "title": "Title or artist both count",
+          "body": "A guess matches either the song title or the artist name, so a half-remembered chorus can still bank points. The [how to play guide](/how-to-play/) has the full rules."
+        },
+        {
+          "title": "A card after every round",
+          "body": "Each round ends with a score card you can download or share, listing every song and the points you kept. The next round never deletes it."
+        }
+      ]
+    },
+    {
+      "id": "unlimited-vs-daily",
+      "title": "Unlimited rounds or the daily challenge?",
+      "body": "The daily challenge gives you one song per date and one attempt at it, which is exactly what makes the result worth sharing. Guess the song in 0.1 seconds unlimited keeps the same rules and takes the cap off, so it is the mode for a warm-up, a streak of practice rounds or a long sitting.",
+      "table": {
+        "caption": "How the two modes differ",
+        "columns": ["", "Unlimited", "Daily challenge"],
+        "rows": [
+          { "cells": ["Songs", "Five per round, as many rounds as you like", "One song per date"] },
+          { "cells": ["Attempts", "Unlimited — finish a round and the next is ready", "One attempt, then the day is settled"] },
+          { "cells": ["First clue", "0.1 seconds on every song", "0.1 seconds"] },
+          { "cells": ["Reset", "Never — press play for the next round at once", "Midnight, your local time"] },
+          { "cells": ["Account", "None — free, no login, no app", "None — free, no login, no app"] }
+        ]
+      }
+    },
+    {
+      "id": "what-a-session-sounds-like",
+      "title": "What a session sounds like",
+      "body": "The chart mix does not stay in one lane, so no two rounds feel alike. A typical evening of rounds might run like this:\n\nYour first round opens on a 2020s pop hit — something like The Weeknd's \"Blinding Lights\", where a single synth stab gives the song away.\n\nThe next round hands you a classic rock staple, the kind of track whose first chord is as famous as its chorus, and you either know it in a tenth of a second or you unlock your way toward it.\n\nA third round starts on a rap single, where the intro beat does more work than the hook, and a confident artist guess at 0.1 seconds is worth more than a slow, certain one at thirty."
+    }
+  ],
+  "closing": {
+    "title": "The next round is one press away",
+    "line": "The unlimited game sits at the top of this page. Prefer a lane? Try the [K-pop mode](/play/kpop/) or the [rap mode](/play/rap/), spend your one attempt on the [daily challenge](/daily/), or read the [strategy tips](/strategy/) before your next run."
+  },
+  "faq": [
+    {
+      "question": "Is unlimited mode really free?",
+      "answer": "Yes. It costs nothing to play — there is no paywall, no account step and no app to install. The game runs in your browser, keeps your scores on your own device and is supported by ads."
+    },
+    {
+      "question": "How is unlimited different from the daily puzzle?",
+      "answer": "The daily challenge is one song, one attempt, one shared card per date. Unlimited mode is the same game with no cap: endless rounds of five songs, a score card after each, and a new round the moment you want one. Many players warm up here, then spend their single daily attempt."
+    },
+    {
+      "question": "Do I need an account or an app?",
+      "answer": "No. There is no sign-in anywhere in the game and nothing to download. Your rounds and score cards live in your browser's local storage, so clearing your browser data wipes them and nothing can recover them."
+    },
+    {
+      "question": "How many rounds can I play in a day?",
+      "answer": "As many as you want. There is no quota, no energy system and no wait between rounds — the only limit is the one you set. If you want the constrained version, that is what the daily challenge is for."
+    }
+  ],
+  "schema": {
+    "dateModified": "2026-12-31",
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Guess the Song in 0.1 Seconds Unlimited",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "url": "https://tenthsong.com/unlimited/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is unlimited mode really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The unlimited mode costs nothing to play, with no account, no app and no paywall."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is unlimited different from the daily puzzle?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The daily challenge is one song and one attempt per date; unlimited mode is the same game with endless five-song rounds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account or an app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The game runs in your browser and keeps your scores on your own device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many rounds can I play in a day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "As many as you want. There is no quota and no wait between rounds."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

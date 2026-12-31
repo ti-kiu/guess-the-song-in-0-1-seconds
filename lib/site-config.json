@@ -105,12 +105,12 @@
       "contentKey": "contact",
       "title": "Contact Tenthsong",
       "description": "Write to the team behind Tenthsong: a wrong answer in the game, a missing song, an Ad-Free purchase question, or a privacy request.",
-      "index": true,
+      "index": false,
       "canonical": "/contact/",
       "navLabel": "Contact",
       "role": "contact",
       "routeArchetype": "article_guide",
-      "indexPolicy": "index",
+      "indexPolicy": "noindex",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/contact/",
@@ -133,12 +133,12 @@
       "contentKey": "privacy",
       "title": "Privacy Policy | Tenthsong",
       "description": "What Tenthsong keeps and what it never touches: your guesses stay in your browser, and the few exceptions are listed here.",
-      "index": true,
+      "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
       "role": "legal",
       "routeArchetype": "legal",
-      "indexPolicy": "index",
+      "indexPolicy": "noindex",
       "publicExposure": true,
       "routeCompositionRequired": true,
       "compositionIdOrTemplateFamily": "route:/privacy/",
@@ -211,6 +211,34 @@
       "copyContractRef": "copy:17b9af86f182c6c003ee60cf2834150f7598e51e44f4dd6d243d40472b053fe0",
       "verdict": "not_applicable",
       "lastModified": "2026-12-30"
+    },
+    {
+      "path": "/unlimited/",
+      "contentKey": "unlimited",
+      "title": "Guess the Song in 0.1 Seconds Unlimited – Free Endless Rounds | Tenthsong",
+      "description": "Play guess the song in 0.1 seconds unlimited: endless free rounds instead of one daily puzzle. Same tenth-of-a-second first clue, a score card after every round. Free, no login, no app.",
+      "index": true,
+      "canonical": "/unlimited/",
+      "navLabel": "Unlimited",
+      "role": "tool_variant",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/unlimited/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": null,
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/play/rap/",
@@ -2712,6 +2740,10 @@
         {
           "label": "Daily",
           "href": "/daily/"
+        },
+        {
+          "label": "Unlimited",
+          "href": "/unlimited/"
         },
         {
           "label": "K-pop",
