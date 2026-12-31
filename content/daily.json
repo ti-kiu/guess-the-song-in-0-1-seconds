@@ -79,6 +79,7 @@
   ],
   "schema": {
     "@context": "https://schema.org",
+    "dateModified": "2026-12-31",
     "@graph": [
       {
         "@type": "SoftwareApplication",
