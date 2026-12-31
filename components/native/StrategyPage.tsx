@@ -47,6 +47,14 @@ export default async function StrategyPage() {
           <header>
             <h1 className="text-display">{content.h1}</h1>
             {content.heroText ? <p className="lead">{renderInline(content.heroText)}</p> : null}
+            {(content.schema as { dateModified?: string } | undefined)?.dateModified ? (
+              <p className="doc-modified">
+                {s.lastUpdated}{" "}
+                <time dateTime={(content.schema as { dateModified?: string }).dateModified}>
+                  {(content.schema as { dateModified?: string }).dateModified}
+                </time>
+              </p>
+            ) : null}
             {ctas.length ? (
               <div className="closing-actions doc-ctas">
                 {ctas.map((cta) => (

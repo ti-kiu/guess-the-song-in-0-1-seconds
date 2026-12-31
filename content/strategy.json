@@ -97,6 +97,7 @@
   ],
   "schema": {
     "@context": "https://schema.org",
+    "dateModified": "2026-12-31",
     "@type": "Article",
     "headline": "Guess the Song in 0.1 Seconds: Tips and Strategy",
     "author": {

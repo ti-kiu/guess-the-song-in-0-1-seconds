@@ -38,6 +38,7 @@
   ],
   "schema": {
     "@context": "https://schema.org",
+    "dateModified": "2026-12-31",
     "@type": "Article",
     "headline": "Terms of Use",
     "url": "https://tenthsong.com/terms/",
