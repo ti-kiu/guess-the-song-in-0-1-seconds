@@ -4,6 +4,7 @@ import { uiStringsFor } from "@/lib/ui-strings";
 import { Cards, Points } from "@/components/Layout";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { renderInline } from "@/lib/md";
+import { imageDerivatives } from "@/lib/images";
 import GuessSongTool from "./GuessSongTool";
 import { SectionBody } from "./SectionBody";
 
@@ -33,6 +34,7 @@ export default async function HomePage() {
   const cta = content.ctas?.[0];
   const howItWorks = sections.find((x) => x.id === "how-it-works");
   const steps = (howItWorks?.steps ?? []).map((st) => ({ title: st.title, body: st.body }));
+  const disc = imageDerivatives("/images/blip-disc.png");
 
   return (
     <>
@@ -84,6 +86,33 @@ export default async function HomePage() {
                       <figcaption>Points kept by the seconds you unlock — the full 10,000 is only on the 0.1-second guess.</figcaption>
                     </figure>
                   </div>
+                  <figure className="disc-figure">
+                    {disc ? (
+                      <picture>
+                        {disc.sources.map((source) => (
+                          <source key={source.type} type={source.type} srcSet={source.srcSet} sizes="280px" />
+                        ))}
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src="/images/blip-disc.png"
+                          width={disc.width}
+                          height={disc.height}
+                          alt="Abstract black play disc with a thin magenta tick at its rim marking a one-tenth slice"
+                          loading="lazy"
+                        />
+                      </picture>
+                    ) : (
+                      /* eslint-disable-next-line @next/next/no-img-element */
+                      <img
+                        src="/images/blip-disc.png"
+                        width={1200}
+                        height={1200}
+                        alt="Abstract black play disc with a thin magenta tick at its rim marking a one-tenth slice"
+                        loading="lazy"
+                      />
+                    )}
+                    <figcaption>One tenth of a second, drawn as the tick on the disc: the whole clip you hear first.</figcaption>
+                  </figure>
                 </section>
               );
             }

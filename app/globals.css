@@ -504,6 +504,9 @@ main :is(h1, h2, h3) { max-inline-size: min(100%, var(--headline)); }
    the short figure (A6). */
 .steps-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--ss-group); align-items: start; margin-top: var(--ss-group); }
 .steps-row > .sliver-figure, .steps-row > .score-figure-box { order: -1; margin: 0; max-inline-size: 480px; }
+.disc-figure { margin: var(--ss-group) auto 0; max-inline-size: 280px; display: grid; gap: 8px; justify-items: center; text-align: center; }
+.disc-figure img { inline-size: 100%; height: auto; }
+.disc-figure figcaption { color: var(--text-muted); font-size: var(--text-small); }
 .closing-block { display: grid; gap: var(--ss-related); justify-items: start; }
 .closing-block .section-lead { margin: 0; }
 .band-cta-row { margin: var(--ss-group) auto 0; display: flex; justify-content: center; }
