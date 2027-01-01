@@ -34,5 +34,31 @@
         "format": "webp"
       }
     ]
+  },
+  "/images/blip-disc.png": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/images/derived/blip-disc.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/blip-disc.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/blip-disc.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/blip-disc.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
   }
 }
