@@ -219,7 +219,7 @@
       "description": "Play guess the song in 0.1 seconds unlimited: endless free rounds instead of one daily puzzle. Same tenth-of-a-second first clue, a score card after every round. Free, no login, no app.",
       "index": true,
       "canonical": "/unlimited/",
-      "navLabel": "Unlimited",
+      "navLabel": "Endless",
       "role": "tool_variant",
       "routeArchetype": "article_guide",
       "indexPolicy": "index",
@@ -2742,7 +2742,7 @@
           "href": "/daily/"
         },
         {
-          "label": "Unlimited",
+          "label": "Endless",
           "href": "/unlimited/"
         },
         {
