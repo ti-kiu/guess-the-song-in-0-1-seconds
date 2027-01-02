@@ -18,11 +18,16 @@ type Section = PageSection & {
   } | null;
 };
 
-/** Each row that is a playable thing links straight into that mode. */
+/** Artist rows link the artist's own static page (/artists/<slug>/); the
+ *  Hip-Hop genre row keeps its rap mode link. */
+function artistSlug(name: string): string {
+  return name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
 function rowHref(cells: string[]): string | undefined {
   const kind = (cells[2] ?? "").toLowerCase();
   const name = cells[0] ?? "";
-  if (kind === "artist") return `/?artist=${encodeURIComponent(name)}`;
+  if (kind === "artist") return `/artists/${artistSlug(name)}/`;
   if (kind === "genre" && /hip-?hop/i.test(name)) return "/play/rap/";
   return undefined;
 }
